@@ -2,7 +2,7 @@
  "ticker": "CGSD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1027,
+ "totalRows": 1028,
  "headers": [
   "Date",
   "NAV",
@@ -171,6 +171,12 @@
    "NAV": "25.43",
    "Market Price": "25.45",
    "Premium/Discount": "0.06"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "NAV": "25.33",
+   "Market Price": "25.33",
+   "Premium/Discount": "-0.02"
   }
  ]
 }

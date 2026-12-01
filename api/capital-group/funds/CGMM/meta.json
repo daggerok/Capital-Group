@@ -31,23 +31,23 @@
   "net": 0.51
  },
  "nav": {
-  "display": "$31.13",
-  "value": 31.13,
-  "asOfDate": "Nov 27 2026"
+  "display": "$31.22",
+  "value": 31.22,
+  "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
-  "display": "$31.18",
-  "value": 31.18,
-  "asOfDate": "Nov 27 2026"
+  "display": "$31.23",
+  "value": 31.23,
+  "asOfDate": "Nov 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.18%",
-  "value": 0.18
+  "display": "0.04%",
+  "value": 0.04
  },
  "aum": {
-  "display": "$3,691.60 M",
-  "value": 3691600000,
-  "asOfDate": "Nov 27 2026",
+  "display": "$3,710.10 M",
+  "value": 3710100000,
+  "asOfDate": "Nov 30 2026",
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Nov 27 2026",
+   "asOfDate": "Nov 30 2026",
    "mo1": -5.12,
    "mo1Text": "-5.12%",
-   "qtd": 0.03,
-   "qtdText": "0.03%",
-   "ytd": 8.15,
-   "ytdText": "8.15%",
-   "yr1": 10.05,
-   "yr1Text": "10.05%",
+   "qtd": 0.32,
+   "qtdText": "0.32%",
+   "ytd": 8.46,
+   "ytdText": "8.46%",
+   "yr1": 10.37,
+   "yr1Text": "10.37%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 11.64,
-   "sinceInceptionText": "11.64%"
+   "sinceInception": 11.75,
+   "sinceInceptionText": "11.75%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -120,8 +120,8 @@
   ],
   "pageSize": 250,
   "totalRows": 119,
-  "asOfDate": "2026-11-27",
-  "asOf": "Nov 27 2026",
+  "asOfDate": "2026-11-30",
+  "asOf": "Nov 30 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -129,8 +129,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 471,
-  "asOf": "Nov 27 2026",
+  "totalRows": 472,
+  "asOf": "Nov 30 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }
