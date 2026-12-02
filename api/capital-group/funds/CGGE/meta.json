@@ -31,18 +31,18 @@
   "net": 0.47
  },
  "nav": {
-  "display": "$33.14",
-  "value": 33.14,
-  "asOfDate": "Nov 30 2026"
+  "display": "$33.38",
+  "value": 33.38,
+  "asOfDate": "Dec 01 2026"
  },
  "marketPrice": {
-  "display": "$33.16",
-  "value": 33.16,
-  "asOfDate": "Nov 30 2026"
+  "display": "$33.47",
+  "value": 33.47,
+  "asOfDate": "Dec 01 2026"
  },
  "premiumDiscount": {
-  "display": "0.05%",
-  "value": 0.05
+  "display": "0.27%",
+  "value": 0.27
  },
  "aum": {
   "display": "$3,274.80 M",
@@ -54,7 +54,7 @@
   "dividendYield": 0.38,
   "dividendYieldText": "0.38%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
-  "distributionRate": 0.38,
+  "distributionRate": 0.39,
   "secYield": 0.93,
   "secYieldText": "0.93%",
   "secYieldKind": "official 30-day SEC yield, as of Oct 31 2026",
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 01 2026",
    "mo1": -0.99,
    "mo1Text": "-0.99%",
-   "qtd": -4.52,
-   "qtdText": "-4.52%",
-   "ytd": 4.74,
-   "ytdText": "4.74%",
-   "yr1": 6.34,
-   "yr1Text": "6.34%",
+   "qtd": -3.83,
+   "qtdText": "-3.83%",
+   "ytd": 5.5,
+   "ytdText": "5.50%",
+   "yr1": 7.11,
+   "yr1Text": "7.11%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 12.56,
-   "sinceInceptionText": "12.56%"
+   "sinceInception": 12.88,
+   "sinceInceptionText": "12.88%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -115,9 +115,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 123,
-  "asOfDate": "2026-11-30",
-  "asOf": "Nov 30 2026",
+  "totalRows": 124,
+  "asOfDate": "2026-12-01",
+  "asOf": "Dec 01 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -125,8 +125,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 611,
-  "asOf": "Nov 30 2026",
+  "totalRows": 612,
+  "asOf": "Dec 01 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }
