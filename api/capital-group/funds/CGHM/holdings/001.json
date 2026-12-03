@@ -2,7 +2,7 @@
  "ticker": "CGHM",
  "page": 1,
  "pageSize": 250,
- "totalRows": 3786,
+ "totalRows": 3794,
  "headers": [
   "Name",
   "Ticker",
@@ -23,15 +23,6 @@
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "US DOLLAR",
-   "Ticker": "-",
-   "Identifier": "999USDZ92",
-   "Weight": "0.87",
-   "Market Value": "33362424.06",
-   "Shares Held": "33362424.06",
-   "Asset Category": "Cash & Equivalent"
-  },
-  {
    "Name": "NEW YORK CITY NY TRANSITIONAL NYCGEN 08/42 ADJUSTABLE VAR",
    "Ticker": "-",
    "Identifier": "64971XHT8",
@@ -41,11 +32,20 @@
    "Asset Category": "Fixed Income"
   },
   {
+   "Name": "E BATON ROUGE PARISH LA INDL D EASDEV 08/35 ADJUSTABLE VAR",
+   "Ticker": "-",
+   "Identifier": "270777AC9",
+   "Weight": "0.75",
+   "Market Value": "28600000",
+   "Shares Held": "28600000",
+   "Asset Category": "Fixed Income"
+  },
+  {
    "Name": "PUERTO RICO SALES TAX FING COR PRCGEN 07/46 ZEROCPNOID 0",
    "Ticker": "-",
    "Identifier": "74529JQG3",
    "Weight": "0.7",
-   "Market Value": "26676516.73",
+   "Market Value": "26674663.52",
    "Shares Held": "76579000",
    "Asset Category": "Fixed Income"
   },
@@ -59,20 +59,11 @@
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "PUERTO RICO SALES TAX FING COR PRCGEN 07/40 FIXED 4.329",
-   "Ticker": "-",
-   "Identifier": "74529JRH0",
-   "Weight": "0.51",
-   "Market Value": "19679015.6",
-   "Shares Held": "21158000",
-   "Asset Category": "Fixed Income"
-  },
-  {
    "Name": "LUCAS CNTY OH HOSP REVENUE LUCMED 11/48 FIXED 5.25",
    "Ticker": "-",
    "Identifier": "549310WE6",
    "Weight": "0.49",
-   "Market Value": "18928285.86",
+   "Market Value": "18920129.03",
    "Shares Held": "19655000",
    "Asset Category": "Fixed Income"
   },
@@ -81,8 +72,17 @@
    "Ticker": "-",
    "Identifier": "650116CZ7",
    "Weight": "0.46",
-   "Market Value": "17730782.07",
+   "Market Value": "17612677.05",
    "Shares Held": "17700000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "PUERTO RICO SALES TAX FING COR PRCGEN 07/40 FIXED 4.329",
+   "Ticker": "-",
+   "Identifier": "74529JRH0",
+   "Weight": "0.46",
+   "Market Value": "17685291.49",
+   "Shares Held": "18908000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -90,7 +90,7 @@
    "Ticker": "-",
    "Identifier": "745160SJ1",
    "Weight": "0.4",
-   "Market Value": "15278822.44",
+   "Market Value": "15275448.74",
    "Shares Held": "16425000",
    "Asset Category": "Fixed Income"
   },
@@ -99,7 +99,7 @@
    "Ticker": "-",
    "Identifier": "09182TLY1",
    "Weight": "0.39",
-   "Market Value": "15155569.78",
+   "Market Value": "15147729.45",
    "Shares Held": "14165000",
    "Asset Category": "Fixed Income"
   },
@@ -108,7 +108,7 @@
    "Ticker": "-",
    "Identifier": "167505PL4",
    "Weight": "0.36",
-   "Market Value": "13648582.4",
+   "Market Value": "13650023.58",
    "Shares Held": "15665000",
    "Asset Category": "Fixed Income"
   },
@@ -117,7 +117,7 @@
    "Ticker": "-",
    "Identifier": "899661EN8",
    "Weight": "0.34",
-   "Market Value": "12895311.02",
+   "Market Value": "12892663.67",
    "Shares Held": "11925000",
    "Asset Category": "Fixed Income"
   },
@@ -125,7 +125,7 @@
    "Name": "ILLINOIS ST FIN AUTH REVENUE ILSGEN 08/44 ADJUSTABLE VAR",
    "Ticker": "-",
    "Identifier": "45203HAH5",
-   "Weight": "0.31",
+   "Weight": "0.32",
    "Market Value": "12090000",
    "Shares Held": "12090000",
    "Asset Category": "Fixed Income"
@@ -135,7 +135,7 @@
    "Ticker": "-",
    "Identifier": "74514L3N5",
    "Weight": "0.31",
-   "Market Value": "11982232.02",
+   "Market Value": "11979920.66",
    "Shares Held": "13532534",
    "Asset Category": "Fixed Income"
   },
@@ -144,7 +144,7 @@
    "Ticker": "-",
    "Identifier": "442349GA8",
    "Weight": "0.3",
-   "Market Value": "11627951.69",
+   "Market Value": "11625757.44",
    "Shares Held": "13100000",
    "Asset Category": "Fixed Income"
   },
@@ -162,7 +162,7 @@
    "Ticker": "-",
    "Identifier": "74442P4Z5",
    "Weight": "0.3",
-   "Market Value": "11373480.65",
+   "Market Value": "11365724.48",
    "Shares Held": "11750000",
    "Asset Category": "Fixed Income"
   },
@@ -171,7 +171,7 @@
    "Ticker": "-",
    "Identifier": "167505D37",
    "Weight": "0.29",
-   "Market Value": "10952274.36",
+   "Market Value": "10949262.18",
    "Shares Held": "10610000",
    "Asset Category": "Fixed Income"
   },
@@ -180,7 +180,7 @@
    "Ticker": "-",
    "Identifier": "899661EM0",
    "Weight": "0.29",
-   "Market Value": "11192121.46",
+   "Market Value": "11186337.13",
    "Shares Held": "10265000",
    "Asset Category": "Fixed Income"
   },
@@ -189,7 +189,7 @@
    "Ticker": "-",
    "Identifier": "04110FAC9",
    "Weight": "0.28",
-   "Market Value": "10670509.3",
+   "Market Value": "10670184.8",
    "Shares Held": "11000000",
    "Asset Category": "Fixed Income"
   },
@@ -198,8 +198,26 @@
    "Ticker": "-",
    "Identifier": "09182TJC2",
    "Weight": "0.28",
-   "Market Value": "10683908.55",
+   "Market Value": "10678266.9",
    "Shares Held": "10500000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "MISSION TX ECON DEV CORP REVEN MISDEV 08/46 ADJUSTABLE VAR",
+   "Ticker": "-",
+   "Identifier": "605156AD0",
+   "Weight": "0.28",
+   "Market Value": "10562064.12",
+   "Shares Held": "10800000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "ORANGE CNTY FL HLTH FACS AUTH ORAMED 10/56 FIXED 5.25",
+   "Ticker": "-",
+   "Identifier": "68450LJQ9",
+   "Weight": "0.28",
+   "Market Value": "10567846.44",
+   "Shares Held": "10800000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -212,21 +230,12 @@
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "MISSION TX ECON DEV CORP REVEN MISDEV 08/46 ADJUSTABLE VAR",
+   "Name": "SOUTHEAST ENERGY AUTHORITY A C SEEPWR 08/39 FIXED 5.5",
    "Ticker": "-",
-   "Identifier": "605156AD0",
+   "Identifier": "84136HDP5",
    "Weight": "0.27",
-   "Market Value": "10523445.48",
-   "Shares Held": "10800000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "ORANGE CNTY FL HLTH FACS AUTH ORAMED 10/56 FIXED 5.25",
-   "Ticker": "-",
-   "Identifier": "68450LJQ9",
-   "Weight": "0.27",
-   "Market Value": "10491581.16",
-   "Shares Held": "10800000",
+   "Market Value": "10333407.5",
+   "Shares Held": "10030000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -234,7 +243,7 @@
    "Ticker": "-",
    "Identifier": "13068XLF4",
    "Weight": "0.26",
-   "Market Value": "10119634",
+   "Market Value": "10149998",
    "Shares Held": "10000000",
    "Asset Category": "Fixed Income"
   },
@@ -243,7 +252,7 @@
    "Ticker": "-",
    "Identifier": "14052WDN4",
    "Weight": "0.26",
-   "Market Value": "10126841.93",
+   "Market Value": "10154895.13",
    "Shares Held": "12805000",
    "Asset Category": "Fixed Income"
   },
@@ -252,8 +261,17 @@
    "Ticker": "-",
    "Identifier": "3137GFF76",
    "Weight": "0.26",
-   "Market Value": "9923977.09",
+   "Market Value": "9907239.39",
    "Shares Held": "9580000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "MISSISSIPPI ST BUSINESS FIN CO MSSDEV 11/35 ADJUSTABLE VAR",
+   "Ticker": "-",
+   "Identifier": "60528ACA0",
+   "Weight": "0.26",
+   "Market Value": "10000000",
+   "Shares Held": "10000000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -261,7 +279,7 @@
    "Ticker": "-",
    "Identifier": "64966SC87",
    "Weight": "0.26",
-   "Market Value": "10014589",
+   "Market Value": "10011905",
    "Shares Held": "10000000",
    "Asset Category": "Fixed Income"
   },
@@ -270,7 +288,7 @@
    "Ticker": "-",
    "Identifier": "79768HKN7",
    "Weight": "0.26",
-   "Market Value": "10090143.25",
+   "Market Value": "10087416.19",
    "Shares Held": "9895000",
    "Asset Category": "Fixed Income"
   },
@@ -279,7 +297,7 @@
    "Ticker": "-",
    "Identifier": "882667BX5",
    "Weight": "0.26",
-   "Market Value": "9899281.82",
+   "Market Value": "9922501.73",
    "Shares Held": "10165000",
    "Asset Category": "Fixed Income"
   },
@@ -288,17 +306,8 @@
    "Ticker": "-",
    "Identifier": "13080SML5",
    "Weight": "0.25",
-   "Market Value": "9685043.93",
+   "Market Value": "9678468.7",
    "Shares Held": "9895000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "E BATON ROUGE PARISH LA INDL D EASDEV 08/35 ADJUSTABLE VAR",
-   "Ticker": "-",
-   "Identifier": "270777AC9",
-   "Weight": "0.25",
-   "Market Value": "9700000",
-   "Shares Held": "9700000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -306,7 +315,7 @@
    "Ticker": "-",
    "Identifier": "433675AA3",
    "Weight": "0.25",
-   "Market Value": "9778146.83",
+   "Market Value": "9779947.36",
    "Shares Held": "11830000",
    "Asset Category": "Fixed Income"
   },
@@ -315,7 +324,7 @@
    "Ticker": "-",
    "Identifier": "650116DA1",
    "Weight": "0.25",
-   "Market Value": "9424186.11",
+   "Market Value": "9421963.39",
    "Shares Held": "10635000",
    "Asset Category": "Fixed Income"
   },
@@ -324,7 +333,7 @@
    "Ticker": "-",
    "Identifier": "09182TJX6",
    "Weight": "0.24",
-   "Market Value": "9238384.48",
+   "Market Value": "9233564.26",
    "Shares Held": "8780000",
    "Asset Category": "Fixed Income"
   },
@@ -333,7 +342,7 @@
    "Ticker": "-",
    "Identifier": "428112BB1",
    "Weight": "0.24",
-   "Market Value": "9124361.1",
+   "Market Value": "9121855.5",
    "Shares Held": "9000000",
    "Asset Category": "Fixed Income"
   },
@@ -342,7 +351,7 @@
    "Ticker": "-",
    "Identifier": "442349HW9",
    "Weight": "0.24",
-   "Market Value": "9131727.77",
+   "Market Value": "9127806.28",
    "Shares Held": "8945000",
    "Asset Category": "Fixed Income"
   },
@@ -351,7 +360,7 @@
    "Ticker": "-",
    "Identifier": "650028ZQ9",
    "Weight": "0.24",
-   "Market Value": "9173389.29",
+   "Market Value": "9167893.79",
    "Shares Held": "9370000",
    "Asset Category": "Fixed Income"
   },
@@ -360,7 +369,7 @@
    "Ticker": "-",
    "Identifier": "74514L3P0",
    "Weight": "0.24",
-   "Market Value": "9134065.31",
+   "Market Value": "9132892.24",
    "Shares Held": "11056184",
    "Asset Category": "Fixed Income"
   },
@@ -369,7 +378,7 @@
    "Ticker": "-",
    "Identifier": "04052ABH8",
    "Weight": "0.23",
-   "Market Value": "8797372.38",
+   "Market Value": "8792868.2",
    "Shares Held": "9121471.02",
    "Asset Category": "Fixed Income"
   },
@@ -378,7 +387,7 @@
    "Ticker": "-",
    "Identifier": "34061XAM4",
    "Weight": "0.23",
-   "Market Value": "8840751.71",
+   "Market Value": "8840214.13",
    "Shares Held": "9205000",
    "Asset Category": "Fixed Income"
   },
@@ -387,7 +396,7 @@
    "Ticker": "-",
    "Identifier": "63607WBU7",
    "Weight": "0.23",
-   "Market Value": "8807074.44",
+   "Market Value": "8808731.63",
    "Shares Held": "9464259.36",
    "Asset Category": "Fixed Income"
   },
@@ -396,7 +405,7 @@
    "Ticker": "-",
    "Identifier": "75157WAC6",
    "Weight": "0.23",
-   "Market Value": "8836970.81",
+   "Market Value": "8832120.25",
    "Shares Held": "11722000",
    "Asset Category": "Fixed Income"
   },
@@ -405,7 +414,7 @@
    "Ticker": "-",
    "Identifier": "09182TKW6",
    "Weight": "0.22",
-   "Market Value": "8310263.64",
+   "Market Value": "8312275.48",
    "Shares Held": "8225000",
    "Asset Category": "Fixed Income"
   },
@@ -414,7 +423,7 @@
    "Ticker": "-",
    "Identifier": "13033DAE5",
    "Weight": "0.22",
-   "Market Value": "8566457.63",
+   "Market Value": "8561407.03",
    "Shares Held": "9126497.87",
    "Asset Category": "Fixed Income"
   },
@@ -423,7 +432,7 @@
    "Ticker": "-",
    "Identifier": "442349HV1",
    "Weight": "0.22",
-   "Market Value": "8254071.06",
+   "Market Value": "8250315.5",
    "Shares Held": "8035000",
    "Asset Category": "Fixed Income"
   },
@@ -432,7 +441,7 @@
    "Ticker": "-",
    "Identifier": "594698SR4",
    "Weight": "0.22",
-   "Market Value": "8392350.99",
+   "Market Value": "8390729.32",
    "Shares Held": "8455000",
    "Asset Category": "Fixed Income"
   },
@@ -441,7 +450,7 @@
    "Ticker": "-",
    "Identifier": "63607WAW4",
    "Weight": "0.22",
-   "Market Value": "8590532.2",
+   "Market Value": "8588955.36",
    "Shares Held": "9010551.87",
    "Asset Category": "Fixed Income"
   },
@@ -450,7 +459,7 @@
    "Ticker": "-",
    "Identifier": "09182TEW3",
    "Weight": "0.21",
-   "Market Value": "8001308.25",
+   "Market Value": "7997271.75",
    "Shares Held": "8125000",
    "Asset Category": "Fixed Income"
   },
@@ -459,7 +468,7 @@
    "Ticker": "-",
    "Identifier": "09182THS9",
    "Weight": "0.21",
-   "Market Value": "7896636.54",
+   "Market Value": "7892679.94",
    "Shares Held": "7755000",
    "Asset Category": "Fixed Income"
   },
@@ -468,7 +477,7 @@
    "Ticker": "-",
    "Identifier": "09182TMF1",
    "Weight": "0.21",
-   "Market Value": "7953743.61",
+   "Market Value": "7950466.31",
    "Shares Held": "7695000",
    "Asset Category": "Fixed Income"
   },
@@ -477,7 +486,7 @@
    "Ticker": "-",
    "Identifier": "113807BP5",
    "Weight": "0.21",
-   "Market Value": "8240374.25",
+   "Market Value": "8240387.63",
    "Shares Held": "8360000",
    "Asset Category": "Fixed Income"
   },
@@ -486,7 +495,7 @@
    "Ticker": "-",
    "Identifier": "167505A30",
    "Weight": "0.21",
-   "Market Value": "7945898.64",
+   "Market Value": "7943947.76",
    "Shares Held": "8900000",
    "Asset Category": "Fixed Income"
   },
@@ -495,7 +504,7 @@
    "Ticker": "-",
    "Identifier": "3137HH6G1",
    "Weight": "0.21",
-   "Market Value": "8202517.68",
+   "Market Value": "8189161.95",
    "Shares Held": "9245922.85",
    "Asset Category": "Fixed Income"
   },
@@ -504,7 +513,7 @@
    "Ticker": "-",
    "Identifier": "34061XAD4",
    "Weight": "0.21",
-   "Market Value": "8148221.43",
+   "Market Value": "8145238.03",
    "Shares Held": "8935000",
    "Asset Category": "Fixed Income"
   },
@@ -522,7 +531,7 @@
    "Ticker": "-",
    "Identifier": "052398LQ5",
    "Weight": "0.2",
-   "Market Value": "7597305.63",
+   "Market Value": "7593009.8",
    "Shares Held": "7750000",
    "Asset Category": "Fixed Income"
   },
@@ -531,7 +540,7 @@
    "Ticker": "-",
    "Identifier": "3137GCRK1",
    "Weight": "0.2",
-   "Market Value": "7821340.24",
+   "Market Value": "7808189.32",
    "Shares Held": "7521903.42",
    "Asset Category": "Fixed Income"
   },
@@ -540,8 +549,17 @@
    "Ticker": "-",
    "Identifier": "63607WBZ6",
    "Weight": "0.2",
-   "Market Value": "7523970.94",
+   "Market Value": "7520483.98",
    "Shares Held": "7648536.54",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "PUERTO RICO CMWLTH AQUEDUCT  S PRCUTL 07/42 FIXED 4",
+   "Ticker": "-",
+   "Identifier": "745160TH4",
+   "Weight": "0.2",
+   "Market Value": "7493256.7",
+   "Shares Held": "8760000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -549,7 +567,7 @@
    "Ticker": "-",
    "Identifier": "340618DV6",
    "Weight": "0.19",
-   "Market Value": "7304209.76",
+   "Market Value": "7300020.26",
    "Shares Held": "7875000",
    "Asset Category": "Fixed Income"
   },
@@ -558,7 +576,7 @@
    "Ticker": "-",
    "Identifier": "442349HX7",
    "Weight": "0.19",
-   "Market Value": "7260041.25",
+   "Market Value": "7257039.59",
    "Shares Held": "7140000",
    "Asset Category": "Fixed Income"
   },
@@ -567,7 +585,7 @@
    "Ticker": "-",
    "Identifier": "453625AD7",
    "Weight": "0.19",
-   "Market Value": "7203899.82",
+   "Market Value": "7199629.55",
    "Shares Held": "7743000",
    "Asset Category": "Fixed Income"
   },
@@ -576,7 +594,7 @@
    "Ticker": "-",
    "Identifier": "590760VJ0",
    "Weight": "0.19",
-   "Market Value": "7119418.6",
+   "Market Value": "7117410.3",
    "Shares Held": "7000000",
    "Asset Category": "Fixed Income"
   },
@@ -585,7 +603,7 @@
    "Ticker": "-",
    "Identifier": "63607WBR4",
    "Weight": "0.19",
-   "Market Value": "7344254",
+   "Market Value": "7309835.76",
    "Shares Held": "7373863.01",
    "Asset Category": "Fixed Income"
   },
@@ -594,7 +612,7 @@
    "Ticker": "-",
    "Identifier": "650116BP0",
    "Weight": "0.19",
-   "Market Value": "7451671.46",
+   "Market Value": "7451635.73",
    "Shares Held": "7445000",
    "Asset Category": "Fixed Income"
   },
@@ -603,17 +621,8 @@
    "Ticker": "-",
    "Identifier": "74442PV28",
    "Weight": "0.19",
-   "Market Value": "7119444.05",
+   "Market Value": "7118307.9",
    "Shares Held": "7070000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "PUERTO RICO CMWLTH AQUEDUCT  S PRCUTL 07/42 FIXED 4",
-   "Ticker": "-",
-   "Identifier": "745160TH4",
-   "Weight": "0.19",
-   "Market Value": "7482441.6",
-   "Shares Held": "8760000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -621,7 +630,7 @@
    "Ticker": "-",
    "Identifier": "973405AD5",
    "Weight": "0.19",
-   "Market Value": "7427390.59",
+   "Market Value": "7423557.13",
    "Shares Held": "10744000",
    "Asset Category": "Fixed Income"
   },
@@ -639,7 +648,7 @@
    "Ticker": "-",
    "Identifier": "126292AP6",
    "Weight": "0.18",
-   "Market Value": "6987393.46",
+   "Market Value": "6983156.49",
    "Shares Held": "9255055",
    "Asset Category": "Fixed Income"
   },
@@ -648,7 +657,7 @@
    "Ticker": "-",
    "Identifier": "167505D45",
    "Weight": "0.18",
-   "Market Value": "6943248.19",
+   "Market Value": "6939844.33",
    "Shares Held": "7130000",
    "Asset Category": "Fixed Income"
   },
@@ -657,7 +666,7 @@
    "Ticker": "-",
    "Identifier": "419800LV7",
    "Weight": "0.18",
-   "Market Value": "6981269.3",
+   "Market Value": "6977452.02",
    "Shares Held": "7310000",
    "Asset Category": "Fixed Income"
   },
@@ -675,7 +684,7 @@
    "Ticker": "-",
    "Identifier": "650116CK0",
    "Weight": "0.18",
-   "Market Value": "6843137.84",
+   "Market Value": "6842418.4",
    "Shares Held": "6800000",
    "Asset Category": "Fixed Income"
   },
@@ -684,7 +693,7 @@
    "Ticker": "-",
    "Identifier": "67754AAE4",
    "Weight": "0.18",
-   "Market Value": "6869525.91",
+   "Market Value": "6902270.47",
    "Shares Held": "8060000",
    "Asset Category": "Fixed Income"
   },
@@ -693,7 +702,7 @@
    "Ticker": "-",
    "Identifier": "70879SEW5",
    "Weight": "0.18",
-   "Market Value": "6915007.13",
+   "Market Value": "6912195.64",
    "Shares Held": "6205000",
    "Asset Category": "Fixed Income"
   },
@@ -702,7 +711,7 @@
    "Ticker": "-",
    "Identifier": "74529JRJ6",
    "Weight": "0.18",
-   "Market Value": "6944112.41",
+   "Market Value": "6983202.15",
    "Shares Held": "7466000",
    "Asset Category": "Fixed Income"
   },
@@ -711,7 +720,7 @@
    "Ticker": "-",
    "Identifier": "837151M48",
    "Weight": "0.18",
-   "Market Value": "6759971.5",
+   "Market Value": "6756125.25",
    "Shares Held": "8485000",
    "Asset Category": "Fixed Income"
   },
@@ -720,7 +729,7 @@
    "Ticker": "-",
    "Identifier": "90279EAB0",
    "Weight": "0.18",
-   "Market Value": "7051818.24",
+   "Market Value": "7047864.92",
    "Shares Held": "8489000",
    "Asset Category": "Fixed Income"
   },
@@ -729,7 +738,7 @@
    "Ticker": "-",
    "Identifier": "04110FAD7",
    "Weight": "0.17",
-   "Market Value": "6462501.98",
+   "Market Value": "6462192.83",
    "Shares Held": "6750000",
    "Asset Category": "Fixed Income"
   },
@@ -738,7 +747,7 @@
    "Ticker": "-",
    "Identifier": "09182TGL5",
    "Weight": "0.17",
-   "Market Value": "6619753.4",
+   "Market Value": "6626497.8",
    "Shares Held": "6500000",
    "Asset Category": "Fixed Income"
   },
@@ -756,7 +765,7 @@
    "Ticker": "-",
    "Identifier": "59561UAA8",
    "Weight": "0.17",
-   "Market Value": "6547036.01",
+   "Market Value": "6543114.78",
    "Shares Held": "6939000",
    "Asset Category": "Fixed Income"
   },
@@ -765,7 +774,7 @@
    "Ticker": "-",
    "Identifier": "59561UAD2",
    "Weight": "0.17",
-   "Market Value": "6528789.15",
+   "Market Value": "6527389.05",
    "Shares Held": "6500000",
    "Asset Category": "Fixed Income"
   },
@@ -792,7 +801,7 @@
    "Ticker": "-",
    "Identifier": "650116CM6",
    "Weight": "0.17",
-   "Market Value": "6427886.29",
+   "Market Value": "6427270.45",
    "Shares Held": "6395000",
    "Asset Category": "Fixed Income"
   },
@@ -819,7 +828,7 @@
    "Ticker": "-",
    "Identifier": "79771FLK1",
    "Weight": "0.17",
-   "Market Value": "6526473.26",
+   "Market Value": "6524853.26",
    "Shares Held": "6480000",
    "Asset Category": "Fixed Income"
   },
@@ -828,7 +837,7 @@
    "Ticker": "-",
    "Identifier": "084538JH1",
    "Weight": "0.16",
-   "Market Value": "6068674.48",
+   "Market Value": "6063312.82",
    "Shares Held": "6729000",
    "Asset Category": "Fixed Income"
   },
@@ -837,7 +846,7 @@
    "Ticker": "-",
    "Identifier": "167505RM0",
    "Weight": "0.16",
-   "Market Value": "6257893.74",
+   "Market Value": "6257706.5",
    "Shares Held": "6200000",
    "Asset Category": "Fixed Income"
   },
@@ -846,7 +855,7 @@
    "Ticker": "-",
    "Identifier": "34061XAG7",
    "Weight": "0.16",
-   "Market Value": "5973692.31",
+   "Market Value": "5972709.34",
    "Shares Held": "6190000",
    "Asset Category": "Fixed Income"
   },
@@ -855,7 +864,7 @@
    "Ticker": "-",
    "Identifier": "442349HZ2",
    "Weight": "0.16",
-   "Market Value": "6292950.34",
+   "Market Value": "6292756.43",
    "Shares Held": "6255000",
    "Asset Category": "Fixed Income"
   },
@@ -864,7 +873,7 @@
    "Ticker": "-",
    "Identifier": "452153HU6",
    "Weight": "0.16",
-   "Market Value": "6026475",
+   "Market Value": "6017490",
    "Shares Held": "6250000",
    "Asset Category": "Fixed Income"
   },
@@ -873,7 +882,7 @@
    "Ticker": "-",
    "Identifier": "594654S30",
    "Weight": "0.16",
-   "Market Value": "5971031.29",
+   "Market Value": "5968814.05",
    "Shares Held": "5585000",
    "Asset Category": "Fixed Income"
   },
@@ -882,7 +891,7 @@
    "Ticker": "-",
    "Identifier": "605155CA6",
    "Weight": "0.16",
-   "Market Value": "6049684.89",
+   "Market Value": "6048732.48",
    "Shares Held": "5960000",
    "Asset Category": "Fixed Income"
   },
@@ -900,7 +909,7 @@
    "Ticker": "-",
    "Identifier": "63607WBD5",
    "Weight": "0.16",
-   "Market Value": "6228873",
+   "Market Value": "6225615.79",
    "Shares Held": "6610948.82",
    "Asset Category": "Fixed Income"
   },
@@ -909,7 +918,7 @@
    "Ticker": "-",
    "Identifier": "63607YED8",
    "Weight": "0.16",
-   "Market Value": "6259573.31",
+   "Market Value": "6249207.66",
    "Shares Held": "68240000",
    "Asset Category": "Fixed Income"
   },
@@ -918,7 +927,7 @@
    "Ticker": "-",
    "Identifier": "64613CJV1",
    "Weight": "0.16",
-   "Market Value": "6175737.32",
+   "Market Value": "6176628.03",
    "Shares Held": "5990000",
    "Asset Category": "Fixed Income"
   },
@@ -927,7 +936,7 @@
    "Ticker": "-",
    "Identifier": "650116HW9",
    "Weight": "0.16",
-   "Market Value": "6068245.6",
+   "Market Value": "6064154.08",
    "Shares Held": "6405000",
    "Asset Category": "Fixed Income"
   },
@@ -936,7 +945,7 @@
    "Ticker": "-",
    "Identifier": "745160TG6",
    "Weight": "0.16",
-   "Market Value": "6267374.38",
+   "Market Value": "6265685.63",
    "Shares Held": "6250000",
    "Asset Category": "Fixed Income"
   },
@@ -945,7 +954,7 @@
    "Ticker": "-",
    "Identifier": "79574CHJ5",
    "Weight": "0.16",
-   "Market Value": "6086655",
+   "Market Value": "6088051.2",
    "Shares Held": "6000000",
    "Asset Category": "Fixed Income"
   },
@@ -954,7 +963,7 @@
    "Ticker": "-",
    "Identifier": "88256RBQ8",
    "Weight": "0.16",
-   "Market Value": "6288030",
+   "Market Value": "6275571",
    "Shares Held": "6000000",
    "Asset Category": "Fixed Income"
   },
@@ -963,7 +972,7 @@
    "Ticker": "-",
    "Identifier": "888805CJ5",
    "Weight": "0.16",
-   "Market Value": "6200774.89",
+   "Market Value": "6201672.72",
    "Shares Held": "46280000",
    "Asset Category": "Fixed Income"
   },
@@ -972,7 +981,7 @@
    "Ticker": "-",
    "Identifier": "09182TEC7",
    "Weight": "0.15",
-   "Market Value": "5762436.18",
+   "Market Value": "5761396.88",
    "Shares Held": "5630000",
    "Asset Category": "Fixed Income"
   },
@@ -981,7 +990,7 @@
    "Ticker": "-",
    "Identifier": "167591AE6",
    "Weight": "0.15",
-   "Market Value": "5577320.37",
+   "Market Value": "5574629.75",
    "Shares Held": "5680000",
    "Asset Category": "Fixed Income"
   },
@@ -990,7 +999,7 @@
    "Ticker": "-",
    "Identifier": "23503CFS1",
    "Weight": "0.15",
-   "Market Value": "5688510.45",
+   "Market Value": "5686252.52",
    "Shares Held": "5385000",
    "Asset Category": "Fixed Income"
   },
@@ -999,7 +1008,7 @@
    "Ticker": "-",
    "Identifier": "46613SFW5",
    "Weight": "0.15",
-   "Market Value": "5767191.11",
+   "Market Value": "5766544.16",
    "Shares Held": "5690000",
    "Asset Category": "Fixed Income"
   },
@@ -1008,7 +1017,7 @@
    "Ticker": "-",
    "Identifier": "63607WAA2",
    "Weight": "0.15",
-   "Market Value": "5744321.36",
+   "Market Value": "5741992.9",
    "Shares Held": "5803731.25",
    "Asset Category": "Fixed Income"
   },
@@ -1017,7 +1026,7 @@
    "Ticker": "-",
    "Identifier": "74440DGM0",
    "Weight": "0.15",
-   "Market Value": "5713776.94",
+   "Market Value": "5711022.95",
    "Shares Held": "5655000",
    "Asset Category": "Fixed Income"
   },
@@ -1026,7 +1035,7 @@
    "Ticker": "-",
    "Identifier": "83756LBS3",
    "Weight": "0.15",
-   "Market Value": "5780581.68",
+   "Market Value": "5778372.08",
    "Shares Held": "5295000",
    "Asset Category": "Fixed Income"
   },
@@ -1035,7 +1044,7 @@
    "Ticker": "-",
    "Identifier": "914285AB7",
    "Weight": "0.15",
-   "Market Value": "5943770.77",
+   "Market Value": "5940872.44",
    "Shares Held": "6193000",
    "Asset Category": "Fixed Income"
   },
@@ -1044,7 +1053,7 @@
    "Ticker": "-",
    "Identifier": "008051AC8",
    "Weight": "0.14",
-   "Market Value": "5290049.8",
+   "Market Value": "5287157.76",
    "Shares Held": "6800000",
    "Asset Category": "Fixed Income"
   },
@@ -1053,7 +1062,7 @@
    "Ticker": "-",
    "Identifier": "008051AD6",
    "Weight": "0.14",
-   "Market Value": "5544831.29",
+   "Market Value": "5545003.89",
    "Shares Held": "5550000",
    "Asset Category": "Fixed Income"
   },
@@ -1062,7 +1071,7 @@
    "Ticker": "-",
    "Identifier": "008051AE4",
    "Weight": "0.14",
-   "Market Value": "5284433.27",
+   "Market Value": "5281371.92",
    "Shares Held": "5510000",
    "Asset Category": "Fixed Income"
   },
@@ -1071,7 +1080,7 @@
    "Ticker": "-",
    "Identifier": "12008EXR2",
    "Weight": "0.14",
-   "Market Value": "5318629.25",
+   "Market Value": "5316407.47",
    "Shares Held": "5415000",
    "Asset Category": "Fixed Income"
   },
@@ -1080,7 +1089,7 @@
    "Ticker": "-",
    "Identifier": "126292AD3",
    "Weight": "0.14",
-   "Market Value": "5525669.28",
+   "Market Value": "5522136.38",
    "Shares Held": "6960000",
    "Asset Category": "Fixed Income"
   },
@@ -1089,7 +1098,7 @@
    "Ticker": "-",
    "Identifier": "34061XAL6",
    "Weight": "0.14",
-   "Market Value": "5556912.86",
+   "Market Value": "5555439.91",
    "Shares Held": "5650000",
    "Asset Category": "Fixed Income"
   },
@@ -1098,7 +1107,7 @@
    "Ticker": "-",
    "Identifier": "414009LE8",
    "Weight": "0.14",
-   "Market Value": "5243605.23",
+   "Market Value": "5241658.72",
    "Shares Held": "5670000",
    "Asset Category": "Fixed Income"
   },
@@ -1107,7 +1116,7 @@
    "Ticker": "-",
    "Identifier": "442349HY5",
    "Weight": "0.14",
-   "Market Value": "5341346.84",
+   "Market Value": "5339247.92",
    "Shares Held": "5275000",
    "Asset Category": "Fixed Income"
   },
@@ -1116,7 +1125,7 @@
    "Ticker": "-",
    "Identifier": "472682ZR7",
    "Weight": "0.14",
-   "Market Value": "5450406",
+   "Market Value": "5423080.69",
    "Shares Held": "5575000",
    "Asset Category": "Fixed Income"
   },
@@ -1125,7 +1134,7 @@
    "Ticker": "-",
    "Identifier": "480790AA2",
    "Weight": "0.14",
-   "Market Value": "5182751.32",
+   "Market Value": "5182205.61",
    "Shares Held": "4943000",
    "Asset Category": "Fixed Income"
   },
@@ -1134,7 +1143,7 @@
    "Ticker": "-",
    "Identifier": "518021ZR4",
    "Weight": "0.14",
-   "Market Value": "5371485.01",
+   "Market Value": "5369867.61",
    "Shares Held": "5345000",
    "Asset Category": "Fixed Income"
   },
@@ -1143,7 +1152,7 @@
    "Ticker": "-",
    "Identifier": "54628CUH3",
    "Weight": "0.14",
-   "Market Value": "5358890.14",
+   "Market Value": "5356175.42",
    "Shares Held": "6570000",
    "Asset Category": "Fixed Income"
   },
@@ -1152,7 +1161,7 @@
    "Ticker": "-",
    "Identifier": "59561TAC7",
    "Weight": "0.14",
-   "Market Value": "5247429.97",
+   "Market Value": "5244464.29",
    "Shares Held": "5620000",
    "Asset Category": "Fixed Income"
   },
@@ -1161,7 +1170,7 @@
    "Ticker": "-",
    "Identifier": "63607WCF9",
    "Weight": "0.14",
-   "Market Value": "5460561.21",
+   "Market Value": "5460617.76",
    "Shares Held": "5284589.15",
    "Asset Category": "Fixed Income"
   },
@@ -1170,7 +1179,7 @@
    "Ticker": "-",
    "Identifier": "63608TAL4",
    "Weight": "0.14",
-   "Market Value": "5491143.71",
+   "Market Value": "5493373.54",
    "Shares Held": "5569000",
    "Asset Category": "Fixed Income"
   },
@@ -1179,7 +1188,7 @@
    "Ticker": "-",
    "Identifier": "6461362C4",
    "Weight": "0.14",
-   "Market Value": "5404168.8",
+   "Market Value": "5403810.24",
    "Shares Held": "5400000",
    "Asset Category": "Fixed Income"
   },
@@ -1197,7 +1206,7 @@
    "Ticker": "-",
    "Identifier": "767121FK7",
    "Weight": "0.14",
-   "Market Value": "5493985.52",
+   "Market Value": "5492186.99",
    "Shares Held": "5380000",
    "Asset Category": "Fixed Income"
   },
@@ -1215,7 +1224,7 @@
    "Ticker": "-",
    "Identifier": "93974FBU6",
    "Weight": "0.14",
-   "Market Value": "5307292.5",
+   "Market Value": "5306548.5",
    "Shares Held": "5000000",
    "Asset Category": "Fixed Income"
   },
@@ -1224,7 +1233,7 @@
    "Ticker": "-",
    "Identifier": "167591DL7",
    "Weight": "0.13",
-   "Market Value": "4808474.88",
+   "Market Value": "4806866.05",
    "Shares Held": "4750000",
    "Asset Category": "Fixed Income"
   },
@@ -1233,7 +1242,7 @@
    "Ticker": "-",
    "Identifier": "35547AAA1",
    "Weight": "0.13",
-   "Market Value": "5061296.66",
+   "Market Value": "5057963.93",
    "Shares Held": "5260000",
    "Asset Category": "Fixed Income"
   },
@@ -1242,7 +1251,7 @@
    "Ticker": "-",
    "Identifier": "425099AB4",
    "Weight": "0.13",
-   "Market Value": "4857093.29",
+   "Market Value": "4881106.58",
    "Shares Held": "5740000",
    "Asset Category": "Fixed Income"
   },
@@ -1251,7 +1260,7 @@
    "Ticker": "-",
    "Identifier": "442349HU3",
    "Weight": "0.13",
-   "Market Value": "5094315",
+   "Market Value": "5091866",
    "Shares Held": "5000000",
    "Asset Category": "Fixed Income"
   },
@@ -1260,7 +1269,7 @@
    "Ticker": "-",
    "Identifier": "452153RJ0",
    "Weight": "0.13",
-   "Market Value": "5118153.85",
+   "Market Value": "5112183.83",
    "Shares Held": "5080000",
    "Asset Category": "Fixed Income"
   },
@@ -1278,7 +1287,7 @@
    "Ticker": "-",
    "Identifier": "46613SUM0",
    "Weight": "0.13",
-   "Market Value": "4908544.5",
+   "Market Value": "4912614",
    "Shares Held": "5000000",
    "Asset Category": "Fixed Income"
   },
@@ -1287,7 +1296,7 @@
    "Ticker": "-",
    "Identifier": "56678TAA7",
    "Weight": "0.13",
-   "Market Value": "4966169.54",
+   "Market Value": "4964526.11",
    "Shares Held": "6080000",
    "Asset Category": "Fixed Income"
   },
@@ -1296,8 +1305,17 @@
    "Ticker": "-",
    "Identifier": "592250DM3",
    "Weight": "0.13",
-   "Market Value": "5007907.5",
+   "Market Value": "5101615.84",
    "Shares Held": "5360000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "NEW HOPE CULTURAL ED FACS FIN NHPFAC 11/54 FIXED OID 6.375",
+   "Ticker": "-",
+   "Identifier": "64542UJB1",
+   "Weight": "0.13",
+   "Market Value": "4973563.95",
+   "Shares Held": "5055000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1305,7 +1323,7 @@
    "Ticker": "-",
    "Identifier": "74514L3G0",
    "Weight": "0.13",
-   "Market Value": "4986559.1",
+   "Market Value": "4985502.08",
    "Shares Held": "4941668",
    "Asset Category": "Fixed Income"
   },
@@ -1314,8 +1332,17 @@
    "Ticker": "-",
    "Identifier": "745160UE9",
    "Weight": "0.13",
-   "Market Value": "5022460.8",
+   "Market Value": "5029720.25",
    "Shares Held": "5880000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "PUERTO RICO SALES TAX FING COR PRCGEN 07/51 ZEROCPNOID 0",
+   "Ticker": "-",
+   "Identifier": "74529JQH1",
+   "Weight": "0.13",
+   "Market Value": "4877299.26",
+   "Shares Held": "19810000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1323,7 +1350,7 @@
    "Ticker": "-",
    "Identifier": "84136HAU7",
    "Weight": "0.13",
-   "Market Value": "4959626.84",
+   "Market Value": "4957188.95",
    "Shares Held": "4930000",
    "Asset Category": "Fixed Income"
   },
@@ -1332,7 +1359,7 @@
    "Ticker": "-",
    "Identifier": "84136HCT8",
    "Weight": "0.13",
-   "Market Value": "4882771.28",
+   "Market Value": "4882008.26",
    "Shares Held": "4710000",
    "Asset Category": "Fixed Income"
   },
@@ -1350,7 +1377,7 @@
    "Ticker": "-",
    "Identifier": "97712DQT6",
    "Weight": "0.13",
-   "Market Value": "4931298",
+   "Market Value": "4932012",
    "Shares Held": "5000000",
    "Asset Category": "Fixed Income"
   },
@@ -1359,7 +1386,7 @@
    "Ticker": "-",
    "Identifier": "05786PAA1",
    "Weight": "0.12",
-   "Market Value": "4592822.68",
+   "Market Value": "4600386.31",
    "Shares Held": "4610000",
    "Asset Category": "Fixed Income"
   },
@@ -1368,7 +1395,7 @@
    "Ticker": "-",
    "Identifier": "128423EY2",
    "Weight": "0.12",
-   "Market Value": "4502103.43",
+   "Market Value": "4503376.2",
    "Shares Held": "4635000",
    "Asset Category": "Fixed Income"
   },
@@ -1386,7 +1413,7 @@
    "Ticker": "-",
    "Identifier": "167505D29",
    "Weight": "0.12",
-   "Market Value": "4615054.92",
+   "Market Value": "4613788.87",
    "Shares Held": "5040000",
    "Asset Category": "Fixed Income"
   },
@@ -1395,7 +1422,7 @@
    "Ticker": "-",
    "Identifier": "249271GV3",
    "Weight": "0.12",
-   "Market Value": "4605374.85",
+   "Market Value": "4605343.99",
    "Shares Held": "4605000",
    "Asset Category": "Fixed Income"
   },
@@ -1404,7 +1431,7 @@
    "Ticker": "-",
    "Identifier": "267045GX4",
    "Weight": "0.12",
-   "Market Value": "4684538.5",
+   "Market Value": "4684305.5",
    "Shares Held": "5000000",
    "Asset Category": "Fixed Income"
   },
@@ -1413,7 +1440,7 @@
    "Ticker": "-",
    "Identifier": "292723DZ3",
    "Weight": "0.12",
-   "Market Value": "4741202.19",
+   "Market Value": "4741732.65",
    "Shares Held": "4530000",
    "Asset Category": "Fixed Income"
   },
@@ -1422,7 +1449,7 @@
    "Ticker": "-",
    "Identifier": "3137HH6N6",
    "Weight": "0.12",
-   "Market Value": "4762236.3",
+   "Market Value": "4751933.7",
    "Shares Held": "5443334.63",
    "Asset Category": "Fixed Income"
   },
@@ -1431,7 +1458,7 @@
    "Ticker": "-",
    "Identifier": "3137HMC57",
    "Weight": "0.12",
-   "Market Value": "4766904.78",
+   "Market Value": "4759172.05",
    "Shares Held": "4841429.39",
    "Asset Category": "Fixed Income"
   },
@@ -1440,7 +1467,7 @@
    "Ticker": "-",
    "Identifier": "57585BHM3",
    "Weight": "0.12",
-   "Market Value": "4783225.47",
+   "Market Value": "4781978.35",
    "Shares Held": "4760000",
    "Asset Category": "Fixed Income"
   },
@@ -1449,7 +1476,7 @@
    "Ticker": "-",
    "Identifier": "57665NAG0",
    "Weight": "0.12",
-   "Market Value": "4749177.74",
+   "Market Value": "4749840.06",
    "Shares Held": "4870000",
    "Asset Category": "Fixed Income"
   },
@@ -1458,7 +1485,7 @@
    "Ticker": "-",
    "Identifier": "63607WAE4",
    "Weight": "0.12",
-   "Market Value": "4597722.01",
+   "Market Value": "4595577.64",
    "Shares Held": "4798331.12",
    "Asset Category": "Fixed Income"
   },
@@ -1485,7 +1512,7 @@
    "Ticker": "-",
    "Identifier": "7092354G7",
    "Weight": "0.12",
-   "Market Value": "4558083.2",
+   "Market Value": "4556907.92",
    "Shares Held": "4425000",
    "Asset Category": "Fixed Income"
   },
@@ -1494,7 +1521,7 @@
    "Ticker": "-",
    "Identifier": "745160UD1",
    "Weight": "0.12",
-   "Market Value": "4710570.5",
+   "Market Value": "4709061.53",
    "Shares Held": "4695000",
    "Asset Category": "Fixed Income"
   },
@@ -1503,7 +1530,7 @@
    "Ticker": "-",
    "Identifier": "83715BFU6",
    "Weight": "0.12",
-   "Market Value": "4749860.35",
+   "Market Value": "4749855.6",
    "Shares Held": "4750000",
    "Asset Category": "Fixed Income"
   },
@@ -1512,7 +1539,7 @@
    "Ticker": "-",
    "Identifier": "88256FAK8",
    "Weight": "0.12",
-   "Market Value": "4685442.33",
+   "Market Value": "4683117.77",
    "Shares Held": "4575000",
    "Asset Category": "Fixed Income"
   },
@@ -1521,7 +1548,7 @@
    "Ticker": "-",
    "Identifier": "93978T4M8",
    "Weight": "0.12",
-   "Market Value": "4581477",
+   "Market Value": "4579224.3",
    "Shares Held": "5073658.4",
    "Asset Category": "Fixed Income"
   },
@@ -1530,7 +1557,7 @@
    "Ticker": "-",
    "Identifier": "93978TS59",
    "Weight": "0.12",
-   "Market Value": "4564809.05",
+   "Market Value": "4562795.07",
    "Shares Held": "4869393.51",
    "Asset Category": "Fixed Income"
   },
@@ -1539,7 +1566,7 @@
    "Ticker": "-",
    "Identifier": "95648VBV0",
    "Weight": "0.12",
-   "Market Value": "4491542.9",
+   "Market Value": "4490692.89",
    "Shares Held": "4495000",
    "Asset Category": "Fixed Income"
   },
@@ -1548,7 +1575,7 @@
    "Ticker": "-",
    "Identifier": "050195XB7",
    "Weight": "0.11",
-   "Market Value": "4171849.5",
+   "Market Value": "4169406",
    "Shares Held": "5000000",
    "Asset Category": "Fixed Income"
   },
@@ -1557,7 +1584,7 @@
    "Ticker": "-",
    "Identifier": "12008EXS0",
    "Weight": "0.11",
-   "Market Value": "4391392.46",
+   "Market Value": "4388790.82",
    "Shares Held": "4505000",
    "Asset Category": "Fixed Income"
   },
@@ -1566,7 +1593,7 @@
    "Ticker": "-",
    "Identifier": "13013JKD7",
    "Weight": "0.11",
-   "Market Value": "4197037.74",
+   "Market Value": "4211925.79",
    "Shares Held": "4175000",
    "Asset Category": "Fixed Income"
   },
@@ -1575,7 +1602,7 @@
    "Ticker": "-",
    "Identifier": "167505ZM1",
    "Weight": "0.11",
-   "Market Value": "4376005.23",
+   "Market Value": "4373608.69",
    "Shares Held": "4795000",
    "Asset Category": "Fixed Income"
   },
@@ -1584,7 +1611,7 @@
    "Ticker": "-",
    "Identifier": "19648FSH8",
    "Weight": "0.11",
-   "Market Value": "4102316.36",
+   "Market Value": "4076858.32",
    "Shares Held": "4965000",
    "Asset Category": "Fixed Income"
   },
@@ -1593,7 +1620,7 @@
    "Ticker": "-",
    "Identifier": "196502AZ1",
    "Weight": "0.11",
-   "Market Value": "4294913.85",
+   "Market Value": "4292827.65",
    "Shares Held": "4500000",
    "Asset Category": "Fixed Income"
   },
@@ -1602,7 +1629,7 @@
    "Ticker": "-",
    "Identifier": "3137HJZX8",
    "Weight": "0.11",
-   "Market Value": "4206575.65",
+   "Market Value": "4199671.25",
    "Shares Held": "4356093.33",
    "Asset Category": "Fixed Income"
   },
@@ -1611,7 +1638,7 @@
    "Ticker": "-",
    "Identifier": "546399UX2",
    "Weight": "0.11",
-   "Market Value": "4224940.08",
+   "Market Value": "4215399.93",
    "Shares Held": "4410000",
    "Asset Category": "Fixed Income"
   },
@@ -1629,7 +1656,7 @@
    "Ticker": "-",
    "Identifier": "63607WAC8",
    "Weight": "0.11",
-   "Market Value": "4338450.08",
+   "Market Value": "4336431.03",
    "Shares Held": "4442356.81",
    "Asset Category": "Fixed Income"
   },
@@ -1647,7 +1674,7 @@
    "Ticker": "-",
    "Identifier": "650116GN0",
    "Weight": "0.11",
-   "Market Value": "4227947.52",
+   "Market Value": "4226574.71",
    "Shares Held": "3910000",
    "Asset Category": "Fixed Income"
   },
@@ -1656,7 +1683,7 @@
    "Ticker": "-",
    "Identifier": "67884XCH8",
    "Weight": "0.11",
-   "Market Value": "4054077.27",
+   "Market Value": "4052355.41",
    "Shares Held": "4240000",
    "Asset Category": "Fixed Income"
   },
@@ -1674,7 +1701,7 @@
    "Ticker": "-",
    "Identifier": "74439YJR3",
    "Weight": "0.11",
-   "Market Value": "4225800.62",
+   "Market Value": "4224623.23",
    "Shares Held": "4190000",
    "Asset Category": "Fixed Income"
   },
@@ -1683,7 +1710,7 @@
    "Ticker": "-",
    "Identifier": "74446DAJ7",
    "Weight": "0.11",
-   "Market Value": "4104086.23",
+   "Market Value": "4101531.29",
    "Shares Held": "5115000",
    "Asset Category": "Fixed Income"
   },
@@ -1697,30 +1724,12 @@
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "PUERTO RICO ELEC PWR AUTH PWRR PRCPWR 07/37 FIXED 5",
-   "Ticker": "-",
-   "Identifier": "74526QKX9",
-   "Weight": "0.11",
-   "Market Value": "4131781.25",
-   "Shares Held": "6065000",
-   "Asset Category": "Fixed Income"
-  },
-  {
    "Name": "PUERTO RICO SALES TAX FING COR PRCGEN 07/58 FIXED OID 5",
    "Ticker": "-",
    "Identifier": "74529JPX7",
    "Weight": "0.11",
-   "Market Value": "4074609.45",
+   "Market Value": "4074014.5",
    "Shares Held": "4430000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "PUERTO RICO SALES TAX FING COR PRCGEN 07/51 ZEROCPNOID 0",
-   "Ticker": "-",
-   "Identifier": "74529JQH1",
-   "Weight": "0.11",
-   "Market Value": "4275279.19",
-   "Shares Held": "17310000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1728,7 +1737,7 @@
    "Ticker": "-",
    "Identifier": "93976ACR1",
    "Weight": "0.11",
-   "Market Value": "4080835.92",
+   "Market Value": "4079372.22",
    "Shares Held": "4040000",
    "Asset Category": "Fixed Income"
   },
@@ -1737,7 +1746,7 @@
    "Ticker": "-",
    "Identifier": "04110FAA3",
    "Weight": "0.1",
-   "Market Value": "3980062.04",
+   "Market Value": "3977918.89",
    "Shares Held": "4155000",
    "Asset Category": "Fixed Income"
   },
@@ -1746,7 +1755,7 @@
    "Ticker": "-",
    "Identifier": "05786PAB9",
    "Weight": "0.1",
-   "Market Value": "3790897.9",
+   "Market Value": "3797216.79",
    "Shares Held": "3865000",
    "Asset Category": "Fixed Income"
   },
@@ -1755,7 +1764,7 @@
    "Ticker": "-",
    "Identifier": "05786PAC7",
    "Weight": "0.1",
-   "Market Value": "3662161.42",
+   "Market Value": "3667375.34",
    "Shares Held": "3820000",
    "Asset Category": "Fixed Income"
   },
@@ -1764,7 +1773,7 @@
    "Ticker": "-",
    "Identifier": "13013FAM6",
    "Weight": "0.1",
-   "Market Value": "3934837.13",
+   "Market Value": "3933918.68",
    "Shares Held": "5425000",
    "Asset Category": "Fixed Income"
   },
@@ -1773,7 +1782,7 @@
    "Ticker": "-",
    "Identifier": "269696SF8",
    "Weight": "0.1",
-   "Market Value": "3758198.85",
+   "Market Value": "3761592.75",
    "Shares Held": "4500000",
    "Asset Category": "Fixed Income"
   },
@@ -1782,7 +1791,7 @@
    "Ticker": "-",
    "Identifier": "386246HK1",
    "Weight": "0.1",
-   "Market Value": "3796511.2",
+   "Market Value": "3794125.6",
    "Shares Held": "4000000",
    "Asset Category": "Fixed Income"
   },
@@ -1791,7 +1800,7 @@
    "Ticker": "-",
    "Identifier": "407272Y49",
    "Weight": "0.1",
-   "Market Value": "3667180.22",
+   "Market Value": "3664969.5",
    "Shares Held": "4100000",
    "Asset Category": "Fixed Income"
   },
@@ -1800,7 +1809,7 @@
    "Ticker": "-",
    "Identifier": "442349KY1",
    "Weight": "0.1",
-   "Market Value": "3733254.72",
+   "Market Value": "3732981.12",
    "Shares Held": "3600000",
    "Asset Category": "Fixed Income"
   },
@@ -1809,7 +1818,7 @@
    "Ticker": "-",
    "Identifier": "45471ATE2",
    "Weight": "0.1",
-   "Market Value": "3696543.49",
+   "Market Value": "3692235.25",
    "Shares Held": "4645000",
    "Asset Category": "Fixed Income"
   },
@@ -1818,8 +1827,17 @@
    "Ticker": "-",
    "Identifier": "517845TK9",
    "Weight": "0.1",
-   "Market Value": "4020821.53",
+   "Market Value": "4019744.76",
    "Shares Held": "3950000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "MET TRANSPRTN AUTH NY REVENUE MTATRN 11/50 ADJUSTABLE VAR",
+   "Ticker": "-",
+   "Identifier": "59261AWK9",
+   "Weight": "0.1",
+   "Market Value": "3800000",
+   "Shares Held": "3800000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1827,7 +1845,7 @@
    "Ticker": "-",
    "Identifier": "59561TAQ6",
    "Weight": "0.1",
-   "Market Value": "3907844.69",
+   "Market Value": "3905597.95",
    "Shares Held": "4985000",
    "Asset Category": "Fixed Income"
   },
@@ -1836,7 +1854,7 @@
    "Ticker": "-",
    "Identifier": "64972JJD1",
    "Weight": "0.1",
-   "Market Value": "3793621.7",
+   "Market Value": "3792625.85",
    "Shares Held": "3775000",
    "Asset Category": "Fixed Income"
   },
@@ -1845,7 +1863,7 @@
    "Ticker": "-",
    "Identifier": "650116AV8",
    "Weight": "0.1",
-   "Market Value": "3657794.69",
+   "Market Value": "3655612.8",
    "Shares Held": "3840000",
    "Asset Category": "Fixed Income"
   },
@@ -1854,8 +1872,17 @@
    "Ticker": "-",
    "Identifier": "74442PP58",
    "Weight": "0.1",
-   "Market Value": "3901461.64",
+   "Market Value": "3901178.75",
    "Shares Held": "10675000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "PUERTO RICO ELEC PWR AUTH PWRR PRCPWR 07/37 FIXED 5",
+   "Ticker": "-",
+   "Identifier": "74526QKX9",
+   "Weight": "0.1",
+   "Market Value": "3919506.25",
+   "Shares Held": "6065000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1863,7 +1890,7 @@
    "Ticker": "-",
    "Identifier": "74529JRL1",
    "Weight": "0.1",
-   "Market Value": "3691154.36",
+   "Market Value": "3690611.93",
    "Shares Held": "4125000",
    "Asset Category": "Fixed Income"
   },
@@ -1872,7 +1899,7 @@
    "Ticker": "-",
    "Identifier": "81782QAB2",
    "Weight": "0.1",
-   "Market Value": "3890966.32",
+   "Market Value": "3888700.33",
    "Shares Held": "4265000",
    "Asset Category": "Fixed Income"
   },
@@ -1881,7 +1908,7 @@
    "Ticker": "-",
    "Identifier": "86480TAC8",
    "Weight": "0.1",
-   "Market Value": "3994688.4",
+   "Market Value": "3992483.2",
    "Shares Held": "4000000",
    "Asset Category": "Fixed Income"
   },
@@ -1890,7 +1917,7 @@
    "Ticker": "-",
    "Identifier": "88256FAV4",
    "Weight": "0.1",
-   "Market Value": "3743208.29",
+   "Market Value": "3741162.34",
    "Shares Held": "3565000",
    "Asset Category": "Fixed Income"
   },
@@ -1899,8 +1926,17 @@
    "Ticker": "-",
    "Identifier": "914302KP8",
    "Weight": "0.1",
-   "Market Value": "3844055.2",
+   "Market Value": "3841966.8",
    "Shares Held": "4000000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "ARIZONA ST INDL DEV AUTH EDU R AZSEDU 07/50 FIXED OID 5.375",
+   "Ticker": "-",
+   "Identifier": "04052BAN4",
+   "Weight": "0.09",
+   "Market Value": "3299282.62",
+   "Shares Held": "3525000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1908,7 +1944,7 @@
    "Ticker": "-",
    "Identifier": "084538JJ7",
    "Weight": "0.09",
-   "Market Value": "3562162.14",
+   "Market Value": "3558704.83",
    "Shares Held": "4449000",
    "Asset Category": "Fixed Income"
   },
@@ -1917,7 +1953,7 @@
    "Ticker": "-",
    "Identifier": "09182TFT9",
    "Weight": "0.09",
-   "Market Value": "3408374.55",
+   "Market Value": "3407536.05",
    "Shares Held": "3330000",
    "Asset Category": "Fixed Income"
   },
@@ -1926,7 +1962,7 @@
    "Ticker": "-",
    "Identifier": "09182TGW1",
    "Weight": "0.09",
-   "Market Value": "3520853.15",
+   "Market Value": "3519008.5",
    "Shares Held": "3430000",
    "Asset Category": "Fixed Income"
   },
@@ -1935,7 +1971,7 @@
    "Ticker": "-",
    "Identifier": "123550GT6",
    "Weight": "0.09",
-   "Market Value": "3343352.01",
+   "Market Value": "3342280.98",
    "Shares Held": "3515000",
    "Asset Category": "Fixed Income"
   },
@@ -1944,7 +1980,7 @@
    "Ticker": "-",
    "Identifier": "126292CB5",
    "Weight": "0.09",
-   "Market Value": "3363754.29",
+   "Market Value": "3361422.25",
    "Shares Held": "5855000",
    "Asset Category": "Fixed Income"
   },
@@ -1953,7 +1989,7 @@
    "Ticker": "-",
    "Identifier": "13033DAG0",
    "Weight": "0.09",
-   "Market Value": "3519703.15",
+   "Market Value": "3518227.5",
    "Shares Held": "3573879.23",
    "Asset Category": "Fixed Income"
   },
@@ -1962,7 +1998,7 @@
    "Ticker": "-",
    "Identifier": "13033DAJ4",
    "Weight": "0.09",
-   "Market Value": "3638042.25",
+   "Market Value": "3635914.12",
    "Shares Held": "3962258.83",
    "Asset Category": "Fixed Income"
   },
@@ -1971,7 +2007,7 @@
    "Ticker": "-",
    "Identifier": "19648FRW6",
    "Weight": "0.09",
-   "Market Value": "3527239.27",
+   "Market Value": "3524992.03",
    "Shares Held": "4465000",
    "Asset Category": "Fixed Income"
   },
@@ -1980,7 +2016,7 @@
    "Ticker": "-",
    "Identifier": "20786LDT5",
    "Weight": "0.09",
-   "Market Value": "3507773.83",
+   "Market Value": "3508410.68",
    "Shares Held": "9752561",
    "Asset Category": "Fixed Income"
   },
@@ -1989,7 +2025,7 @@
    "Ticker": "-",
    "Identifier": "418338AB5",
    "Weight": "0.09",
-   "Market Value": "3572292.88",
+   "Market Value": "3564574.92",
    "Shares Held": "4220000",
    "Asset Category": "Fixed Income"
   },
@@ -1998,7 +2034,7 @@
    "Ticker": "-",
    "Identifier": "419794J37",
    "Weight": "0.09",
-   "Market Value": "3389265.85",
+   "Market Value": "3387368.34",
    "Shares Held": "3440000",
    "Asset Category": "Fixed Income"
   },
@@ -2007,7 +2043,7 @@
    "Ticker": "-",
    "Identifier": "472682ZS5",
    "Weight": "0.09",
-   "Market Value": "3579362.59",
+   "Market Value": "3577305.47",
    "Shares Held": "3630000",
    "Asset Category": "Fixed Income"
   },
@@ -2016,7 +2052,7 @@
    "Ticker": "-",
    "Identifier": "49717MAF9",
    "Weight": "0.09",
-   "Market Value": "3367289.1",
+   "Market Value": "3365709.55",
    "Shares Held": "3500000",
    "Asset Category": "Fixed Income"
   },
@@ -2025,7 +2061,7 @@
    "Ticker": "-",
    "Identifier": "57421CSW5",
    "Weight": "0.09",
-   "Market Value": "3363393.19",
+   "Market Value": "3362427.71",
    "Shares Held": "3335000",
    "Asset Category": "Fixed Income"
   },
@@ -2034,7 +2070,7 @@
    "Ticker": "-",
    "Identifier": "57422FAE6",
    "Weight": "0.09",
-   "Market Value": "3581709.46",
+   "Market Value": "3581314.64",
    "Shares Held": "3980000",
    "Asset Category": "Fixed Income"
   },
@@ -2043,7 +2079,7 @@
    "Ticker": "-",
    "Identifier": "592250CN2",
    "Weight": "0.09",
-   "Market Value": "3326486.94",
+   "Market Value": "3326337.98",
    "Shares Held": "3325000",
    "Asset Category": "Fixed Income"
   },
@@ -2070,7 +2106,7 @@
    "Ticker": "-",
    "Identifier": "60635H3D9",
    "Weight": "0.09",
-   "Market Value": "3561121.07",
+   "Market Value": "3559757.06",
    "Shares Held": "4420000",
    "Asset Category": "Fixed Income"
   },
@@ -2079,7 +2115,7 @@
    "Ticker": "-",
    "Identifier": "60637B5A4",
    "Weight": "0.09",
-   "Market Value": "3272465.81",
+   "Market Value": "3271351.47",
    "Shares Held": "3080000",
    "Asset Category": "Fixed Income"
   },
@@ -2088,7 +2124,7 @@
    "Ticker": "-",
    "Identifier": "64578CAH4",
    "Weight": "0.09",
-   "Market Value": "3579698.27",
+   "Market Value": "3579673.96",
    "Shares Held": "3575000",
    "Asset Category": "Fixed Income"
   },
@@ -2106,7 +2142,7 @@
    "Ticker": "-",
    "Identifier": "650116CN4",
    "Weight": "0.09",
-   "Market Value": "3530929.28",
+   "Market Value": "3530606.6",
    "Shares Held": "3515000",
    "Asset Category": "Fixed Income"
   },
@@ -2115,7 +2151,7 @@
    "Ticker": "-",
    "Identifier": "697528AR8",
    "Weight": "0.09",
-   "Market Value": "3620399.65",
+   "Market Value": "3620385.53",
    "Shares Held": "3620000",
    "Asset Category": "Fixed Income"
   },
@@ -2124,7 +2160,7 @@
    "Ticker": "-",
    "Identifier": "71885FFF9",
    "Weight": "0.09",
-   "Market Value": "3465911.84",
+   "Market Value": "3465322.91",
    "Shares Held": "3690000",
    "Asset Category": "Fixed Income"
   },
@@ -2133,7 +2169,7 @@
    "Ticker": "-",
    "Identifier": "74442PS97",
    "Weight": "0.09",
-   "Market Value": "3338090",
+   "Market Value": "3337229",
    "Shares Held": "3500000",
    "Asset Category": "Fixed Income"
   },
@@ -2142,17 +2178,8 @@
    "Ticker": "-",
    "Identifier": "74443UCA9",
    "Weight": "0.09",
-   "Market Value": "3508356.85",
+   "Market Value": "3507590.05",
    "Shares Held": "3465000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "PUERTO RICO ELEC PWR AUTH PWRR PRCPWR 07/40 FIXED OID 5.25",
-   "Ticker": "-",
-   "Identifier": "74526QVX7",
-   "Weight": "0.09",
-   "Market Value": "3375593.75",
-   "Shares Held": "4955000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -2160,7 +2187,7 @@
    "Ticker": "-",
    "Identifier": "77356HAE0",
    "Weight": "0.09",
-   "Market Value": "3456718.53",
+   "Market Value": "3455889.81",
    "Shares Held": "3255000",
    "Asset Category": "Fixed Income"
   },
@@ -2169,17 +2196,8 @@
    "Ticker": "-",
    "Identifier": "92028RAF2",
    "Weight": "0.09",
-   "Market Value": "3462378.17",
+   "Market Value": "3479698.69",
    "Shares Held": "3945000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "ARIZONA ST INDL DEV AUTH EDU R AZSEDU 07/50 FIXED OID 5.375",
-   "Ticker": "-",
-   "Identifier": "04052BAN4",
-   "Weight": "0.08",
-   "Market Value": "3241887.86",
-   "Shares Held": "3525000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -2187,7 +2205,7 @@
    "Ticker": "-",
    "Identifier": "12008EXW1",
    "Weight": "0.08",
-   "Market Value": "3082235.18",
+   "Market Value": "3081730.16",
    "Shares Held": "3070000",
    "Asset Category": "Fixed Income"
   },
@@ -2196,7 +2214,7 @@
    "Ticker": "-",
    "Identifier": "126292AS0",
    "Weight": "0.08",
-   "Market Value": "3219438.77",
+   "Market Value": "3217326.48",
    "Shares Held": "4615000",
    "Asset Category": "Fixed Income"
   },
@@ -2205,7 +2223,7 @@
    "Ticker": "-",
    "Identifier": "13033DAL9",
    "Weight": "0.08",
-   "Market Value": "3030639.31",
+   "Market Value": "3029043.38",
    "Shares Held": "3056158.54",
    "Asset Category": "Fixed Income"
   },
@@ -2214,7 +2232,7 @@
    "Ticker": "-",
    "Identifier": "167505ZL3",
    "Weight": "0.08",
-   "Market Value": "3210458.5",
+   "Market Value": "3208709.11",
    "Shares Held": "3265000",
    "Asset Category": "Fixed Income"
   },
@@ -2223,7 +2241,7 @@
    "Ticker": "-",
    "Identifier": "167591CJ3",
    "Weight": "0.08",
-   "Market Value": "2920729.8",
+   "Market Value": "2918787.3",
    "Shares Held": "3000000",
    "Asset Category": "Fixed Income"
   },
@@ -2241,26 +2259,8 @@
    "Ticker": "-",
    "Identifier": "2510934Q0",
    "Weight": "0.08",
-   "Market Value": "2961422.4",
+   "Market Value": "2961050.66",
    "Shares Held": "2955000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "ENERGY S E AL A COOPERATIVE DI ESDPWR 07/54 ADJUSTABLE VAR",
-   "Ticker": "-",
-   "Identifier": "292723BN2",
-   "Weight": "0.08",
-   "Market Value": "2996468.18",
-   "Shares Held": "2875000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "FREDDIE MAC MULTIFAMILY FRETE 2026 ML36 AUS",
-   "Ticker": "-",
-   "Identifier": "3137GBHZ1",
-   "Weight": "0.08",
-   "Market Value": "3247403.02",
-   "Shares Held": "3222290.42",
    "Asset Category": "Fixed Income"
   }
  ]

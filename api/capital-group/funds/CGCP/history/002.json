@@ -2,7 +2,7 @@
  "ticker": "CGCP",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1199,
+ "totalRows": 1200,
  "headers": [
   "Date",
   "NAV",
@@ -1203,6 +1203,12 @@
    "NAV": "21.29",
    "Market Price": "21.29",
    "Premium/Discount": "-0.01"
+  },
+  {
+   "Date": "Dec 02 2026",
+   "NAV": "21.28",
+   "Market Price": "21.29",
+   "Premium/Discount": "0.07"
   }
  ]
 }
