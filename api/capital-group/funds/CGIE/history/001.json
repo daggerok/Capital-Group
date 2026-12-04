@@ -2,7 +2,7 @@
  "ticker": "CGIE",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 800,
+ "totalRows": 801,
  "headers": [
   "Date",
   "NAV",
@@ -4809,6 +4809,12 @@
    "NAV": "35.38",
    "Market Price": "35.51",
    "Premium/Discount": "0.36"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "NAV": "35.56",
+   "Market Price": "35.6",
+   "Premium/Discount": "0.1"
   }
  ]
 }

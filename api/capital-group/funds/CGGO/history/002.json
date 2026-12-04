@@ -2,7 +2,7 @@
  "ticker": "CGGO",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1200,
+ "totalRows": 1201,
  "headers": [
   "Date",
   "NAV",
@@ -1209,6 +1209,12 @@
    "NAV": "37.54",
    "Market Price": "37.59",
    "Premium/Discount": "0.13"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "NAV": "37.79",
+   "Market Price": "37.86",
+   "Premium/Discount": "0.18"
   }
  ]
 }

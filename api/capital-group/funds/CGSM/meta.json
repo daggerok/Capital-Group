@@ -33,26 +33,26 @@
  "nav": {
   "display": "$26.03",
   "value": 26.03,
-  "asOfDate": "Dec 02 2026"
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": "$26.04",
-  "value": 26.04,
-  "asOfDate": "Dec 02 2026"
+  "display": "$26.08",
+  "value": 26.08,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
-  "display": "0.05%",
-  "value": 0.05
+  "display": "0.19%",
+  "value": 0.19
  },
  "aum": {
-  "display": "$1,853.60 M",
-  "value": 1853600000,
-  "asOfDate": "Dec 02 2026",
+  "display": "$1,857.00 M",
+  "value": 1857000000,
+  "asOfDate": "Dec 03 2026",
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 2.75,
-  "dividendYieldText": "2.75%",
+  "dividendYield": 2.74,
+  "dividendYieldText": "2.74%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "distributionRate": 2.89,
   "secYield": 3.22,
@@ -63,7 +63,7 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 02 2026",
+   "asOfDate": "Dec 03 2026",
    "mo1": -1.85,
    "mo1Text": "-1.85%",
    "qtd": 1.6,
@@ -78,8 +78,8 @@
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 4.39,
-   "sinceInceptionText": "4.39%"
+   "sinceInception": 4.38,
+   "sinceInceptionText": "4.38%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -263,9 +263,9 @@
    "holdings/005.json"
   ],
   "pageSize": 250,
-  "totalRows": 1185,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "totalRows": 1198,
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -273,8 +273,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 800,
-  "asOf": "Dec 02 2026",
+  "totalRows": 801,
+  "asOf": "Dec 03 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

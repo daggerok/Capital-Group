@@ -2,7 +2,7 @@
  "ticker": "CGBI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 10,
+ "totalRows": 11,
  "headers": [
   "Date",
   "Close",
@@ -66,9 +66,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "25.1964",
+   "Close": "25.200001",
    "Adj Close": "25.2",
-   "Volume": "17310"
+   "Volume": "17300"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "25.1569",
+   "Adj Close": "25.16",
+   "Volume": "18152"
   }
  ]
 }

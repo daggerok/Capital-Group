@@ -2,7 +2,7 @@
  "ticker": "CGGR",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1200,
+ "totalRows": 1201,
  "headers": [
   "Date",
   "NAV",
@@ -1209,6 +1209,12 @@
    "NAV": "45.86",
    "Market Price": "45.88",
    "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "NAV": "46.12",
+   "Market Price": "46.15",
+   "Premium/Discount": "0.06"
   }
  ]
 }

@@ -31,23 +31,23 @@
   "net": 0.45
  },
  "nav": {
-  "display": "$25.24",
-  "value": 25.24,
-  "asOfDate": "Dec 02 2026"
+  "display": "$25.23",
+  "value": 25.23,
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": "$25.31",
-  "value": 25.31,
-  "asOfDate": "Dec 02 2026"
+  "display": "$25.27",
+  "value": 25.27,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
-  "display": "0.26%",
-  "value": 0.26
+  "display": "0.15%",
+  "value": 0.15
  },
  "aum": {
-  "display": "$401.40 M",
-  "value": 401400000,
-  "asOfDate": "Dec 02 2026",
+  "display": "$401.20 M",
+  "value": 401200000,
+  "asOfDate": "Dec 03 2026",
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 02 2026",
+   "asOfDate": "Dec 03 2026",
    "mo1": -1.21,
    "mo1Text": "-1.21%",
-   "qtd": 1.73,
-   "qtdText": "1.73%",
-   "ytd": 0.74,
-   "ytdText": "0.74%",
-   "yr1": 0.67,
-   "yr1Text": "0.67%",
+   "qtd": 1.69,
+   "qtdText": "1.69%",
+   "ytd": 0.7,
+   "ytdText": "0.70%",
+   "yr1": 0.63,
+   "yr1Text": "0.63%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 3.3,
-   "sinceInceptionText": "3.30%"
+   "sinceInception": 3.28,
+   "sinceInceptionText": "3.28%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -225,8 +225,8 @@
   ],
   "pageSize": 250,
   "totalRows": 415,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -234,8 +234,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 613,
-  "asOf": "Dec 02 2026",
+  "totalRows": 614,
+  "asOf": "Dec 03 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

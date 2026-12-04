@@ -2,7 +2,7 @@
  "ticker": "CGDV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1200,
+ "totalRows": 1201,
  "headers": [
   "Date",
   "NAV",
@@ -1209,6 +1209,12 @@
    "NAV": "47.45",
    "Market Price": "47.48",
    "Premium/Discount": "0.06"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "NAV": "47.51",
+   "Market Price": "47.52",
+   "Premium/Discount": "0.01"
   }
  ]
 }
