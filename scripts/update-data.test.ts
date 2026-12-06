@@ -776,6 +776,11 @@ describe('pipeline', () => {
       expect(mockUrls.some((url) => /chart\/CGUS\?period1=0&period2=\d+&interval=1d/.test(url))).toBe(true);
       expect([rows[2].metrics.athBasis, rows[2].metrics.athPrice, rows[2].metrics.high60d, rows[2].metrics.volatility1y]).toEqual(['daily closes since 2025-11-30', 49.98, 49.98, expect.any(Number)]);
       expect((await readdir(join(dir, 'funds'))).sort()).toEqual(['CGCP', 'CGMU', 'CGUS']);
+      // ranges.json (price-ranges block, tap mode) from the same chart, no extra request (the counts above): the 300 rising
+      // closes from 2025-11-30 to 2026-09-25 cover 1W to 6M, 1Y and longer are null; the highest close of every covered window is the last one
+      const ranges = JSON.parse(await readFile(join(dir, 'ranges.json'), 'utf8'));
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['CGCP', 'CGMU', 'CGUS']]);
+      expect(ranges.ranges.CGUS).toEqual({ asOf: '2026-09-25', close: 49.98, since: '2025-11-30', low: [49.91, 49.67, 49.06, 48.14, null, null, null, null, null], high: [49.98, 49.98, 49.98, 49.98, null, null, null, null, null] });
       const report = await run({ TICKERS: 'CGUS' }, { catalog: ['CGUS', 'CGCP', 'CGMU', 'CGXU'] });
       expect([report.newFunds, report.pendingFunds]).toEqual([[], ['CGXU']]);
       expect(await readFile(summary, 'utf8')).toContain('NEW FUNDS (not published yet): CGXU');
@@ -788,6 +793,7 @@ describe('pipeline', () => {
     await withFeed({ catalog: ['CGUS', 'CGCP'] }, async ({ run, dir }) => {
       await run({});
       const first = await snapshot(dir);
+      expect(first.some(([file]) => file.endsWith('/ranges.json'))).toBe(true); // ranges.json bytes and mtime are in the snapshot
       await Bun.sleep(20);
       await run({});
       expect(await snapshot(dir)).toEqual(first);
@@ -831,7 +837,7 @@ describe('pipeline', () => {
   test('a failed source keeps the fund exactly as published; N-PORT only replaces strictly older holdings', async () => {
     await withFeed({}, async ({ run, dir, meta }) => {
       await run({ TICKERS: 'CGUS' });
-      const files = ['funds/CGUS/meta.json', 'funds/CGUS/holdings/001.json', 'funds/CGUS/history/001.json', 'index.json'];
+      const files = ['funds/CGUS/meta.json', 'funds/CGUS/holdings/001.json', 'funds/CGUS/history/001.json', 'index.json', 'ranges.json'];
       const read = () => Promise.all(files.map((file) => readFile(join(dir, file), 'utf8')));
       const before = await read();
       const outage = await run({ TICKERS: 'CGUS' }, { dead: { CGUS: ['facts'] } });
