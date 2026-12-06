@@ -31,18 +31,18 @@
   "net": 0.27
  },
  "nav": {
-  "display": "$26.62",
-  "value": 26.62,
-  "asOfDate": "Dec 03 2026"
+  "display": "$26.65",
+  "value": 26.65,
+  "asOfDate": "Dec 04 2026"
  },
  "marketPrice": {
-  "display": "$26.66",
-  "value": 26.66,
-  "asOfDate": "Dec 03 2026"
+  "display": "$26.70",
+  "value": 26.7,
+  "asOfDate": "Dec 04 2026"
  },
  "premiumDiscount": {
-  "display": "0.15%",
-  "value": 0.15
+  "display": "0.19%",
+  "value": 0.19
  },
  "aum": {
   "display": "$7,782.90 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 3.23,
-  "dividendYieldText": "3.23%",
+  "dividendYield": 3.22,
+  "dividendYieldText": "3.22%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "distributionRate": 3.43,
   "secYield": 3.76,
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 03 2026",
+   "asOfDate": "Dec 04 2026",
    "mo1": -3.47,
    "mo1Text": "-3.47%",
-   "qtd": 2.83,
-   "qtdText": "2.83%",
-   "ytd": 0.36,
-   "ytdText": "0.36%",
-   "yr1": 0.79,
-   "yr1Text": "0.79%",
-   "yr3": 3.39,
-   "yr3Text": "3.39%",
+   "qtd": 2.95,
+   "qtdText": "2.95%",
+   "ytd": 0.47,
+   "ytdText": "0.47%",
+   "yr1": 0.91,
+   "yr1Text": "0.91%",
+   "yr3": 3.35,
+   "yr3Text": "3.35%",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 4.88,
-   "sinceInceptionText": "4.88%"
+   "sinceInception": 4.91,
+   "sinceInceptionText": "4.91%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -325,8 +325,8 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1031,
-  "asOf": "Dec 03 2026",
+  "totalRows": 1032,
+  "asOf": "Dec 04 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

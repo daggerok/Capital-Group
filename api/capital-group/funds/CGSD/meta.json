@@ -31,18 +31,18 @@
   "net": 0.25
  },
  "nav": {
-  "display": "$25.28",
-  "value": 25.28,
-  "asOfDate": "Dec 03 2026"
+  "display": "$25.32",
+  "value": 25.32,
+  "asOfDate": "Dec 04 2026"
  },
  "marketPrice": {
-  "display": "$25.29",
-  "value": 25.29,
-  "asOfDate": "Dec 03 2026"
+  "display": "$25.32",
+  "value": 25.32,
+  "asOfDate": "Dec 04 2026"
  },
  "premiumDiscount": {
-  "display": "0.05%",
-  "value": 0.05
+  "display": "-0.01%",
+  "value": -0.01
  },
  "aum": {
   "display": "$3,089.30 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 4.37,
-  "dividendYieldText": "4.37%",
+  "dividendYield": 4.36,
+  "dividendYieldText": "4.36%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "distributionRate": 4.48,
   "secYield": 5,
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 03 2026",
+   "asOfDate": "Dec 04 2026",
    "mo1": -1.01,
    "mo1Text": "-1.01%",
-   "qtd": 0.67,
-   "qtdText": "0.67%",
-   "ytd": 1.14,
-   "ytdText": "1.14%",
-   "yr1": 1.65,
-   "yr1Text": "1.65%",
-   "yr3": 4.59,
-   "yr3Text": "4.59%",
+   "qtd": 0.83,
+   "qtdText": "0.83%",
+   "ytd": 1.3,
+   "ytdText": "1.30%",
+   "yr1": 1.81,
+   "yr1Text": "1.81%",
+   "yr3": 4.67,
+   "yr3Text": "4.67%",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 4.8,
-   "sinceInceptionText": "4.80%"
+   "sinceInception": 4.83,
+   "sinceInceptionText": "4.83%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -318,8 +318,8 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1031,
-  "asOf": "Dec 03 2026",
+  "totalRows": 1032,
+  "asOf": "Dec 04 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

@@ -31,18 +31,18 @@
   "net": 0.54
  },
  "nav": {
-  "display": "$30.49",
-  "value": 30.49,
-  "asOfDate": "Dec 03 2026"
+  "display": "$30.01",
+  "value": 30.01,
+  "asOfDate": "Dec 04 2026"
  },
  "marketPrice": {
-  "display": "$30.60",
-  "value": 30.6,
-  "asOfDate": "Dec 03 2026"
+  "display": "$30.04",
+  "value": 30.04,
+  "asOfDate": "Dec 04 2026"
  },
  "premiumDiscount": {
-  "display": "0.36%",
-  "value": 0.36
+  "display": "0.09%",
+  "value": 0.09
  },
  "aum": {
   "display": "$6,737.50 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 2.69,
-  "dividendYieldText": "2.69%",
+  "dividendYield": 2.75,
+  "dividendYieldText": "2.75%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "distributionRate": 5.64,
   "secYield": 1.27,
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 03 2026",
+   "asOfDate": "Dec 04 2026",
    "mo1": -1.86,
    "mo1Text": "-1.86%",
-   "qtd": -10.98,
-   "qtdText": "-10.98%",
-   "ytd": 4.28,
-   "ytdText": "4.28%",
-   "yr1": 6.41,
-   "yr1Text": "6.41%",
-   "yr3": 13.41,
-   "yr3Text": "13.41%",
+   "qtd": -12.38,
+   "qtdText": "-12.38%",
+   "ytd": 2.64,
+   "ytdText": "2.64%",
+   "yr1": 4.73,
+   "yr1Text": "4.73%",
+   "yr3": 12.69,
+   "yr3Text": "12.69%",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 6.76,
-   "sinceInceptionText": "6.76%"
+   "sinceInception": 6.41,
+   "sinceInceptionText": "6.41%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -154,8 +154,8 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1201,
-  "asOf": "Dec 03 2026",
+  "totalRows": 1202,
+  "asOf": "Dec 04 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }
