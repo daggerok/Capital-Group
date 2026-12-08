@@ -1,12 +1,12 @@
 {
 "schemaVersion": 1,
-"generatedAt": "2026-12-08T03:02:34Z",
+"generatedAt": "2026-12-08T05:48:37Z",
 "basis": "Close",
 "source": "Yahoo Finance public chart API (split-adjusted daily close)",
 "windows": ["1W","1M","1Q","6M","1Y","2Y","3Y","5Y","10Y"],
 "counts": {"symbols":27},
 "ranges": {
-"CGBI": {"asOf":"2026-12-07","close":25.0531,"since":"2026-11-19","low":[25.0531,null,null,null,null,null,null,null,null],"high":[25.25,null,null,null,null,null,null,null,null]},
+"CGBI": {"asOf":"2026-12-07","close":25.05,"since":"2026-11-19","low":[25.05,null,null,null,null,null,null,null,null],"high":[25.25,null,null,null,null,null,null,null,null]},
 "CGBL": {"asOf":"2026-12-07","close":36.27,"since":"2023-09-28","low":[36.27,35.1,35.1,35.1,33.78,28.65,26.222,null,null],"high":[36.67,37.22,38.04,38.57,38.57,38.57,38.57,null,null]},
 "CGCB": {"asOf":"2026-12-07","close":25.3,"since":"2023-09-28","low":[25.21,25.16,24.92,24.92,24.92,24.92,24.92,null,null],"high":[25.41,25.55,25.69,26.37,26.885,26.9,27.24,null,null]},
 "CGCP": {"asOf":"2026-12-07","close":21.34,"since":"2022-02-24","low":[21.28,21.28,21.15,21.15,21.15,21.15,21.15,null,null],"high":[21.42,21.65,21.88,22.42,22.89,22.98,23.31,null,null]},
@@ -22,7 +22,7 @@
 "CGIB": {"asOf":"2026-12-07","close":25.39,"since":"2024-06-27","low":[25.27,25.13,24.887,24.887,24.887,24.887,null,null,null],"high":[25.39,25.4,25.4,25.62,25.72,25.92,null,null,null]},
 "CGIC": {"asOf":"2026-12-07","close":34,"since":"2024-06-27","low":[33.88,32.12,32.12,32.12,31.84,23.36,null,null,null],"high":[34.38,35.47,37.26,37.29,37.29,37.29,null,null,null]},
 "CGIE": {"asOf":"2026-12-07","close":35.35,"since":"2023-09-28","low":[35.01,33.33,33.33,33.33,32.59,26.4,26.4,null,null],"high":[35.6,36.63,37.77,38.37,38.37,38.37,38.37,null,null]},
-"CGMI": {"asOf":"2026-12-07","close":25.0313,"since":"2026-11-19","low":[24.98,null,null,null,null,null,null,null,null],"high":[25.2,null,null,null,null,null,null,null,null]},
+"CGMI": {"asOf":"2026-12-07","close":25.03,"since":"2026-11-19","low":[24.98,null,null,null,null,null,null,null,null],"high":[25.2,null,null,null,null,null,null,null,null]},
 "CGMM": {"asOf":"2026-12-07","close":31.34,"since":"2025-01-16","low":[31.23,29.1,29.1,29.1,28.42,null,null,null,null],"high":[31.91,32.09,32.49,33.72,33.72,null,null,null,null]},
 "CGMS": {"asOf":"2026-12-07","close":26.13,"since":"2022-10-27","low":[26.13,26.13,26.13,26.13,26.13,26.13,26.13,null,null],"high":[26.21,26.55,26.99,27.53,27.84,27.99,27.99,null,null]},
 "CGMU": {"asOf":"2026-12-07","close":26.685,"since":"2022-10-27","low":[26.6,26.6,25.78,25.78,25.78,25.78,25.78,null,null],"high":[26.73,27.01,27.01,27.5,27.92,27.92,27.92,null,null]},
