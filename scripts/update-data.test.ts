@@ -781,6 +781,10 @@ describe('pipeline', () => {
       const ranges = JSON.parse(await readFile(join(dir, 'ranges.json'), 'utf8'));
       expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['CGCP', 'CGMU', 'CGUS']]);
       expect(ranges.ranges.CGUS).toEqual({ asOf: '2026-09-25', close: 49.98, since: '2025-11-30', low: [49.91, 49.67, 49.06, 48.14, null, null, null, null, null], high: [49.98, 49.98, 49.98, 49.98, null, null, null, null, null] });
+      const candles = JSON.parse(await readFile(join(dir, 'candles.json'), 'utf8'));
+      expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['CGCP', 'CGMU', 'CGUS']]);
+      // one close a calendar day rising 0.01 from 46.99 on 2025-11-30: every candle's low is its first bar and its high and close its last, W starts on Mondays, Y 2024 has no bars, ath is the close of 07-31 and 08-31
+      expect(candles.candles.CGUS).toEqual({ asOf: '2026-09-25', close: 49.98, since: '2025-11-30', D: [['2026-09-23', 49.96, 49.96, 49.96], ['2026-09-24', 49.97, 49.97, 49.97], ['2026-09-25', 49.98, 49.98, 49.98]], W: [['2026-09-07', 49.8, 49.86, 49.86], ['2026-09-14', 49.87, 49.93, 49.93], ['2026-09-21', 49.94, 49.98, 49.98]], M: [['2026-07-01', 49.12, 49.42, 49.42], ['2026-08-01', 49.43, 49.73, 49.73], ['2026-09-01', 49.74, 49.98, 49.98]], Q: [['2026-01-01', 47.31, 48.2, 48.2], ['2026-04-01', 48.21, 49.11, 49.11], ['2026-07-01', 49.12, 49.98, 49.98]], Y: [null, ['2025-01-01', 46.99, 47.3, 47.3], ['2026-01-01', 47.31, 49.98, 49.98]], ath: [[49.42, '2026-07-31'], [49.73, '2026-08-31']] });
       const report = await run({ TICKERS: 'CGUS' }, { catalog: ['CGUS', 'CGCP', 'CGMU', 'CGXU'] });
       expect([report.newFunds, report.pendingFunds]).toEqual([[], ['CGXU']]);
       expect(await readFile(summary, 'utf8')).toContain('NEW FUNDS (not published yet): CGXU');
@@ -794,6 +798,7 @@ describe('pipeline', () => {
       await run({});
       const first = await snapshot(dir);
       expect(first.some(([file]) => file.endsWith('/ranges.json'))).toBe(true); // ranges.json bytes and mtime are in the snapshot
+      expect(first.some(([file]) => file.endsWith('/candles.json'))).toBe(true); // and so are those of candles.json
       await Bun.sleep(20);
       await run({});
       expect(await snapshot(dir)).toEqual(first);
@@ -837,7 +842,7 @@ describe('pipeline', () => {
   test('a failed source keeps the fund exactly as published; N-PORT only replaces strictly older holdings', async () => {
     await withFeed({}, async ({ run, dir, meta }) => {
       await run({ TICKERS: 'CGUS' });
-      const files = ['funds/CGUS/meta.json', 'funds/CGUS/holdings/001.json', 'funds/CGUS/history/001.json', 'index.json', 'ranges.json'];
+      const files = ['funds/CGUS/meta.json', 'funds/CGUS/holdings/001.json', 'funds/CGUS/history/001.json', 'index.json', 'ranges.json', 'candles.json'];
       const read = () => Promise.all(files.map((file) => readFile(join(dir, file), 'utf8')));
       const before = await read();
       const outage = await run({ TICKERS: 'CGUS' }, { dead: { CGUS: ['facts'] } });
