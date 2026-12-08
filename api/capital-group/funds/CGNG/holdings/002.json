@@ -2,7 +2,7 @@
  "ticker": "CGNG",
  "page": 2,
  "pageSize": 250,
- "totalRows": 266,
+ "totalRows": 257,
  "headers": [
   "Name",
   "Ticker",
@@ -14,6 +14,15 @@
  ],
  "rows": [
   {
+   "Name": "THAILAND BAHT",
+   "Ticker": "-",
+   "Identifier": "999THBZ91",
+   "Weight": "0",
+   "Market Value": "0.03",
+   "Shares Held": "1.01",
+   "Asset Category": "Cash & Equivalent"
+  },
+  {
    "Name": "SOUTH AFRICAN RAND",
    "Ticker": "-",
    "Identifier": "999ZARZ99",
@@ -23,138 +32,48 @@
    "Asset Category": "Cash & Equivalent"
   },
   {
-   "Name": "AED Spot FX",
-   "Ticker": "-",
-   "Identifier": "AED999999",
-   "Weight": "0",
-   "Market Value": "75.43",
-   "Shares Held": "1304757.18",
-   "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "CHF Spot FX",
-   "Ticker": "-",
-   "Identifier": "CHF999999",
-   "Weight": "0",
-   "Market Value": "764.2",
-   "Shares Held": "388853.5",
-   "Asset Category": "Spot FX"
-  },
-  {
    "Name": "EUR Spot FX",
    "Ticker": "-",
    "Identifier": "EUR999999",
    "Weight": "0",
-   "Market Value": "-909.7",
-   "Shares Held": "-121771.91",
+   "Market Value": "0",
+   "Shares Held": "-18.27",
    "Asset Category": "Spot FX"
   },
   {
-   "Name": "GBP Spot FX",
+   "Name": "PHP Spot FX",
    "Ticker": "-",
-   "Identifier": "GBP999999",
+   "Identifier": "PHP999999",
    "Weight": "0",
-   "Market Value": "-391.1",
-   "Shares Held": "6877.9",
+   "Market Value": "-91.22",
+   "Shares Held": "6526041.22",
    "Asset Category": "Spot FX"
   },
   {
-   "Name": "HKD Spot FX",
+   "Name": "PLN Spot FX",
    "Ticker": "-",
-   "Identifier": "HKD999999",
+   "Identifier": "PLN999999",
    "Weight": "0",
-   "Market Value": "-591.62",
-   "Shares Held": "28873412.25",
+   "Market Value": "-0.99",
+   "Shares Held": "-1971.01",
    "Asset Category": "Spot FX"
   },
   {
-   "Name": "JPY Spot FX",
+   "Name": "TURKISH LIRA",
    "Ticker": "-",
-   "Identifier": "JPY999999",
-   "Weight": "0",
-   "Market Value": "771.6",
-   "Shares Held": "50550883",
-   "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "KRW Spot FX",
-   "Ticker": "-",
-   "Identifier": "KRW999999",
-   "Weight": "0",
-   "Market Value": "7097.35",
-   "Shares Held": "-2762459453",
-   "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "MXN Spot FX",
-   "Ticker": "-",
-   "Identifier": "MXN999999",
-   "Weight": "0",
-   "Market Value": "-0.11",
-   "Shares Held": "6002.89",
-   "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "SAR Spot FX",
-   "Ticker": "-",
-   "Identifier": "SAR999999",
-   "Weight": "0",
-   "Market Value": "-28.14",
-   "Shares Held": "244729.24",
-   "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "TRY Spot FX",
-   "Ticker": "-",
-   "Identifier": "TRY999999",
-   "Weight": "0",
-   "Market Value": "-1362.3",
+   "Identifier": "999TRYZ90",
+   "Weight": "-0.04",
+   "Market Value": "-1147328.94",
    "Shares Held": "-58519512.62",
-   "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "TWD Spot FX",
-   "Ticker": "-",
-   "Identifier": "TWD999999",
-   "Weight": "0",
-   "Market Value": "-2024.07",
-   "Shares Held": "-163112735",
-   "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "VND Spot FX",
-   "Ticker": "-",
-   "Identifier": "VND999999",
-   "Weight": "0",
-   "Market Value": "39.59",
-   "Shares Held": "6458087623",
-   "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "YUAN RENMINBI",
-   "Ticker": "-",
-   "Identifier": "999CNYZ91",
-   "Weight": "-0.01",
-   "Market Value": "-283654.82",
-   "Shares Held": "-1892062.75",
    "Asset Category": "Cash & Equivalent"
   },
   {
-   "Name": "US DOLLAR",
+   "Name": "NEW TAIWAN DOLLAR",
    "Ticker": "-",
-   "Identifier": "999USDZ92",
-   "Weight": "-0.18",
-   "Market Value": "-5527006.6",
-   "Shares Held": "-5527006.6",
-   "Asset Category": "Cash & Equivalent"
-  },
-  {
-   "Name": "NET OTHER ASSETS",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "-0.22",
-   "Market Value": "-6675448.16",
-   "Shares Held": "0",
+   "Identifier": "999TWDZ90",
+   "Weight": "-0.05",
+   "Market Value": "-1358579.73",
+   "Shares Held": "-44816149",
    "Asset Category": "Cash & Equivalent"
   }
  ]

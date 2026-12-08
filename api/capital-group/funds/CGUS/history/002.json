@@ -2,7 +2,7 @@
  "ticker": "CGUS",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1202,
+ "totalRows": 1203,
  "headers": [
   "Date",
   "NAV",
@@ -1221,6 +1221,12 @@
    "NAV": "42.67",
    "Market Price": "42.68",
    "Premium/Discount": "0.03"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "NAV": "42.32",
+   "Market Price": "42.35",
+   "Premium/Discount": "0.08"
   }
  ]
 }
