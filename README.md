@@ -43,7 +43,7 @@ bun scripts/update-data.ts
 
 Run `bun scripts/update-data.ts --help` to print every control with its default and usage examples.
 
-Defaults live in [`scripts/update-data.config.json`](scripts/update-data.config.json) and every control accepts a `CAPITAL_GROUP_` prefix. Precedence, lowest to highest: file defaults < advanced JSON < nonblank workflow inputs < protected Actions variable (`SEC_UA`) or environment. An explicitly set environment variable wins even when empty and clears the control. Invalid values (unknown keys, non-scalars, multiline text, bad integers, booleans or ranges) are rejected before any request or write
+Defaults live in [`scripts/update-data.config.json`](scripts/update-data.config.json) and every control accepts a `CAPITAL_GROUP_` prefix. Precedence, lowest to highest: file defaults < advanced JSON < nonblank workflow inputs < environment (`SEC_UA` only from the environment: the repository secret in the workflow). An explicitly set environment variable wins even when empty and clears the control. Invalid values (unknown keys, non-scalars, multiline text, bad integers, booleans or ranges) are rejected before any request or write
 
 The **Update Capital Group ETF data** GitHub Actions workflow runs weekly and exposes 24 individual inputs plus `advanced`, a JSON object for any other control. Blank inputs inherit the file defaults. All supplied filters use **AND** logic
 
@@ -140,7 +140,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 | `TOTAL_RETURN_YTD`, `TOTAL_RETURN_1Y`, `TOTAL_RETURN_3Y`, `TOTAL_RETURN_5Y`, `TOTAL_RETURN_10Y` | `:` | Cumulative total return ranges in percent |
 | `STORE_RAW_DOWNLOADS` | `false` | Keep financial JSON snapshots under each selected fund's `raw/`; never cookies or auth headers |
 | `CATALOG_URL` | official catalog URL | Optional catalog mirror URL |
-| `SEC_UA` | `daggerok ETF feed daggerok@gmail.com` | User-Agent for SEC requests; redacted in config logs; the repository Actions variable `SEC_UA` overrides it when nonblank |
+| `SEC_UA` | the line of `~/.config/daggerok/sec-ua` | SEC User-Agent with your contact (`<your name> <your email>`); SEC policy requires automated tools to declare one. Never in a repo file. Order: the environment variable `SEC_UA` (your shell; in the workflow the repository secret `SEC_UA`, masked, passed only to the updater step, never a workflow input), else the one line of `~/.config/daggerok/sec-ua` (outside every repo: the first run of `investments/scripts/update-data.sh` asks for it once and saves it there), else blank: no request reaches SEC EDGAR, the EDGAR fallback is skipped with one `[ notice   ]` line and the published data is kept. Redacted in logs |
 | `SKIP_YAHOO` | `false` | Skip Yahoo Finance history and dividends; keep published data |
 | `SKIP_ISSUER` | `false` | Use the published catalog and only fallbacks; never delete cached data |
 | `EDGAR_FALLBACK` | `true` | Enable the fund-specific SEC N-PORT holdings fallback |

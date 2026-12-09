@@ -326,7 +326,7 @@ describe('controls', () => {
     expect(filtered.performanceRanges['3Y']?.min).toBe(5); expect(filtered.totalReturnRanges.YTD?.max).toBe(10);
     expect(filtered.tickers).toEqual(['CGUS', 'CGCP', 'CGMU']);
     expect(readConfig(resolveControls({ HISTORY_RANGE: '5Y' })).historyRange).toBe('5y');
-    expect(file.SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(file.SEC_UA).toBe('');
     expect(readConfig({}).secUa).toBe(file.SEC_UA);
     expect(read('scripts/update-data.ts')).not.toMatch(/example\.com/);
     for (const mode of ['auto', 'true', 'false', 'AUTO', 'True', 'FALSE']) expect(readConfig(resolveControls(file, {}, {}, { USE_SYSTEM_CA: mode })).useSystemCa).toBe(mode.toLowerCase());
@@ -334,14 +334,14 @@ describe('controls', () => {
   });
 
   test('--help lists every control and keeps the SEC contact out of the output', async () => {
-    const child = Bun.spawn([process.execPath, 'scripts/update-data.ts', '--help'], { cwd: new URL('..', import.meta.url).pathname, env: { PATH: process.env.PATH!, TZ: 'UTC' }, stdout: 'pipe', stderr: 'pipe' });
+    const child = Bun.spawn([process.execPath, 'scripts/update-data.ts', '--help'], { cwd: new URL('..', import.meta.url).pathname, env: { NODE_ENV: 'test', PATH: process.env.PATH!, TZ: 'UTC' }, stdout: 'pipe', stderr: 'pipe' });
     const [help, code] = await Promise.all([new Response(child.stdout).text(), child.exited]);
     expect(code).toBe(0);
     for (const name of CONTROL_NAMES) {
       const tenor = name.match(/^(PERFORMANCE|TOTAL_RETURN)_(YTD|1Y|3Y|5Y|10Y)$/);
       expect(help).toContain(tenor ? `${tenor[1]}_{YTD,1Y,3Y,5Y,10Y}` : name);
     }
-    expect(help).not.toContain('daggerok@gmail.com');
+    expect(help).not.toContain('test@invalid.test');
   });
 
   test('USE_SYSTEM_CA: certificate errors are detected and only auto/true re-exec the script', async () => {
@@ -1086,7 +1086,7 @@ globalThis.fetch = async (input) => {
         return { out, err, code };
       };
       const first = await run(); if (first.code) throw new Error(first.out + first.err);
-      expect(first.out).not.toContain('daggerok@gmail.com'); // SEC_UA is redacted in logs
+      expect(first.out).not.toContain('test@invalid.test'); // SEC_UA is redacted in logs
       const indexPath = join(dir, 'api/capital-group/index.json'), metaPath = join(dir, 'api/capital-group/funds/CGUS/meta.json');
       const index = JSON.parse(await readFile(indexPath, 'utf8'));
       expect(index.funds.map((f: { ticker: string }) => f.ticker)).toEqual(['CGCP', 'CGUS', 'KEEP']);
