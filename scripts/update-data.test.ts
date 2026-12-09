@@ -1205,6 +1205,30 @@ describe('pipeline 4', () => {
   });
 });
 
+describe('pipeline 5', () => {
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and does not fail the fund', async () => {
+    // the issuer history is down, so the Yahoo chart is the history source (as in the Q25 test)
+    await withFeed({ dead: { CGUS: ['history'] }, yahooDays: 900 }, async ({ run, dir }) => {
+      await run({ TICKERS: 'CGUS' });
+      await run({ TICKERS: 'CGUS', SKIP_ISSUER: '1' });
+      const historyPath = join(dir, 'funds/CGUS/history/001.json');
+      const published = await readFile(historyPath, 'utf8');
+      const warned: string[] = [];
+      console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+      mockUrls.length = 0;
+      // Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice
+      const report = await run({ TICKERS: 'CGUS', SKIP_ISSUER: '1' }, { dead: { CGUS: ['history'] }, yahooDays: 1, yahooLaterDays: 13 });
+      expect([report.failed, report.exitCode]).toEqual([[], 0]);
+      expect(await readFile(historyPath, 'utf8')).toBe(published);
+      const from = Date.parse('2026-09-15T00:00:00Z') / 1000; // last published day Sep 25 minus 10 days
+      expect(mockUrls.some((url) => url.includes('/chart/CGUS?') && url.includes(`period1=${from}&`))).toBe(true);
+      const lines = warned.filter((line) => line.startsWith('[ chart    ] CGUS:'));
+      expect(lines).toHaveLength(1);
+      expect(lines[0]).toContain('kept the published history');
+    });
+  });
+});
+
 // ---------------------------------------------------------------------------
 // network: pacing, timeout, bounded retries, real parallelism, request URLs (all mocked, no sockets)
 // ---------------------------------------------------------------------------
