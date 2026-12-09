@@ -2,7 +2,7 @@
  "ticker": "CGUI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 616,
+ "totalRows": 617,
  "headers": [
   "Date",
   "NAV",
@@ -3705,6 +3705,12 @@
    "NAV": "25.23",
    "Market Price": "25.22",
    "Premium/Discount": "-0.02"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "NAV": "25.23",
+   "Market Price": "25.26",
+   "Premium/Discount": "0.12"
   }
  ]
 }

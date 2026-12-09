@@ -2,7 +2,7 @@
  "ticker": "CGNG",
  "page": 2,
  "pageSize": 250,
- "totalRows": 257,
+ "totalRows": 254,
  "headers": [
   "Name",
   "Ticker",
@@ -14,12 +14,12 @@
  ],
  "rows": [
   {
-   "Name": "THAILAND BAHT",
+   "Name": "NEW TAIWAN DOLLAR",
    "Ticker": "-",
-   "Identifier": "999THBZ91",
+   "Identifier": "999TWDZ90",
    "Weight": "0",
-   "Market Value": "0.03",
-   "Shares Held": "1.01",
+   "Market Value": "0.48",
+   "Shares Held": "16",
    "Asset Category": "Cash & Equivalent"
   },
   {
@@ -32,48 +32,21 @@
    "Asset Category": "Cash & Equivalent"
   },
   {
-   "Name": "EUR Spot FX",
+   "Name": "JPY Spot FX",
    "Ticker": "-",
-   "Identifier": "EUR999999",
+   "Identifier": "JPY999999",
    "Weight": "0",
-   "Market Value": "0",
-   "Shares Held": "-18.27",
+   "Market Value": "20.61",
+   "Shares Held": "-4817160",
    "Asset Category": "Spot FX"
   },
   {
-   "Name": "PHP Spot FX",
+   "Name": "NET OTHER ASSETS",
    "Ticker": "-",
-   "Identifier": "PHP999999",
-   "Weight": "0",
-   "Market Value": "-91.22",
-   "Shares Held": "6526041.22",
-   "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "PLN Spot FX",
-   "Ticker": "-",
-   "Identifier": "PLN999999",
-   "Weight": "0",
-   "Market Value": "-0.99",
-   "Shares Held": "-1971.01",
-   "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "TURKISH LIRA",
-   "Ticker": "-",
-   "Identifier": "999TRYZ90",
-   "Weight": "-0.04",
-   "Market Value": "-1147328.94",
-   "Shares Held": "-58519512.62",
-   "Asset Category": "Cash & Equivalent"
-  },
-  {
-   "Name": "NEW TAIWAN DOLLAR",
-   "Ticker": "-",
-   "Identifier": "999TWDZ90",
-   "Weight": "-0.05",
-   "Market Value": "-1358579.73",
-   "Shares Held": "-44816149",
+   "Identifier": "",
+   "Weight": "-0.09",
+   "Market Value": "-2624043.64",
+   "Shares Held": "0",
    "Asset Category": "Cash & Equivalent"
   }
  ]
