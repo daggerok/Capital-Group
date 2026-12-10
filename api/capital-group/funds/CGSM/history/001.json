@@ -2,7 +2,7 @@
  "ticker": "CGSM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 804,
+ "totalRows": 805,
  "headers": [
   "Date",
   "NAV",
@@ -4833,6 +4833,12 @@
    "NAV": "26.04",
    "Market Price": "26.05",
    "Premium/Discount": "0.05"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "26.04",
+   "Market Price": "26.06",
+   "Premium/Discount": "0.09"
   }
  ]
 }

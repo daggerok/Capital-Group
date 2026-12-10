@@ -31,23 +31,23 @@
   "net": 0.33
  },
  "nav": {
-  "display": "$36.30",
-  "value": 36.3,
-  "asOfDate": "Dec 08 2026"
+  "display": "$36.46",
+  "value": 36.46,
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$36.33",
-  "value": 36.33,
-  "asOfDate": "Dec 08 2026"
+  "display": "$36.46",
+  "value": 36.46,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "0.09%",
-  "value": 0.09
+  "display": "0.01%",
+  "value": 0.01
  },
  "aum": {
-  "display": "$8,210.40 M",
-  "value": 8210400000,
-  "asOfDate": "Dec 08 2026",
+  "display": "$8,266.40 M",
+  "value": 8266400000,
+  "asOfDate": "Dec 09 2026",
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 08 2026",
+   "asOfDate": "Dec 09 2026",
    "mo1": -2.64,
    "mo1Text": "-2.64%",
-   "qtd": -1.22,
-   "qtdText": "-1.22%",
-   "ytd": 4.24,
-   "ytdText": "4.24%",
-   "yr1": 4.22,
-   "yr1Text": "4.22%",
-   "yr3": 13.56,
-   "yr3Text": "13.56%",
+   "qtd": -0.79,
+   "qtdText": "-0.79%",
+   "ytd": 4.7,
+   "ytdText": "4.70%",
+   "yr1": 4.68,
+   "yr1Text": "4.68%",
+   "yr3": 13.73,
+   "yr3Text": "13.73%",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 14.66,
-   "sinceInceptionText": "14.66%"
+   "sinceInception": 14.8,
+   "sinceInceptionText": "14.80%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -156,8 +156,8 @@
   ],
   "pageSize": 250,
   "totalRows": 81,
-  "asOfDate": "2026-12-08",
-  "asOf": "Dec 08 2026",
+  "asOfDate": "2026-12-09",
+  "asOf": "Dec 09 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -165,8 +165,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 804,
-  "asOf": "Dec 08 2026",
+  "totalRows": 805,
+  "asOf": "Dec 09 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

@@ -33,26 +33,26 @@
  "nav": {
   "display": "$26.04",
   "value": 26.04,
-  "asOfDate": "Dec 08 2026"
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$26.05",
-  "value": 26.05,
-  "asOfDate": "Dec 08 2026"
+  "display": "$26.06",
+  "value": 26.06,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "0.05%",
-  "value": 0.05
+  "display": "0.09%",
+  "value": 0.09
  },
  "aum": {
-  "display": "$1,876.30 M",
-  "value": 1876300000,
-  "asOfDate": "Dec 08 2026",
+  "display": "$1,876.10 M",
+  "value": 1876100000,
+  "asOfDate": "Dec 09 2026",
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 2.75,
-  "dividendYieldText": "2.75%",
+  "dividendYield": 2.74,
+  "dividendYieldText": "2.74%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "distributionRate": 2.89,
   "secYield": 3.22,
@@ -63,7 +63,7 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 08 2026",
+   "asOfDate": "Dec 09 2026",
    "mo1": -1.85,
    "mo1Text": "-1.85%",
    "qtd": 1.64,
@@ -78,8 +78,8 @@
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 4.38,
-   "sinceInceptionText": "4.38%"
+   "sinceInception": 4.37,
+   "sinceInceptionText": "4.37%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -263,9 +263,9 @@
    "holdings/005.json"
   ],
   "pageSize": 250,
-  "totalRows": 1203,
-  "asOfDate": "2026-12-08",
-  "asOf": "Dec 08 2026",
+  "totalRows": 1208,
+  "asOfDate": "2026-12-09",
+  "asOf": "Dec 09 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -273,8 +273,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 804,
-  "asOf": "Dec 08 2026",
+  "totalRows": 805,
+  "asOf": "Dec 09 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }
