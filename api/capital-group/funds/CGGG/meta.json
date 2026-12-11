@@ -31,23 +31,23 @@
   "net": 0.39
  },
  "nav": {
-  "display": "$25.95",
-  "value": 25.95,
-  "asOfDate": "Dec 09 2026"
+  "display": "$25.21",
+  "value": 25.21,
+  "asOfDate": "Dec 10 2026"
  },
  "marketPrice": {
-  "display": "$25.93",
-  "value": 25.93,
-  "asOfDate": "Dec 09 2026"
+  "display": "$25.21",
+  "value": 25.21,
+  "asOfDate": "Dec 10 2026"
  },
  "premiumDiscount": {
-  "display": "-0.06%",
-  "value": -0.06
+  "display": "0.02%",
+  "value": 0.02
  },
  "aum": {
-  "display": "$99.10 M",
-  "value": 99100000,
-  "asOfDate": "Dec 09 2026",
+  "display": "$97.80 M",
+  "value": 97800000,
+  "asOfDate": "Dec 10 2026",
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 09 2026",
+   "asOfDate": "Dec 10 2026",
    "mo1": 0.81,
    "mo1Text": "0.81%",
-   "qtd": -10.11,
-   "qtdText": "-10.11%",
-   "ytd": -9.12,
-   "ytdText": "-9.12%",
-   "yr1": -10.16,
-   "yr1Text": "-10.16%",
+   "qtd": -12.68,
+   "qtdText": "-12.68%",
+   "ytd": -11.71,
+   "ytdText": "-11.71%",
+   "yr1": -12.72,
+   "yr1Text": "-12.72%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 0.97,
-   "sinceInceptionText": "0.97%"
+   "sinceInception": -1.01,
+   "sinceInceptionText": "-1.01%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -116,8 +116,8 @@
   ],
   "pageSize": 250,
   "totalRows": 45,
-  "asOfDate": "2026-12-09",
-  "asOf": "Dec 09 2026",
+  "asOfDate": "2026-12-10",
+  "asOf": "Dec 10 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -125,8 +125,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 369,
-  "asOf": "Dec 09 2026",
+  "totalRows": 370,
+  "asOf": "Dec 10 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

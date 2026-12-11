@@ -2,7 +2,7 @@
  "ticker": "CGHY",
  "page": 2,
  "pageSize": 250,
- "totalRows": 257,
+ "totalRows": 259,
  "headers": [
   "Name",
   "Ticker",
@@ -18,7 +18,7 @@
    "Ticker": "-",
    "Identifier": "92555WAF2",
    "Weight": "0.01",
-   "Market Value": "14825.35",
+   "Market Value": "14831.13",
    "Shares Held": "14809.15",
    "Asset Category": "Fixed Income"
   },
@@ -27,16 +27,25 @@
    "Ticker": "-",
    "Identifier": "G6505C103",
    "Weight": "0.01",
-   "Market Value": "10438.2",
+   "Market Value": "10842.91",
    "Shares Held": "4818",
    "Asset Category": "Equity"
+  },
+  {
+   "Name": "GENTING NY LLC/GENNY CAP COMPANY GUAR 144A 10/29 7.25",
+   "Ticker": "-",
+   "Identifier": "37255JAB8",
+   "Weight": "0",
+   "Market Value": "0",
+   "Shares Held": "0",
+   "Asset Category": "Fixed Income"
   },
   {
    "Name": "SERVICE PROPERTIES TRUST SR UNSECURED 10/29 4.95",
    "Ticker": "-",
    "Identifier": "44106MBB7",
    "Weight": "0",
-   "Market Value": "5599.5",
+   "Market Value": "5589.42",
    "Shares Held": "6000",
    "Asset Category": "Fixed Income"
   },
@@ -45,7 +54,7 @@
    "Ticker": "NFE",
    "Identifier": "644393308",
    "Weight": "0",
-   "Market Value": "2568.72",
+   "Market Value": "2418.6",
    "Shares Held": "556",
    "Asset Category": "Equity"
   },
@@ -75,6 +84,15 @@
    "Market Value": "2221.05",
    "Shares Held": "102",
    "Asset Category": "Equity"
+  },
+  {
+   "Name": "NET OTHER ASSETS",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "-0.16",
+   "Market Value": "-227401.68",
+   "Shares Held": "0",
+   "Asset Category": "Cash & Equivalent"
   }
  ]
 }
