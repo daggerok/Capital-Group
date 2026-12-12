@@ -33,16 +33,16 @@
  "nav": {
   "display": "$25.36",
   "value": 25.36,
-  "asOfDate": "Dec 10 2026"
+  "asOfDate": "Dec 11 2026"
  },
  "marketPrice": {
-  "display": "$25.35",
-  "value": 25.35,
-  "asOfDate": "Dec 10 2026"
+  "display": "$25.36",
+  "value": 25.36,
+  "asOfDate": "Dec 11 2026"
  },
  "premiumDiscount": {
-  "display": "-0.03%",
-  "value": -0.03
+  "display": "-0.01%",
+  "value": -0.01
  },
  "aum": {
   "display": "$3,140.30 M",
@@ -63,7 +63,7 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 10 2026",
+   "asOfDate": "Dec 11 2026",
    "mo1": -1.01,
    "mo1Text": "-1.01%",
    "qtd": 0.99,
@@ -318,8 +318,8 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1036,
-  "asOf": "Dec 10 2026",
+  "totalRows": 1037,
+  "asOf": "Dec 11 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

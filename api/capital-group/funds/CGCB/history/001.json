@@ -2,7 +2,7 @@
  "ticker": "CGCB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 806,
+ "totalRows": 807,
  "headers": [
   "Date",
   "NAV",
@@ -4845,6 +4845,12 @@
    "NAV": "25.42",
    "Market Price": "25.43",
    "Premium/Discount": "0.04"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "25.46",
+   "Market Price": "25.45",
+   "Premium/Discount": "-0.03"
   }
  ]
 }

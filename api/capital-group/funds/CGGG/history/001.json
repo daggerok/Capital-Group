@@ -2,7 +2,7 @@
  "ticker": "CGGG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 370,
+ "totalRows": 371,
  "headers": [
   "Date",
   "NAV",
@@ -2229,6 +2229,12 @@
    "NAV": "25.21",
    "Market Price": "25.21",
    "Premium/Discount": "0.02"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "25.75",
+   "Market Price": "25.76",
+   "Premium/Discount": "0.05"
   }
  ]
 }

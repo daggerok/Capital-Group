@@ -31,18 +31,18 @@
   "net": 0.33
  },
  "nav": {
-  "display": "$35.85",
-  "value": 35.85,
-  "asOfDate": "Dec 10 2026"
+  "display": "$36.02",
+  "value": 36.02,
+  "asOfDate": "Dec 11 2026"
  },
  "marketPrice": {
-  "display": "$35.87",
-  "value": 35.87,
-  "asOfDate": "Dec 10 2026"
+  "display": "$36.05",
+  "value": 36.05,
+  "asOfDate": "Dec 11 2026"
  },
  "premiumDiscount": {
-  "display": "0.07%",
-  "value": 0.07
+  "display": "0.09%",
+  "value": 0.09
  },
  "aum": {
   "display": "$8,159.30 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 2.29,
-  "dividendYieldText": "2.29%",
+  "dividendYield": 2.28,
+  "dividendYieldText": "2.28%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "distributionRate": 1.98,
   "secYield": 2.44,
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 10 2026",
+   "asOfDate": "Dec 11 2026",
    "mo1": -2.64,
    "mo1Text": "-2.64%",
-   "qtd": -2.45,
-   "qtdText": "-2.45%",
-   "ytd": 2.94,
-   "ytdText": "2.94%",
-   "yr1": 3.59,
-   "yr1Text": "3.59%",
-   "yr3": 12.72,
-   "yr3Text": "12.72%",
+   "qtd": -1.99,
+   "qtdText": "-1.99%",
+   "ytd": 3.43,
+   "ytdText": "3.43%",
+   "yr1": 4.09,
+   "yr1Text": "4.09%",
+   "yr3": 12.9,
+   "yr3Text": "12.90%",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 14.19,
-   "sinceInceptionText": "14.19%"
+   "sinceInception": 14.34,
+   "sinceInceptionText": "14.34%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -165,8 +165,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 806,
-  "asOf": "Dec 10 2026",
+  "totalRows": 807,
+  "asOf": "Dec 11 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }
