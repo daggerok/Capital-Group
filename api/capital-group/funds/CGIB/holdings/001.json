@@ -2,7 +2,7 @@
  "ticker": "CGIB",
  "page": 1,
  "pageSize": 250,
- "totalRows": 408,
+ "totalRows": 409,
  "headers": [
   "Name",
   "Ticker",
@@ -14,20 +14,11 @@
  ],
  "rows": [
   {
-   "Name": "NET OTHER ASSETS",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "17.99",
-   "Market Value": "72756268.61",
-   "Shares Held": "0",
-   "Asset Category": "Cash & Equivalent"
-  },
-  {
    "Name": "CHINA GOVERNMENT BOND BONDS 05/34 2.27",
    "Ticker": "-",
    "Identifier": "ACI2P9PK3",
-   "Weight": "6.61",
-   "Market Value": "26718192.8",
+   "Weight": "6.44",
+   "Market Value": "26710116.38",
    "Shares Held": "167850000",
    "Asset Category": "Fixed Income"
   },
@@ -35,35 +26,35 @@
    "Name": "UNITED KINGDOM GILT BONDS REGS 03/35 4.5",
    "Ticker": "-",
    "Identifier": "ACI2TTTT2",
-   "Weight": "4.31",
-   "Market Value": "17423941.78",
+   "Weight": "4.23",
+   "Market Value": "17533340.61",
    "Shares Held": "13980000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "BUONI POLIENNALI DEL TES SR UNSECURED 144A REGS 11/32 3",
+   "Ticker": "-",
+   "Identifier": "ACI3016L4",
+   "Weight": "3.72",
+   "Market Value": "15404814.86",
+   "Shares Held": "14630000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "YUAN RENMINBI OFFSHORE",
    "Ticker": "-",
    "Identifier": "999CNHZ98",
-   "Weight": "3.58",
-   "Market Value": "14497758.71",
+   "Weight": "3.5",
+   "Market Value": "14495373.32",
    "Shares Held": "96908818.34",
    "Asset Category": "Cash & Equivalent"
-  },
-  {
-   "Name": "BUONI POLIENNALI DEL TES SR UNSECURED 144A REGS 11/32 3",
-   "Ticker": "-",
-   "Identifier": "ACI3016L4",
-   "Weight": "3.41",
-   "Market Value": "13800925.32",
-   "Shares Held": "13160000",
-   "Asset Category": "Fixed Income"
   },
   {
    "Name": "FRANCE (GOVT OF) BONDS 144A REGS 05/34 1.25",
    "Ticker": "-",
    "Identifier": "ACI10J1F7",
-   "Weight": "3.36",
-   "Market Value": "13582945.32",
+   "Weight": "3.3",
+   "Market Value": "13669246.12",
    "Shares Held": "15490000",
    "Asset Category": "Fixed Income"
   },
@@ -71,8 +62,8 @@
    "Name": "FRANCE (GOVT OF) BONDS 144A REGS 09/29 2.4",
    "Ticker": "-",
    "Identifier": "ACI38MYL9",
-   "Weight": "2.58",
-   "Market Value": "10435650.18",
+   "Weight": "2.53",
+   "Market Value": "10478572.78",
    "Shares Held": "10000000",
    "Asset Category": "Fixed Income"
   },
@@ -80,35 +71,35 @@
    "Name": "UNITED KINGDOM GILT BONDS REGS 10/29 0.875",
    "Ticker": "-",
    "Identifier": "BJMHB5II5",
-   "Weight": "2.52",
-   "Market Value": "10209195.51",
+   "Weight": "2.47",
+   "Market Value": "10250300.65",
    "Shares Held": "8809000",
    "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
-   "Ticker": "-",
-   "Identifier": "14020B102",
-   "Weight": "2.42",
-   "Market Value": "9786894.13",
-   "Shares Held": "97888.52",
-   "Asset Category": "Cash & Equivalent"
   },
   {
    "Name": "JAPAN (30 YEAR ISSUE) BONDS 03/56 3.7",
    "Ticker": "-",
    "Identifier": "ACI39BMP6",
-   "Weight": "2.22",
-   "Market Value": "8990708.16",
-   "Shares Held": "1523650000",
+   "Weight": "2.43",
+   "Market Value": "10078838.62",
+   "Shares Held": "1691800000",
    "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "US DOLLAR",
+   "Ticker": "-",
+   "Identifier": "999USDZ92",
+   "Weight": "2.21",
+   "Market Value": "9144596.22",
+   "Shares Held": "9144596.22",
+   "Asset Category": "Cash & Equivalent"
   },
   {
    "Name": "KOREA TREASURY BOND BONDS 12/33 4.125",
    "Ticker": "-",
    "Identifier": "ACI2KLY62",
-   "Weight": "2.1",
-   "Market Value": "8478740.7",
+   "Weight": "2.05",
+   "Market Value": "8507616.81",
    "Shares Held": "10986100000",
    "Asset Category": "Fixed Income"
   },
@@ -116,17 +107,26 @@
    "Name": "NEW ZEALAND GOVERNMENT UNSECURED 05/38 4.75",
    "Ticker": "-",
    "Identifier": "ACI3BTWM0",
-   "Weight": "1.82",
-   "Market Value": "7355856.98",
+   "Weight": "1.79",
+   "Market Value": "7418966.19",
    "Shares Held": "13720000",
    "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
+   "Ticker": "-",
+   "Identifier": "14020B102",
+   "Weight": "1.61",
+   "Market Value": "6665851.9",
+   "Shares Held": "66658.52",
+   "Asset Category": "Cash & Equivalent"
   },
   {
    "Name": "JAPAN (30 YEAR ISSUE) BONDS 12/35 2.3",
    "Ticker": "-",
    "Identifier": "B0X4BZII7",
-   "Weight": "1.58",
-   "Market Value": "6382546.97",
+   "Weight": "1.55",
+   "Market Value": "6445061.8",
    "Shares Held": "1052100000",
    "Asset Category": "Fixed Income"
   },
@@ -134,8 +134,8 @@
    "Name": "JAPAN (10 YEAR ISSUE) BONDS 12/35 2.1",
    "Ticker": "-",
    "Identifier": "ACI37T9P4",
-   "Weight": "1.55",
-   "Market Value": "6270852.96",
+   "Weight": "1.53",
+   "Market Value": "6333505.21",
    "Shares Held": "1051150000",
    "Asset Category": "Fixed Income"
   },
@@ -143,8 +143,8 @@
    "Name": "TITULOS DE TESORERIA BONDS 02/30 12.5",
    "Ticker": "-",
    "Identifier": "ACI383KH5",
-   "Weight": "1.51",
-   "Market Value": "6109440.04",
+   "Weight": "1.49",
+   "Market Value": "6172489.75",
    "Shares Held": "21910000000",
    "Asset Category": "Fixed Income"
   },
@@ -152,8 +152,8 @@
    "Name": "CHINA GOVERNMENT BOND BONDS 08/36 1.66",
    "Ticker": "-",
    "Identifier": "ACI3CBWZ9",
-   "Weight": "1.34",
-   "Market Value": "5400231.29",
+   "Weight": "1.3",
+   "Market Value": "5402877.46",
    "Shares Held": "35620000",
    "Asset Category": "Fixed Income"
   },
@@ -161,8 +161,8 @@
    "Name": "INDONESIA GOVERNMENT BONDS 03/31 5.875",
    "Ticker": "-",
    "Identifier": "ACI2ZK9X7",
-   "Weight": "1.32",
-   "Market Value": "5343422.95",
+   "Weight": "1.28",
+   "Market Value": "5324205.5",
    "Shares Held": "105575000000",
    "Asset Category": "Fixed Income"
   },
@@ -170,8 +170,8 @@
    "Name": "CHINA GOVERNMENT BOND BONDS 05/36 1.72",
    "Ticker": "-",
    "Identifier": "ACI39ZNV9",
-   "Weight": "1.23",
-   "Market Value": "4985641.06",
+   "Weight": "1.2",
+   "Market Value": "4987578.75",
    "Shares Held": "32720000",
    "Asset Category": "Fixed Income"
   },
@@ -179,8 +179,8 @@
    "Name": "LETRA TESOURO NACIONAL BILLS 01/30 0.00000",
    "Ticker": "-",
    "Identifier": "ACI2MJ8B3",
-   "Weight": "1.13",
-   "Market Value": "4568128.98",
+   "Weight": "1.11",
+   "Market Value": "4602378.87",
    "Shares Held": "39377000",
    "Asset Category": "Fixed Income"
   },
@@ -188,35 +188,35 @@
    "Name": "CHINA GOVERNMENT BOND BONDS 01/30 1.43",
    "Ticker": "-",
    "Identifier": "ACI2TJMX2",
-   "Weight": "1.12",
-   "Market Value": "4547808.18",
-   "Shares Held": "30130000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "HUNGARY GOVERNMENT BOND BONDS 04/33 2.25",
-   "Ticker": "-",
-   "Identifier": "ACI1SGR08",
    "Weight": "1.1",
-   "Market Value": "4436992.07",
-   "Shares Held": "1814780000",
+   "Market Value": "4544228.1",
+   "Shares Held": "30130000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "BUNDESREPUB. DEUTSCHLAND BONDS REGS 08/56 2.9",
    "Ticker": "-",
    "Identifier": "ACI2VFH88",
-   "Weight": "1.01",
-   "Market Value": "4070671.36",
-   "Shares Held": "4310000",
+   "Weight": "1.09",
+   "Market Value": "4519311.47",
+   "Shares Held": "4770000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "HUNGARY GOVERNMENT BOND BONDS 04/33 2.25",
+   "Ticker": "-",
+   "Identifier": "ACI1SGR08",
+   "Weight": "1.08",
+   "Market Value": "4464838.72",
+   "Shares Held": "1814780000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "ENGIE SA SR UNSECURED 144A 11/29 5.55",
    "Ticker": "-",
    "Identifier": "29286DAD7",
-   "Weight": "0.95",
-   "Market Value": "3853983.94",
+   "Weight": "0.93",
+   "Market Value": "3857720.6",
    "Shares Held": "3850000",
    "Asset Category": "Fixed Income"
   },
@@ -224,44 +224,53 @@
    "Name": "JAPAN (5 YEAR ISSUE) BONDS 09/30 1.3",
    "Ticker": "-",
    "Identifier": "ACI310KF2",
-   "Weight": "0.88",
-   "Market Value": "3540484.65",
+   "Weight": "0.86",
+   "Market Value": "3553025.85",
    "Shares Held": "586550000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "HUNGARY GOVERNMENT BOND BONDS 08/30 3",
-   "Ticker": "-",
-   "Identifier": "ACI198865",
-   "Weight": "0.87",
-   "Market Value": "3519421.54",
-   "Shares Held": "1308670000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "UNITED KINGDOM GILT BONDS REGS 07/35 0.625",
    "Ticker": "-",
    "Identifier": "BMGR29II5",
-   "Weight": "0.87",
-   "Market Value": "3536373.59",
+   "Weight": "0.86",
+   "Market Value": "3563544.06",
    "Shares Held": "3935000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "HUNGARY GOVERNMENT BOND BONDS 08/30 3",
+   "Ticker": "-",
+   "Identifier": "ACI198865",
+   "Weight": "0.85",
+   "Market Value": "3540193.81",
+   "Shares Held": "1308670000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "JAPAN (10 YEAR ISSUE) BONDS 09/35 1.6",
    "Ticker": "-",
    "Identifier": "ACI34GS58",
-   "Weight": "0.86",
-   "Market Value": "3480166.36",
+   "Weight": "0.85",
+   "Market Value": "3509292.11",
    "Shares Held": "597500000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "CANADIAN GOVERNMENT BONDS 06/35 3.25",
+   "Ticker": "-",
+   "Identifier": "135087S62",
+   "Weight": "0.78",
+   "Market Value": "3253847.41",
+   "Shares Held": "4760000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "JAPAN (30 YEAR ISSUE) BONDS 09/55 3.2",
    "Ticker": "-",
    "Identifier": "ACI30Y3M3",
-   "Weight": "0.79",
-   "Market Value": "3205740.83",
+   "Weight": "0.78",
+   "Market Value": "3239108.73",
    "Shares Held": "598200000",
    "Asset Category": "Fixed Income"
   },
@@ -269,8 +278,8 @@
    "Name": "NEW ZEALAND GOVERNMENT UNSECURED 05/36 4.25",
    "Ticker": "-",
    "Identifier": "ACI2QSHN3",
-   "Weight": "0.78",
-   "Market Value": "3143957.66",
+   "Weight": "0.76",
+   "Market Value": "3169822.92",
    "Shares Held": "6025000",
    "Asset Category": "Fixed Income"
   },
@@ -278,8 +287,8 @@
    "Name": "MALAYSIA GOVERNMENT BONDS 07/34 3.828",
    "Ticker": "-",
    "Identifier": "ACI1D3N31",
-   "Weight": "0.77",
-   "Market Value": "3116993.77",
+   "Weight": "0.75",
+   "Market Value": "3099413.78",
    "Shares Held": "12960000",
    "Asset Category": "Fixed Income"
   },
@@ -287,8 +296,8 @@
    "Name": "BUONI POLIENNALI DEL TES SR UNSECURED REGS 07/34 3.85",
    "Ticker": "-",
    "Identifier": "ACI2N1VV1",
-   "Weight": "0.75",
-   "Market Value": "3023654.48",
+   "Weight": "0.73",
+   "Market Value": "3036506.08",
    "Shares Held": "2820000",
    "Asset Category": "Fixed Income"
   },
@@ -296,8 +305,8 @@
    "Name": "CZECH REPUBLIC SR UNSECURED 06/31 6.2",
    "Ticker": "-",
    "Identifier": "ACI2GSRT0",
-   "Weight": "0.73",
-   "Market Value": "2944342.84",
+   "Weight": "0.71",
+   "Market Value": "2957518.52",
    "Shares Held": "63100000",
    "Asset Category": "Fixed Income"
   },
@@ -305,8 +314,8 @@
    "Name": "LETRA TESOURO NACIONAL BILLS 01/29 0.00000",
    "Ticker": "-",
    "Identifier": "ACI2T4QH6",
-   "Weight": "0.7",
-   "Market Value": "2830426.34",
+   "Weight": "0.69",
+   "Market Value": "2847705.68",
    "Shares Held": "21310000",
    "Asset Category": "Fixed Income"
   },
@@ -314,8 +323,8 @@
    "Name": "CZECH REPUBLIC SR UNSECURED 06/36 3.6",
    "Ticker": "-",
    "Identifier": "ACI2Q7TW6",
-   "Weight": "0.68",
-   "Market Value": "2743002.82",
+   "Weight": "0.67",
+   "Market Value": "2763947.89",
    "Shares Held": "70900000",
    "Asset Category": "Fixed Income"
   },
@@ -323,8 +332,8 @@
    "Name": "AUSTRALIAN GOVERNMENT SR UNSECURED REGS 12/35 4.25",
    "Ticker": "-",
    "Identifier": "ACI2Q7HD1",
-   "Weight": "0.67",
-   "Market Value": "2710332.34",
+   "Weight": "0.66",
+   "Market Value": "2728699.67",
    "Shares Held": "4309000",
    "Asset Category": "Fixed Income"
   },
@@ -332,8 +341,8 @@
    "Name": "HELLENIC REPUBLIC SR UNSECURED 144A REGS 06/54 4",
    "Ticker": "-",
    "Identifier": "ACI2NWDR2",
-   "Weight": "0.64",
-   "Market Value": "2573893.73",
+   "Weight": "0.62",
+   "Market Value": "2584449.03",
    "Shares Held": "2560000",
    "Asset Category": "Fixed Income"
   },
@@ -341,17 +350,26 @@
    "Name": "FRANCE (GOVT OF) BONDS 144A REGS 11/32 2",
    "Ticker": "-",
    "Identifier": "ACI26WFY4",
-   "Weight": "0.62",
-   "Market Value": "2491427.49",
+   "Weight": "0.6",
+   "Market Value": "2503527.51",
    "Shares Held": "2585000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "NEW YORK LIFE GLOBAL FDG SECURED REGS 01/30 3.625",
+   "Ticker": "-",
+   "Identifier": "ACI2C5QP3",
+   "Weight": "0.6",
+   "Market Value": "2490715.45",
+   "Shares Held": "2320000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "NOTA DO TESOURO NACIONAL NOTES 01/31 10",
    "Ticker": "-",
    "Identifier": "ACI1J1NR6",
-   "Weight": "0.6",
-   "Market Value": "2439371.72",
+   "Weight": "0.59",
+   "Market Value": "2457268.43",
    "Shares Held": "16008000",
    "Asset Category": "Fixed Income"
   },
@@ -359,8 +377,8 @@
    "Name": "NEW ZEALAND GOVERNMENT UNSECURED 05/32 2",
    "Ticker": "-",
    "Identifier": "ACI1YHS81",
-   "Weight": "0.58",
-   "Market Value": "2327649.08",
+   "Weight": "0.57",
+   "Market Value": "2344812.26",
    "Shares Held": "4870000",
    "Asset Category": "Fixed Income"
   },
@@ -368,8 +386,8 @@
    "Name": "JAPAN (30 YEAR ISSUE) BONDS 06/56 4",
    "Ticker": "-",
    "Identifier": "ACI3BR486",
-   "Weight": "0.56",
-   "Market Value": "2259882.13",
+   "Weight": "0.55",
+   "Market Value": "2283034.4",
    "Shares Held": "363050000",
    "Asset Category": "Fixed Income"
   },
@@ -377,8 +395,8 @@
    "Name": "NEXTERA ENERGY CAPITAL COMPANY GUAR 02/30 2.989",
    "Ticker": "-",
    "Identifier": "ACI38DN15",
-   "Weight": "0.53",
-   "Market Value": "2153547.64",
+   "Weight": "0.52",
+   "Market Value": "2158603.62",
    "Shares Held": "2050000",
    "Asset Category": "Fixed Income"
   },
@@ -386,44 +404,44 @@
    "Name": "ALLEGRO CLO LTD ALLEG 2020 1A A1R2 144A",
    "Ticker": "-",
    "Identifier": "01750TBA3",
-   "Weight": "0.52",
-   "Market Value": "2110791.25",
+   "Weight": "0.51",
+   "Market Value": "2111683.78",
    "Shares Held": "2110000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "CANADIAN GOVERNMENT BONDS 06/35 3.25",
-   "Ticker": "-",
-   "Identifier": "135087S62",
-   "Weight": "0.52",
-   "Market Value": "2109486.49",
-   "Shares Held": "3100000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "EUROBANK SA REGS 04/31 VAR",
-   "Ticker": "-",
-   "Identifier": "ACI2NVXG6",
-   "Weight": "0.52",
-   "Market Value": "2087493.4",
-   "Shares Held": "1900000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "JAPAN (10 YEAR ISSUE) BONDS 09/35 1.7",
    "Ticker": "-",
    "Identifier": "ACI30TLL6",
-   "Weight": "0.52",
-   "Market Value": "2084010.44",
+   "Weight": "0.51",
+   "Market Value": "2103638.85",
    "Shares Held": "359650000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "EUROBANK SA REGS 04/31 VAR",
+   "Ticker": "-",
+   "Identifier": "ACI2NVXG6",
+   "Weight": "0.5",
+   "Market Value": "2092097.65",
+   "Shares Held": "1900000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "NATWEST MARKETS PLC SR UNSECURED REGS 01/31 3.125",
+   "Ticker": "-",
+   "Identifier": "ACI37XD13",
+   "Weight": "0.49",
+   "Market Value": "2043347.54",
+   "Shares Held": "1950000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "THALES SA SR UNSECURED REGS 08/30 3.5",
    "Ticker": "-",
    "Identifier": "ACI3CDS56",
-   "Weight": "0.5",
-   "Market Value": "2022738.27",
+   "Weight": "0.49",
+   "Market Value": "2029118.02",
    "Shares Held": "1900000",
    "Asset Category": "Fixed Income"
   },
@@ -431,8 +449,8 @@
    "Name": "AUSTRALIAN GOVERNMENT SR UNSECURED REGS 12/34 3.5",
    "Ticker": "-",
    "Identifier": "ACI2FH5Z5",
-   "Weight": "0.49",
-   "Market Value": "1984566.34",
+   "Weight": "0.48",
+   "Market Value": "1997418.65",
    "Shares Held": "3303000",
    "Asset Category": "Fixed Income"
   },
@@ -440,8 +458,8 @@
    "Name": "SCHNEIDER ELECTRIC SE SR UNSECURED 144A 11/31 5.5",
    "Ticker": "-",
    "Identifier": "80687PAD8",
-   "Weight": "0.48",
-   "Market Value": "1953306.13",
+   "Weight": "0.47",
+   "Market Value": "1956290.95",
    "Shares Held": "1950000",
    "Asset Category": "Fixed Income"
   },
@@ -449,26 +467,17 @@
    "Name": "AUSTRALIAN GOVERNMENT SR UNSECURED REGS 12/30 1",
    "Ticker": "-",
    "Identifier": "ACI1MC4G3",
-   "Weight": "0.48",
-   "Market Value": "1946668.87",
+   "Weight": "0.47",
+   "Market Value": "1955721.07",
    "Shares Held": "3418000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "NEW YORK LIFE GLOBAL FDG SECURED REGS 01/30 3.625",
-   "Ticker": "-",
-   "Identifier": "ACI2C5QP3",
-   "Weight": "0.48",
-   "Market Value": "1948596.16",
-   "Shares Held": "1820000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "AES CORP/THE SR UNSECURED 07/29 5.2",
    "Ticker": "-",
    "Identifier": "00130HCN3",
-   "Weight": "0.47",
-   "Market Value": "1904039.39",
+   "Weight": "0.46",
+   "Market Value": "1905007.37",
    "Shares Held": "1925000",
    "Asset Category": "Fixed Income"
   },
@@ -476,8 +485,8 @@
    "Name": "UNITED KINGDOM GILT BONDS REGS 03/31 4.125",
    "Ticker": "-",
    "Identifier": "ACI34K0J9",
-   "Weight": "0.45",
-   "Market Value": "1809339.95",
+   "Weight": "0.44",
+   "Market Value": "1817467.42",
    "Shares Held": "1440000",
    "Asset Category": "Fixed Income"
   },
@@ -485,8 +494,8 @@
    "Name": "JAPAN (30 YEAR ISSUE) BONDS 12/55 3.4",
    "Ticker": "-",
    "Identifier": "ACI37YF43",
-   "Weight": "0.44",
-   "Market Value": "1765266.2",
+   "Weight": "0.43",
+   "Market Value": "1783090.78",
    "Shares Held": "316550000",
    "Asset Category": "Fixed Income"
   },
@@ -494,72 +503,90 @@
    "Name": "LLOYDS BANKING GROUP PLC SR UNSECURED REGS 05/32 VAR",
    "Ticker": "-",
    "Identifier": "ACI2P15D8",
-   "Weight": "0.42",
-   "Market Value": "1709483.65",
+   "Weight": "0.41",
+   "Market Value": "1712796.99",
    "Shares Held": "1600000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "CZECH REPUBLIC SR UNSECURED 03/29 5.75",
+   "Name": "AMPRION GMBH SR UNSECURED REGS 06/36 3.875",
    "Ticker": "-",
-   "Identifier": "ACI2HP4Q6",
+   "Identifier": "ACI2XGG85",
    "Weight": "0.4",
-   "Market Value": "1612705.06",
-   "Shares Held": "35750000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "NATWEST MARKETS PLC SR UNSECURED REGS 01/31 3.125",
-   "Ticker": "-",
-   "Identifier": "ACI37XD13",
-   "Weight": "0.4",
-   "Market Value": "1620379.82",
-   "Shares Held": "1550000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "EUROPEAN UNION SR UNSECURED REGS 12/35 3.375",
-   "Ticker": "-",
-   "Identifier": "ACI2VLWT2",
-   "Weight": "0.39",
-   "Market Value": "1587173.93",
-   "Shares Held": "1500000",
+   "Market Value": "1659164.38",
+   "Shares Held": "1600000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "FUTURES MORGAN STANLEY COC FUTURES CASH COLLATERALRAL USD",
    "Ticker": "-",
    "Identifier": "61799J9V9",
-   "Weight": "0.38",
-   "Market Value": "1533000",
-   "Shares Held": "1533000",
+   "Weight": "0.39",
+   "Market Value": "1614000",
+   "Shares Held": "1614000",
    "Asset Category": "Equity"
+  },
+  {
+   "Name": "CZECH REPUBLIC SR UNSECURED 03/29 5.75",
+   "Ticker": "-",
+   "Identifier": "ACI2HP4Q6",
+   "Weight": "0.39",
+   "Market Value": "1618637.4",
+   "Shares Held": "35750000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "EUROPEAN UNION SR UNSECURED REGS 12/35 3.375",
+   "Ticker": "-",
+   "Identifier": "ACI2VLWT2",
+   "Weight": "0.38",
+   "Market Value": "1594961.9",
+   "Shares Held": "1500000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "PHILIP MORRIS INTL INC SR UNSECURED 08/31 0.8",
+   "Ticker": "-",
+   "Identifier": "718172CL1",
+   "Weight": "0.37",
+   "Market Value": "1547801.16",
+   "Shares Held": "1650000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "SIKA CAPITAL BV COMPANY GUAR REGS 04/31 1.5",
+   "Ticker": "-",
+   "Identifier": "BK8Y6FII5",
+   "Weight": "0.37",
+   "Market Value": "1519951.76",
+   "Shares Held": "1550000",
+   "Asset Category": "Fixed Income"
   },
   {
    "Name": "AFFIRM MASTER TRUST AFRMT 2026 3A D 144A",
    "Ticker": "-",
    "Identifier": "00833BBD9",
-   "Weight": "0.37",
-   "Market Value": "1491924.9",
+   "Weight": "0.36",
+   "Market Value": "1492141.35",
    "Shares Held": "1500000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "VOLVO TREASURY AB COMPANY GUAR REGS 02/29 3.125",
+   "Ticker": "-",
+   "Identifier": "ACI2MQKC1",
+   "Weight": "0.36",
+   "Market Value": "1493803.6",
+   "Shares Held": "1400000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "SEVERN TRENT WATER UTIL SR UNSECURED REGS 08/35 3.875",
    "Ticker": "-",
    "Identifier": "ACI2TK096",
-   "Weight": "0.37",
-   "Market Value": "1494831.19",
+   "Weight": "0.36",
+   "Market Value": "1497103.81",
    "Shares Held": "1450000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "KOREA TREASURY BOND BONDS 03/56 3.5",
-   "Ticker": "-",
-   "Identifier": "ACI38FHT6",
-   "Weight": "0.37",
-   "Market Value": "1490253.02",
-   "Shares Held": "2129940000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -567,43 +594,52 @@
    "Ticker": "-",
    "Identifier": "ACI2TQ408",
    "Weight": "0.36",
-   "Market Value": "1475575.96",
+   "Market Value": "1478458.03",
    "Shares Held": "1400000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "AMPRION GMBH SR UNSECURED REGS 06/36 3.875",
+   "Name": "KOREA TREASURY BOND BONDS 03/56 3.5",
    "Ticker": "-",
-   "Identifier": "ACI2XGG85",
+   "Identifier": "ACI38FHT6",
    "Weight": "0.36",
-   "Market Value": "1448512.07",
-   "Shares Held": "1400000",
+   "Market Value": "1513016.15",
+   "Shares Held": "2129940000",
    "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "EUR261216",
-   "Ticker": "-",
-   "Identifier": "EUR261216",
-   "Weight": "0.36",
-   "Market Value": "1457210.51",
-   "Shares Held": "-46642000",
-   "Asset Category": "Forward"
   },
   {
    "Name": "AIA GROUP LTD SUBORDINATED REGS 09/33 VAR",
    "Ticker": "-",
    "Identifier": "ACI207X66",
    "Weight": "0.35",
-   "Market Value": "1434744",
+   "Market Value": "1438246.51",
    "Shares Held": "1400000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "MORGAN STANLEY SR UNSECURED 05/32 VAR",
+   "Ticker": "-",
+   "Identifier": "ACI25FJZ5",
+   "Weight": "0.34",
+   "Market Value": "1414832.76",
+   "Shares Held": "1375000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "NOVO NORDISK A/S COMPANY GUAR REGS 01/31 3.25",
    "Ticker": "-",
    "Identifier": "ACI2P45H3",
-   "Weight": "0.34",
-   "Market Value": "1377116.51",
+   "Weight": "0.33",
+   "Market Value": "1380971.32",
+   "Shares Held": "1300000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "AMAZON.COM INC SR UNSECURED 03/35 3.7",
+   "Ticker": "-",
+   "Identifier": "ACI38YLM5",
+   "Weight": "0.33",
+   "Market Value": "1355971.68",
    "Shares Held": "1300000",
    "Asset Category": "Fixed Income"
   },
@@ -611,8 +647,8 @@
    "Name": "REPUBLIC OF CHILE SR UNSECURED 08/34 4",
    "Ticker": "-",
    "Identifier": "ACI3C1FQ0",
-   "Weight": "0.34",
-   "Market Value": "1362490.08",
+   "Weight": "0.33",
+   "Market Value": "1365994.81",
    "Shares Held": "1300000",
    "Asset Category": "Fixed Income"
   },
@@ -620,8 +656,8 @@
    "Name": "BANK OF IRELAND GROUP SR UNSECURED REGS 07/31 VAR",
    "Ticker": "-",
    "Identifier": "ACI2H1VS5",
-   "Weight": "0.33",
-   "Market Value": "1316627.5",
+   "Weight": "0.32",
+   "Market Value": "1319755.97",
    "Shares Held": "1180000",
    "Asset Category": "Fixed Income"
   },
@@ -629,17 +665,26 @@
    "Name": "JAPAN (10 YEAR ISSUE) BONDS 06/33 0.4",
    "Ticker": "-",
    "Identifier": "ACI2H5R85",
-   "Weight": "0.33",
-   "Market Value": "1322831.26",
+   "Weight": "0.32",
+   "Market Value": "1331773.6",
    "Shares Held": "240000000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "BMS IRELAND CAP FUNDING COMPANY GUAR 11/30 2.973",
+   "Ticker": "-",
+   "Identifier": "ACI34VDS1",
+   "Weight": "0.32",
+   "Market Value": "1313317.84",
+   "Shares Held": "1251000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "ALPHABET INC SR UNSECURED 11/30 4.05",
    "Ticker": "-",
    "Identifier": "ACI3DHSJ6",
-   "Weight": "0.33",
-   "Market Value": "1329238.71",
+   "Weight": "0.32",
+   "Market Value": "1331410.62",
    "Shares Held": "1224000",
    "Asset Category": "Fixed Income"
   },
@@ -647,26 +692,8 @@
    "Name": "CAIXABANK SA REGS 02/32 VAR",
    "Ticker": "-",
    "Identifier": "ACI2MS9R7",
-   "Weight": "0.32",
-   "Market Value": "1298028.69",
-   "Shares Held": "1200000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "ELECTRICITE DE FRANCE SA JR SUBORDINA REGS 12/99 VAR",
-   "Ticker": "-",
-   "Identifier": "ACI1Y1PK2",
    "Weight": "0.31",
-   "Market Value": "1260426.65",
-   "Shares Held": "1200000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "BANCO DE SABADELL SA REGS 03/32 VAR",
-   "Ticker": "-",
-   "Identifier": "ACI301881",
-   "Weight": "0.31",
-   "Market Value": "1256385.52",
+   "Market Value": "1301533.92",
    "Shares Held": "1200000",
    "Asset Category": "Fixed Income"
   },
@@ -675,35 +702,35 @@
    "Ticker": "-",
    "Identifier": "ACI39S7S0",
    "Weight": "0.31",
-   "Market Value": "1261996.96",
+   "Market Value": "1265197.81",
    "Shares Held": "1199000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "SVENSKA HANDELSBANKEN AB SUBORDINATED REGS 08/34 VAR",
+   "Name": "EUR261216",
    "Ticker": "-",
-   "Identifier": "ACI2HZHL1",
+   "Identifier": "EUR261216",
+   "Weight": "0.31",
+   "Market Value": "1296923.62",
+   "Shares Held": "-46642000",
+   "Asset Category": "Forward"
+  },
+  {
+   "Name": "ELECTRICITE DE FRANCE SA JR SUBORDINA REGS 12/99 VAR",
+   "Ticker": "-",
+   "Identifier": "ACI1Y1PK2",
    "Weight": "0.3",
-   "Market Value": "1197969.49",
-   "Shares Held": "1090000",
+   "Market Value": "1263317",
+   "Shares Held": "1200000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "BANCO DE SABADELL SA SUBORDINATED REGS 06/34 VAR",
+   "Name": "BANCO DE SABADELL SA REGS 03/32 VAR",
    "Ticker": "-",
-   "Identifier": "ACI2NCYZ5",
+   "Identifier": "ACI301881",
    "Weight": "0.3",
-   "Market Value": "1202202.62",
-   "Shares Held": "1100000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "FRANCE (GOVT OF) BONDS 144A REGS 02/31 2.7",
-   "Ticker": "-",
-   "Identifier": "ACI2WHQY6",
-   "Weight": "0.3",
-   "Market Value": "1201083.81",
-   "Shares Held": "1164000",
+   "Market Value": "1259508.93",
+   "Shares Held": "1200000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -711,26 +738,35 @@
    "Ticker": "-",
    "Identifier": "ACI3DTFY1",
    "Weight": "0.3",
-   "Market Value": "1228307.48",
+   "Market Value": "1231367.08",
    "Shares Held": "1129000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "MARBLE POINT CLO XXII LTD MP22 2021 2A AR2 144A",
+   "Name": "SVENSKA HANDELSBANKEN AB SUBORDINATED REGS 08/34 VAR",
    "Ticker": "-",
-   "Identifier": "56606GAQ7",
+   "Identifier": "ACI2HZHL1",
    "Weight": "0.29",
-   "Market Value": "1175337.55",
-   "Shares Held": "1174806.54",
+   "Market Value": "1200794.81",
+   "Shares Held": "1090000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "PHILIP MORRIS INTL INC SR UNSECURED 08/31 0.8",
+   "Name": "BANCO DE SABADELL SA SUBORDINATED REGS 06/34 VAR",
    "Ticker": "-",
-   "Identifier": "718172CL1",
+   "Identifier": "ACI2NCYZ5",
    "Weight": "0.29",
-   "Market Value": "1168508.49",
-   "Shares Held": "1250000",
+   "Market Value": "1204865.26",
+   "Shares Held": "1100000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "FRANCE (GOVT OF) BONDS 144A REGS 02/31 2.7",
+   "Ticker": "-",
+   "Identifier": "ACI2WHQY6",
+   "Weight": "0.29",
+   "Market Value": "1206859.87",
+   "Shares Held": "1164000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -738,7 +774,7 @@
    "Ticker": "-",
    "Identifier": "ACI3BTT36",
    "Weight": "0.29",
-   "Market Value": "1180916.52",
+   "Market Value": "1183640.58",
    "Shares Held": "1198000",
    "Asset Category": "Fixed Income"
   },
@@ -747,17 +783,17 @@
    "Ticker": "-",
    "Identifier": "14315RBQ3",
    "Weight": "0.28",
-   "Market Value": "1150210.41",
+   "Market Value": "1150206.96",
    "Shares Held": "1151000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "KUWAIT INTL BOND SR UNSECURED 144A 07/29 5.039",
+   "Name": "MARBLE POINT CLO XXII LTD MP22 2021 2A AR2 144A",
    "Ticker": "-",
-   "Identifier": "85704AAB3",
+   "Identifier": "56606GAQ7",
    "Weight": "0.28",
-   "Market Value": "1137761.43",
-   "Shares Held": "1151000",
+   "Market Value": "1175335.2",
+   "Shares Held": "1174806.54",
    "Asset Category": "Fixed Income"
   },
   {
@@ -765,7 +801,7 @@
    "Ticker": "-",
    "Identifier": "ACI2K4513",
    "Weight": "0.28",
-   "Market Value": "1147477.49",
+   "Market Value": "1148768.03",
    "Shares Held": "1000000",
    "Asset Category": "Fixed Income"
   },
@@ -774,7 +810,7 @@
    "Ticker": "-",
    "Identifier": "ACI2YKCZ9",
    "Weight": "0.28",
-   "Market Value": "1146221.64",
+   "Market Value": "1151394.11",
    "Shares Held": "1105000",
    "Asset Category": "Fixed Income"
   },
@@ -783,62 +819,35 @@
    "Ticker": "-",
    "Identifier": "ACI315PQ2",
    "Weight": "0.28",
-   "Market Value": "1149710.88",
+   "Market Value": "1163350.17",
    "Shares Held": "210000000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "AMAZON.COM INC SR UNSECURED 03/35 3.7",
+   "Name": "KUWAIT INTL BOND SR UNSECURED 144A 07/29 5.039",
    "Ticker": "-",
-   "Identifier": "ACI38YLM5",
-   "Weight": "0.28",
-   "Market Value": "1145849.77",
-   "Shares Held": "1100000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "SIKA CAPITAL BV COMPANY GUAR REGS 04/31 1.5",
-   "Ticker": "-",
-   "Identifier": "BK8Y6FII5",
-   "Weight": "0.28",
-   "Market Value": "1126814.04",
-   "Shares Held": "1150000",
+   "Identifier": "85704AAB3",
+   "Weight": "0.27",
+   "Market Value": "1137344.9",
+   "Shares Held": "1151000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "TOTALENERGIES SE JR SUBORDINA REGS 12/99 VAR",
    "Ticker": "-",
    "Identifier": "ACI22W784",
-   "Weight": "0.27",
-   "Market Value": "1090848.74",
+   "Weight": "0.26",
+   "Market Value": "1093141.1",
    "Shares Held": "1020000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "SWAP CCPC CITIBANK COC SWAP CCPC CASH COLLATERAL",
+   "Name": "LLOYDS BANKING GROUP PLC SR UNSECURED REGS 08/30 VAR",
    "Ticker": "-",
-   "Identifier": "922LSZ903",
+   "Identifier": "ACI27NBG6",
    "Weight": "0.26",
-   "Market Value": "1064000",
-   "Shares Held": "1064000",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "VOLVO TREASURY AB COMPANY GUAR REGS 02/29 3.125",
-   "Ticker": "-",
-   "Identifier": "ACI2MQKC1",
-   "Weight": "0.26",
-   "Market Value": "1064342.22",
+   "Market Value": "1058623.98",
    "Shares Held": "1000000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "INTESA SANPAOLO SPA 144A 11/33 VAR",
-   "Ticker": "-",
-   "Identifier": "46115HBV8",
-   "Weight": "0.25",
-   "Market Value": "992218.26",
-   "Shares Held": "900000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -846,25 +855,43 @@
    "Ticker": "-",
    "Identifier": "46115HCG0",
    "Weight": "0.25",
-   "Market Value": "1027480.92",
+   "Market Value": "1027228.9",
    "Shares Held": "1050000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "MORGAN STANLEY SR UNSECURED 05/32 VAR",
+   "Name": "SWAP CCPC CITIBANK COC SWAP CCPC CASH COLLATERAL",
    "Ticker": "-",
-   "Identifier": "ACI25FJZ5",
+   "Identifier": "922LSZ903",
    "Weight": "0.25",
-   "Market Value": "1001111.93",
-   "Shares Held": "975000",
+   "Market Value": "1052000",
+   "Shares Held": "1052000",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "BLACKSTONE PRIVATE CRE SR UNSECURED 11/31 6.2",
+   "Ticker": "-",
+   "Identifier": "09261HCD7",
+   "Weight": "0.24",
+   "Market Value": "996455.65",
+   "Shares Held": "1029000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "INTESA SANPAOLO SPA 144A 11/33 VAR",
+   "Ticker": "-",
+   "Identifier": "46115HBV8",
+   "Weight": "0.24",
+   "Market Value": "991628.46",
+   "Shares Held": "900000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "BONOS TESORERIA PESOS BONDS 144A REGS 04/33 6",
    "Ticker": "-",
    "Identifier": "ACI2FK1C3",
-   "Weight": "0.25",
-   "Market Value": "991451.1",
+   "Weight": "0.24",
+   "Market Value": "1007134.51",
    "Shares Held": "1025000000",
    "Asset Category": "Fixed Income"
   },
@@ -872,18 +899,9 @@
    "Name": "MEDLINE BORROWER/MEDL CO SR SECURED 144A 06/31 5",
    "Ticker": "-",
    "Identifier": "58506DAB4",
-   "Weight": "0.24",
-   "Market Value": "969444.31",
-   "Shares Held": "1000000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "PHILIPPINE GOVERNMENT SR UNSECURED 09/32 6.75",
-   "Ticker": "-",
-   "Identifier": "ACI28NYX3",
    "Weight": "0.23",
-   "Market Value": "926013.68",
-   "Shares Held": "62000000",
+   "Market Value": "971347.7",
+   "Shares Held": "1000000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -896,11 +914,47 @@
    "Asset Category": "Fixed Income"
   },
   {
+   "Name": "PACIFICORP 1ST MORTGAGE 02/31 5.3",
+   "Ticker": "-",
+   "Identifier": "695114DC9",
+   "Weight": "0.22",
+   "Market Value": "906019.17",
+   "Shares Held": "915000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "PHILIPPINE GOVERNMENT SR UNSECURED 09/32 6.75",
+   "Ticker": "-",
+   "Identifier": "ACI28NYX3",
+   "Weight": "0.22",
+   "Market Value": "922246.08",
+   "Shares Held": "62000000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "UNITED KINGDOM GILT BONDS REGS 10/35 4.75",
+   "Ticker": "-",
+   "Identifier": "ACI3012H7",
+   "Weight": "0.22",
+   "Market Value": "902319.31",
+   "Shares Held": "710000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "BLUE OWL CREDIT INCOME SR UNSECURED 144A 10/31 6.55",
+   "Ticker": "-",
+   "Identifier": "09581CAG6",
+   "Weight": "0.21",
+   "Market Value": "851282.39",
+   "Shares Held": "874000",
+   "Asset Category": "Fixed Income"
+  },
+  {
    "Name": "FANNIE MAE   CAS CAS 2026 R05 1M1 144A",
    "Ticker": "-",
    "Identifier": "207940AB3",
-   "Weight": "0.22",
-   "Market Value": "879053.93",
+   "Weight": "0.21",
+   "Market Value": "879060.08",
    "Shares Held": "877989.02",
    "Asset Category": "Fixed Income"
   },
@@ -908,7 +962,7 @@
    "Name": "FORTRESS CREDIT BSL LIMITED FCBSL 2021 4A AR 144A",
    "Ticker": "-",
    "Identifier": "349921AA4",
-   "Weight": "0.22",
+   "Weight": "0.21",
    "Market Value": "890289.25",
    "Shares Held": "890000",
    "Asset Category": "Fixed Income"
@@ -917,80 +971,26 @@
    "Name": "NYC COMMERCIAL MORTGAGE TRUST NYC 2026 245P E 144A",
    "Ticker": "-",
    "Identifier": "67127CAJ9",
-   "Weight": "0.22",
-   "Market Value": "876027.51",
+   "Weight": "0.21",
+   "Market Value": "877098.11",
    "Shares Held": "900000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "PACIFICORP 1ST MORTGAGE 02/31 5.3",
-   "Ticker": "-",
-   "Identifier": "695114DC9",
-   "Weight": "0.22",
-   "Market Value": "905390.59",
-   "Shares Held": "915000",
    "Asset Category": "Fixed Income"
   },
   {
    "Name": "S97SYLTL5 CDS EUR P V 03MEVENT Z97SYLTL5_PRO CCPITRAXX",
    "Ticker": "-",
    "Identifier": "99S2H1BS5",
-   "Weight": "0.22",
-   "Market Value": "883039.34",
+   "Weight": "0.21",
+   "Market Value": "851490.93",
    "Shares Held": "-12620000",
    "Asset Category": "Swap"
-  },
-  {
-   "Name": "UNITED KINGDOM GILT BONDS REGS 10/35 4.75",
-   "Ticker": "-",
-   "Identifier": "ACI3012H7",
-   "Weight": "0.22",
-   "Market Value": "896539.67",
-   "Shares Held": "710000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "BMS IRELAND CAP FUNDING COMPANY GUAR 11/30 2.973",
-   "Ticker": "-",
-   "Identifier": "ACI34VDS1",
-   "Weight": "0.22",
-   "Market Value": "891663.53",
-   "Shares Held": "851000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "BAYER US FINANCE LLC COMPANY GUAR 144A 07/31 5.125",
-   "Ticker": "-",
-   "Identifier": "07274EAN3",
-   "Weight": "0.21",
-   "Market Value": "831376.19",
-   "Shares Held": "850000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "BLUE OWL CREDIT INCOME SR UNSECURED 144A 10/31 6.55",
-   "Ticker": "-",
-   "Identifier": "09581CAG6",
-   "Weight": "0.21",
-   "Market Value": "853342.02",
-   "Shares Held": "874000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "COTY/HFC PRESTIGE/INT US COMPANY GUAR 144A 01/31 5.6",
-   "Ticker": "-",
-   "Identifier": "22207AAC6",
-   "Weight": "0.21",
-   "Market Value": "843352.05",
-   "Shares Held": "880000",
-   "Asset Category": "Fixed Income"
   },
   {
    "Name": "BANK OF AMERICA CORP SR UNSECURED REGS 05/32 VAR",
    "Ticker": "-",
    "Identifier": "ACI1XVGF8",
    "Weight": "0.21",
-   "Market Value": "856067.87",
+   "Market Value": "857659.95",
    "Shares Held": "900000",
    "Asset Category": "Fixed Income"
   },
@@ -999,7 +999,7 @@
    "Ticker": "-",
    "Identifier": "ACI2B1VW2",
    "Weight": "0.21",
-   "Market Value": "861801.06",
+   "Market Value": "867223.9",
    "Shares Held": "1400000",
    "Asset Category": "Fixed Income"
   },
@@ -1008,17 +1008,26 @@
    "Ticker": "-",
    "Identifier": "ACI39LQC9",
    "Weight": "0.21",
-   "Market Value": "848896.71",
+   "Market Value": "851328.64",
    "Shares Held": "800000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "BLACKSTONE PRIVATE CRE SR UNSECURED 11/31 6.2",
+   "Name": "BAYER US FINANCE LLC COMPANY GUAR 144A 07/31 5.125",
    "Ticker": "-",
-   "Identifier": "09261HCD7",
+   "Identifier": "07274EAN3",
    "Weight": "0.2",
-   "Market Value": "802728.11",
-   "Shares Held": "829000",
+   "Market Value": "831775.09",
+   "Shares Held": "850000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "COTY/HFC PRESTIGE/INT US COMPANY GUAR 144A 01/31 5.6",
+   "Ticker": "-",
+   "Identifier": "22207AAC6",
+   "Weight": "0.2",
+   "Market Value": "842513.23",
+   "Shares Held": "880000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1026,25 +1035,25 @@
    "Ticker": "-",
    "Identifier": "ACI2N1VT6",
    "Weight": "0.2",
-   "Market Value": "806779.82",
+   "Market Value": "809613.47",
    "Shares Held": "750000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "ALIGNED DATA CENTERS ISSUERS L ADC 2026 1A A2I 144A",
+   "Name": "CANADIAN DOLLAR",
    "Ticker": "-",
-   "Identifier": "01627AAF5",
+   "Identifier": "999CADZ91",
    "Weight": "0.19",
-   "Market Value": "752635.69",
-   "Shares Held": "790000",
-   "Asset Category": "Fixed Income"
+   "Market Value": "803143.79",
+   "Shares Held": "1154800.3",
+   "Asset Category": "Cash & Equivalent"
   },
   {
    "Name": "UNITED KINGDOM GILT BONDS REGS 07/54 4.375",
    "Ticker": "-",
    "Identifier": "ACI2MLPN3",
    "Weight": "0.19",
-   "Market Value": "782726.19",
+   "Market Value": "789940.25",
    "Shares Held": "730000",
    "Asset Category": "Fixed Income"
   },
@@ -1053,17 +1062,8 @@
    "Ticker": "-",
    "Identifier": "ACI2MS9J5",
    "Weight": "0.19",
-   "Market Value": "765307.09",
+   "Market Value": "768392.89",
    "Shares Held": "740000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "TOYOTA FINANCE AUSTRALIA SR UNSECURED REGS 01/29 2.676",
-   "Ticker": "-",
-   "Identifier": "ACI2YJKQ3",
-   "Weight": "0.19",
-   "Market Value": "764930.77",
-   "Shares Held": "725000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1071,7 +1071,7 @@
    "Ticker": "-",
    "Identifier": "ACI37XDD7",
    "Weight": "0.19",
-   "Market Value": "770541.02",
+   "Market Value": "772891.05",
    "Shares Held": "730000",
    "Asset Category": "Fixed Income"
   },
@@ -1080,7 +1080,7 @@
    "Ticker": "-",
    "Identifier": "ACI388Q13",
    "Weight": "0.19",
-   "Market Value": "784471.77",
+   "Market Value": "786443.93",
    "Shares Held": "750000",
    "Asset Category": "Fixed Income"
   },
@@ -1089,26 +1089,17 @@
    "Ticker": "-",
    "Identifier": "BMB3RGII0",
    "Weight": "0.19",
-   "Market Value": "772424.72",
+   "Market Value": "776117.04",
    "Shares Held": "700000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "EUR270122",
+   "Name": "ALIGNED DATA CENTERS ISSUERS L ADC 2026 1A A2I 144A",
    "Ticker": "-",
-   "Identifier": "EUR270122",
-   "Weight": "0.19",
-   "Market Value": "783969.73",
-   "Shares Held": "-63458339",
-   "Asset Category": "Forward"
-  },
-  {
-   "Name": "ABBVIE INC SR UNSECURED 09/33 5.05",
-   "Ticker": "-",
-   "Identifier": "00287YEP0",
+   "Identifier": "01627AAF5",
    "Weight": "0.18",
-   "Market Value": "715247.83",
-   "Shares Held": "731000",
+   "Market Value": "753556.91",
+   "Shares Held": "790000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1116,7 +1107,7 @@
    "Ticker": "-",
    "Identifier": "ACI1LDCL2",
    "Weight": "0.18",
-   "Market Value": "747173.21",
+   "Market Value": "742582.69",
    "Shares Held": "3090000",
    "Asset Category": "Fixed Income"
   },
@@ -1125,7 +1116,7 @@
    "Ticker": "-",
    "Identifier": "ACI2T8440",
    "Weight": "0.18",
-   "Market Value": "740961.07",
+   "Market Value": "742714.7",
    "Shares Held": "5050000",
    "Asset Category": "Fixed Income"
   },
@@ -1134,8 +1125,17 @@
    "Ticker": "-",
    "Identifier": "ACI2YFRN1",
    "Weight": "0.18",
-   "Market Value": "733419.39",
+   "Market Value": "732974.53",
    "Shares Held": "4870000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "TOYOTA FINANCE AUSTRALIA SR UNSECURED REGS 01/29 2.676",
+   "Ticker": "-",
+   "Identifier": "ACI2YJKQ3",
+   "Weight": "0.18",
+   "Market Value": "767033.85",
+   "Shares Held": "725000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1143,8 +1143,26 @@
    "Ticker": "-",
    "Identifier": "ACI34JFQ0",
    "Weight": "0.18",
-   "Market Value": "729645.24",
+   "Market Value": "731544.45",
    "Shares Held": "700000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "NET OTHER ASSETS",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "0.17",
+   "Market Value": "706512.75",
+   "Shares Held": "0",
+   "Asset Category": "Cash & Equivalent"
+  },
+  {
+   "Name": "ABBVIE INC SR UNSECURED 09/33 5.05",
+   "Ticker": "-",
+   "Identifier": "00287YEP0",
+   "Weight": "0.17",
+   "Market Value": "715390.55",
+   "Shares Held": "731000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1152,80 +1170,17 @@
    "Ticker": "-",
    "Identifier": "67127CAG5",
    "Weight": "0.17",
-   "Market Value": "693426.63",
+   "Market Value": "694648.17",
    "Shares Held": "699000",
    "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "JAPAN (30 YEAR ISSUE) BONDS 09/54 2.1",
-   "Ticker": "-",
-   "Identifier": "ACI2RLJN5",
-   "Weight": "0.17",
-   "Market Value": "676839.73",
-   "Shares Held": "160000000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "EUR261211",
-   "Ticker": "-",
-   "Identifier": "EUR261211",
-   "Weight": "0.17",
-   "Market Value": "683851.76",
-   "Shares Held": "0",
-   "Asset Category": "Forward"
   },
   {
    "Name": "META PLATFORMS INC SR UNSECURED 05/33 4.875",
    "Ticker": "-",
    "Identifier": "30303MAG7",
    "Weight": "0.16",
-   "Market Value": "665813.56",
+   "Market Value": "665551.89",
    "Shares Held": "700000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "FORD MOTOR CREDIT CO LLC SR UNSECURED 04/29 4.97",
-   "Ticker": "-",
-   "Identifier": "345397J20",
-   "Weight": "0.16",
-   "Market Value": "634276.57",
-   "Shares Held": "650000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "GOLDMAN SACHS GROUP INC SR UNSECURED 01/29 VAR",
-   "Ticker": "-",
-   "Identifier": "38145GAP5",
-   "Weight": "0.16",
-   "Market Value": "640430.2",
-   "Shares Held": "650000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "MAPS TRUST MAPSL 2026 2A A 144A",
-   "Ticker": "-",
-   "Identifier": "56564QAA0",
-   "Weight": "0.16",
-   "Market Value": "636284.93",
-   "Shares Held": "650059.56",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "MORGAN STANLEY SR UNSECURED 10/30 VAR",
-   "Ticker": "-",
-   "Identifier": "61747YFU4",
-   "Weight": "0.16",
-   "Market Value": "633224.42",
-   "Shares Held": "650000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "MORGAN STANLEY RESIDENTIAL MOR MSRM 2026 CLTR1 A1 144A",
-   "Ticker": "-",
-   "Identifier": "617947AA4",
-   "Weight": "0.16",
-   "Market Value": "629036.78",
-   "Shares Held": "638602.92",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1233,17 +1188,8 @@
    "Ticker": "-",
    "Identifier": "62432MAY5",
    "Weight": "0.16",
-   "Market Value": "665109.73",
+   "Market Value": "665110.39",
    "Shares Held": "665000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "LLOYDS BANKING GROUP PLC SR UNSECURED REGS 08/30 VAR",
-   "Ticker": "-",
-   "Identifier": "ACI27NBG6",
-   "Weight": "0.16",
-   "Market Value": "633965.17",
-   "Shares Held": "600000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1251,8 +1197,17 @@
    "Ticker": "-",
    "Identifier": "ACI2PX5S5",
    "Weight": "0.16",
-   "Market Value": "646826.24",
+   "Market Value": "648071.29",
    "Shares Held": "600000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "JAPAN (30 YEAR ISSUE) BONDS 09/54 2.1",
+   "Ticker": "-",
+   "Identifier": "ACI2RLJN5",
+   "Weight": "0.16",
+   "Market Value": "684135.2",
+   "Shares Held": "160000000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1260,7 +1215,7 @@
    "Ticker": "-",
    "Identifier": "ACI3074Z2",
    "Weight": "0.16",
-   "Market Value": "643128.32",
+   "Market Value": "645590.78",
    "Shares Held": "615000",
    "Asset Category": "Fixed Income"
   },
@@ -1269,7 +1224,7 @@
    "Ticker": "-",
    "Identifier": "ACI309MY1",
    "Weight": "0.16",
-   "Market Value": "647391.64",
+   "Market Value": "648130.97",
    "Shares Held": "610000",
    "Asset Category": "Fixed Income"
   },
@@ -1278,7 +1233,7 @@
    "Ticker": "-",
    "Identifier": "ACI3DKM97",
    "Weight": "0.16",
-   "Market Value": "658839.42",
+   "Market Value": "660726.54",
    "Shares Held": "605000",
    "Asset Category": "Fixed Income"
   },
@@ -1287,17 +1242,53 @@
    "Ticker": "-",
    "Identifier": "Y2700RAA0",
    "Weight": "0.16",
-   "Market Value": "662709.65",
+   "Market Value": "662427.41",
    "Shares Held": "800000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "BANCO BILBAO VIZCAYA ARG 11/29 5.609",
+   "Name": "FORD MOTOR CREDIT CO LLC SR UNSECURED 04/29 4.97",
    "Ticker": "-",
-   "Identifier": "05946KBB6",
+   "Identifier": "345397J20",
    "Weight": "0.15",
-   "Market Value": "599535.53",
-   "Shares Held": "600000",
+   "Market Value": "634175.7",
+   "Shares Held": "650000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "GOLDMAN SACHS GROUP INC SR UNSECURED 01/29 VAR",
+   "Ticker": "-",
+   "Identifier": "38145GAP5",
+   "Weight": "0.15",
+   "Market Value": "640316.67",
+   "Shares Held": "650000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "MAPS TRUST MAPSL 2026 2A A 144A",
+   "Ticker": "-",
+   "Identifier": "56564QAA0",
+   "Weight": "0.15",
+   "Market Value": "636850.09",
+   "Shares Held": "650059.56",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "MORGAN STANLEY SR UNSECURED 10/30 VAR",
+   "Ticker": "-",
+   "Identifier": "61747YFU4",
+   "Weight": "0.15",
+   "Market Value": "633130.69",
+   "Shares Held": "650000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "MORGAN STANLEY RESIDENTIAL MOR MSRM 2026 CLTR1 A1 144A",
+   "Ticker": "-",
+   "Identifier": "617947AA4",
+   "Weight": "0.15",
+   "Market Value": "628958.99",
+   "Shares Held": "638602.92",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1305,7 +1296,7 @@
    "Ticker": "-",
    "Identifier": "68389XDB8",
    "Weight": "0.15",
-   "Market Value": "598011.3",
+   "Market Value": "605501.58",
    "Shares Held": "885000",
    "Asset Category": "Fixed Income"
   },
@@ -1314,7 +1305,7 @@
    "Ticker": "-",
    "Identifier": "ACI2MM4D6",
    "Weight": "0.15",
-   "Market Value": "620045.39",
+   "Market Value": "617693.65",
    "Shares Held": "826800000",
    "Asset Category": "Fixed Income"
   },
@@ -1323,8 +1314,26 @@
    "Ticker": "-",
    "Identifier": "ACI3075S7",
    "Weight": "0.15",
-   "Market Value": "603952.19",
+   "Market Value": "605686.33",
    "Shares Held": "595000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "EUR270122",
+   "Ticker": "-",
+   "Identifier": "EUR270122",
+   "Weight": "0.15",
+   "Market Value": "626030.14",
+   "Shares Held": "-68608339",
+   "Asset Category": "Forward"
+  },
+  {
+   "Name": "BANCO BILBAO VIZCAYA ARG 11/29 5.609",
+   "Ticker": "-",
+   "Identifier": "05946KBB6",
+   "Weight": "0.14",
+   "Market Value": "599508.06",
+   "Shares Held": "600000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1332,7 +1341,7 @@
    "Ticker": "-",
    "Identifier": "46661HAC9",
    "Weight": "0.14",
-   "Market Value": "568125.92",
+   "Market Value": "568049.18",
    "Shares Held": "576116.19",
    "Asset Category": "Fixed Income"
   },
@@ -1341,7 +1350,7 @@
    "Ticker": "-",
    "Identifier": "904678BG3",
    "Weight": "0.14",
-   "Market Value": "570637.16",
+   "Market Value": "570865.27",
    "Shares Held": "567000",
    "Asset Category": "Fixed Income"
   },
@@ -1350,35 +1359,8 @@
    "Ticker": "-",
    "Identifier": "ACI0CCQC1",
    "Weight": "0.14",
-   "Market Value": "577229.88",
+   "Market Value": "580505.31",
    "Shares Held": "216640000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "PHILIP MORRIS INTL INC SR UNSECURED 06/29 2.75",
-   "Ticker": "-",
-   "Identifier": "ACI2XLY35",
-   "Weight": "0.14",
-   "Market Value": "546691.78",
-   "Shares Held": "520000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "FNMA TBA 30 YR 6.5 SINGLE FAMILY MORTGAGE",
-   "Ticker": "-",
-   "Identifier": "01F062614",
-   "Weight": "0.13",
-   "Market Value": "517960.01",
-   "Shares Held": "512000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "FIBRA SOMA TRUST F/6185 SR UNSECURED 144A 05/36 7.125",
-   "Ticker": "-",
-   "Identifier": "31568VAA8",
-   "Weight": "0.13",
-   "Market Value": "507475",
-   "Shares Held": "530000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1386,7 +1368,7 @@
    "Ticker": "-",
    "Identifier": "44891ADD6",
    "Weight": "0.13",
-   "Market Value": "532008.73",
+   "Market Value": "532184.08",
    "Shares Held": "540000",
    "Asset Category": "Fixed Income"
   },
@@ -1395,7 +1377,7 @@
    "Ticker": "-",
    "Identifier": "71643VAB1",
    "Weight": "0.13",
-   "Market Value": "520534.94",
+   "Market Value": "519925.16",
    "Shares Held": "540000",
    "Asset Category": "Fixed Income"
   },
@@ -1404,7 +1386,7 @@
    "Ticker": "-",
    "Identifier": "78457AAA9",
    "Weight": "0.13",
-   "Market Value": "544170.71",
+   "Market Value": "544169.78",
    "Shares Held": "544000",
    "Asset Category": "Fixed Income"
   },
@@ -1413,7 +1395,7 @@
    "Ticker": "-",
    "Identifier": "ACI2JC6M0",
    "Weight": "0.13",
-   "Market Value": "520011.8",
+   "Market Value": "521929.55",
    "Shares Held": "500000",
    "Asset Category": "Fixed Income"
   },
@@ -1422,25 +1404,25 @@
    "Ticker": "-",
    "Identifier": "ACI2VYHR5",
    "Weight": "0.13",
-   "Market Value": "524742.53",
+   "Market Value": "526304.46",
    "Shares Held": "500000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "AGENCE FRANCAISE DEVELOP SR UNSECURED REGS 09/30 2.75",
+   "Name": "PHILIP MORRIS INTL INC SR UNSECURED 06/29 2.75",
    "Ticker": "-",
-   "Identifier": "ACI2XWYL1",
+   "Identifier": "ACI2XLY35",
    "Weight": "0.13",
-   "Market Value": "514423.27",
-   "Shares Held": "500000",
+   "Market Value": "548239.51",
+   "Shares Held": "520000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "BPCE SA 144A 01/32 VAR",
+   "Name": "BPCE SA 144A 06/32 VAR",
    "Ticker": "-",
-   "Identifier": "05571ABE4",
+   "Identifier": "05571ABH7",
    "Weight": "0.12",
-   "Market Value": "473328.8",
+   "Market Value": "478743.51",
    "Shares Held": "500000",
    "Asset Category": "Fixed Income"
   },
@@ -1449,17 +1431,8 @@
    "Ticker": "-",
    "Identifier": "12803RAG9",
    "Weight": "0.12",
-   "Market Value": "491251.52",
+   "Market Value": "490962.36",
    "Shares Held": "490000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "CAIXABANK SA 144A 04/37 VAR",
-   "Ticker": "-",
-   "Identifier": "12803RAP9",
-   "Weight": "0.12",
-   "Market Value": "473233.9",
-   "Shares Held": "500000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1467,16 +1440,16 @@
    "Ticker": "-",
    "Identifier": "136375DV1",
    "Weight": "0.12",
-   "Market Value": "501946.38",
+   "Market Value": "502575.8",
    "Shares Held": "525000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "CHARTER COMM OPT LLC/CAP SR SECURED 04/33 4.4",
+   "Name": "FIBRA SOMA TRUST F/6185 SR UNSECURED 144A 05/36 7.125",
    "Ticker": "-",
-   "Identifier": "161175CJ1",
+   "Identifier": "31568VAA8",
    "Weight": "0.12",
-   "Market Value": "466338.74",
+   "Market Value": "505291.4",
    "Shares Held": "530000",
    "Asset Category": "Fixed Income"
   },
@@ -1485,17 +1458,8 @@
    "Ticker": "-",
    "Identifier": "44644NAX7",
    "Weight": "0.12",
-   "Market Value": "489652.95",
+   "Market Value": "489664.56",
    "Shares Held": "491728.17",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "RIO GRANDE LNG LLC SR SECURED 144A 06/36 5.75",
-   "Ticker": "-",
-   "Identifier": "76711AAD9",
-   "Weight": "0.12",
-   "Market Value": "475398.2",
-   "Shares Held": "493000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1503,7 +1467,7 @@
    "Ticker": "-",
    "Identifier": "80413TBP3",
    "Weight": "0.12",
-   "Market Value": "502147.83",
+   "Market Value": "502235.68",
    "Shares Held": "517000",
    "Asset Category": "Fixed Income"
   },
@@ -1512,7 +1476,7 @@
    "Ticker": "-",
    "Identifier": "91087BBT6",
    "Weight": "0.12",
-   "Market Value": "488529.6",
+   "Market Value": "488425.6",
    "Shares Held": "520000",
    "Asset Category": "Fixed Income"
   },
@@ -1521,7 +1485,7 @@
    "Ticker": "-",
    "Identifier": "924915AE1",
    "Weight": "0.12",
-   "Market Value": "497466.99",
+   "Market Value": "496971.25",
    "Shares Held": "499535.37",
    "Asset Category": "Fixed Income"
   },
@@ -1530,7 +1494,7 @@
    "Ticker": "-",
    "Identifier": "ACI0Z91H9",
    "Weight": "0.12",
-   "Market Value": "502727.13",
+   "Market Value": "500682.32",
    "Shares Held": "672890000",
    "Asset Category": "Fixed Income"
   },
@@ -1539,7 +1503,7 @@
    "Ticker": "-",
    "Identifier": "ACI2P44X9",
    "Weight": "0.12",
-   "Market Value": "493799.42",
+   "Market Value": "495039.02",
    "Shares Held": "475000",
    "Asset Category": "Fixed Income"
   },
@@ -1548,7 +1512,16 @@
    "Ticker": "-",
    "Identifier": "ACI2RY7C4",
    "Weight": "0.12",
-   "Market Value": "504519.16",
+   "Market Value": "505860.69",
+   "Shares Held": "500000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "AGENCE FRANCAISE DEVELOP SR UNSECURED REGS 09/30 2.75",
+   "Ticker": "-",
+   "Identifier": "ACI2XWYL1",
+   "Weight": "0.12",
+   "Market Value": "516552.97",
    "Shares Held": "500000",
    "Asset Category": "Fixed Income"
   },
@@ -1557,17 +1530,17 @@
    "Ticker": "-",
    "Identifier": "ACI2Y0938",
    "Weight": "0.12",
-   "Market Value": "490015.01",
+   "Market Value": "492728.7",
    "Shares Held": "10558700",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "TEVA PHARM FNC NL II COMPANY GUAR 03/33 4.25",
+   "Name": "BHP BILLITON FINANCE LTD COMPANY GUAR REGS 09/35 3.643",
    "Ticker": "-",
-   "Identifier": "ACI3CPBG3",
+   "Identifier": "ACI2ZYNC7",
    "Weight": "0.12",
-   "Market Value": "473501.38",
-   "Shares Held": "440000",
+   "Market Value": "517087.1",
+   "Shares Held": "500000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1575,8 +1548,17 @@
    "Ticker": "-",
    "Identifier": "05377RLK8",
    "Weight": "0.11",
-   "Market Value": "456288.78",
+   "Market Value": "456816.03",
    "Shares Held": "470000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "BPCE SA 144A 01/32 VAR",
+   "Ticker": "-",
+   "Identifier": "05571ABE4",
+   "Weight": "0.11",
+   "Market Value": "473735.83",
+   "Shares Held": "500000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1584,17 +1566,26 @@
    "Ticker": "-",
    "Identifier": "05595QAA0",
    "Weight": "0.11",
-   "Market Value": "451998.64",
+   "Market Value": "451999.95",
    "Shares Held": "452000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "FORD MOTOR COMPANY SR UNSECURED 02/32 3.25",
+   "Name": "CAIXABANK SA 144A 04/37 VAR",
    "Ticker": "-",
-   "Identifier": "345370DA5",
+   "Identifier": "12803RAP9",
    "Weight": "0.11",
-   "Market Value": "430319.65",
+   "Market Value": "473851.92",
    "Shares Held": "500000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "CHARTER COMM OPT LLC/CAP SR SECURED 04/33 4.4",
+   "Ticker": "-",
+   "Identifier": "161175CJ1",
+   "Weight": "0.11",
+   "Market Value": "465472.43",
+   "Shares Held": "530000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1602,7 +1593,7 @@
    "Ticker": "-",
    "Identifier": "62548HAA9",
    "Weight": "0.11",
-   "Market Value": "448193.13",
+   "Market Value": "448192.8",
    "Shares Held": "447619.6",
    "Asset Category": "Fixed Income"
   },
@@ -1611,17 +1602,17 @@
    "Ticker": "-",
    "Identifier": "69122AAC9",
    "Weight": "0.11",
-   "Market Value": "438504.16",
+   "Market Value": "438761.7",
    "Shares Held": "435635.54",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "ELECTRICITE DE FRANCE SA JR SUBORDINA REGS 12/99 VAR",
+   "Name": "RIO GRANDE LNG LLC SR SECURED 144A 06/36 5.75",
    "Ticker": "-",
-   "Identifier": "ACI1R80Y2",
+   "Identifier": "76711AAD9",
    "Weight": "0.11",
-   "Market Value": "430320.06",
-   "Shares Held": "400000",
+   "Market Value": "475414.92",
+   "Shares Held": "493000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1629,7 +1620,7 @@
    "Ticker": "-",
    "Identifier": "ACI2CZ1Q2",
    "Weight": "0.11",
-   "Market Value": "440509.15",
+   "Market Value": "441485.23",
    "Shares Held": "400000",
    "Asset Category": "Fixed Income"
   },
@@ -1638,7 +1629,7 @@
    "Ticker": "-",
    "Identifier": "ACI2MSFH2",
    "Weight": "0.11",
-   "Market Value": "439927.53",
+   "Market Value": "441042.77",
    "Shares Held": "400000",
    "Asset Category": "Fixed Income"
   },
@@ -1647,17 +1638,8 @@
    "Ticker": "-",
    "Identifier": "ACI2P3VL7",
    "Weight": "0.11",
-   "Market Value": "461845.12",
+   "Market Value": "458850.97",
    "Shares Held": "1920000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "BARCLAYS PLC SUBORDINATED REGS 03/37 VAR",
-   "Ticker": "-",
-   "Identifier": "ACI2VVPH4",
-   "Weight": "0.11",
-   "Market Value": "430905.22",
-   "Shares Held": "400000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1665,7 +1647,7 @@
    "Ticker": "-",
    "Identifier": "ACI2WT2K6",
    "Weight": "0.11",
-   "Market Value": "453179.85",
+   "Market Value": "455956.69",
    "Shares Held": "1920000",
    "Asset Category": "Fixed Income"
   },
@@ -1674,7 +1656,7 @@
    "Ticker": "-",
    "Identifier": "ACI2X44W2",
    "Weight": "0.11",
-   "Market Value": "455785.27",
+   "Market Value": "457615.66",
    "Shares Held": "450000",
    "Asset Category": "Fixed Income"
   },
@@ -1683,17 +1665,17 @@
    "Ticker": "-",
    "Identifier": "ACI34V6B6",
    "Weight": "0.11",
-   "Market Value": "459244.69",
+   "Market Value": "459331.69",
    "Shares Held": "31600000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "MORGAN STANLEY SR UNSECURED 01/32 VAR",
+   "Name": "TEVA PHARM FNC NL II COMPANY GUAR 03/33 4.25",
    "Ticker": "-",
-   "Identifier": "ACI3861C0",
+   "Identifier": "ACI3CPBG3",
    "Weight": "0.11",
-   "Market Value": "428928.13",
-   "Shares Held": "410000",
+   "Market Value": "474199.45",
+   "Shares Held": "440000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1701,17 +1683,17 @@
    "Ticker": "-",
    "Identifier": "30218VAB2",
    "Weight": "0.1",
-   "Market Value": "420995.69",
+   "Market Value": "421302.44",
    "Shares Held": "450000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "FREDDIE MAC   STACR STACR 2026 DNA1 M2 144A",
+   "Name": "FORD MOTOR COMPANY SR UNSECURED 02/32 3.25",
    "Ticker": "-",
-   "Identifier": "35564UCS4",
+   "Identifier": "345370DA5",
    "Weight": "0.1",
-   "Market Value": "384900.48",
-   "Shares Held": "385000",
+   "Market Value": "429456.65",
+   "Shares Held": "500000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1719,7 +1701,7 @@
    "Ticker": "-",
    "Identifier": "571676BA2",
    "Weight": "0.1",
-   "Market Value": "419627.69",
+   "Market Value": "419816.13",
    "Shares Held": "430000",
    "Asset Category": "Fixed Income"
   },
@@ -1728,8 +1710,17 @@
    "Ticker": "-",
    "Identifier": "716973AG7",
    "Weight": "0.1",
-   "Market Value": "418302.29",
+   "Market Value": "418329.26",
    "Shares Held": "470000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "ELECTRICITE DE FRANCE SA JR SUBORDINA REGS 12/99 VAR",
+   "Ticker": "-",
+   "Identifier": "ACI1R80Y2",
+   "Weight": "0.1",
+   "Market Value": "431370.04",
+   "Shares Held": "400000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1737,7 +1728,7 @@
    "Ticker": "-",
    "Identifier": "ACI1R81X3",
    "Weight": "0.1",
-   "Market Value": "403233.13",
+   "Market Value": "402944.67",
    "Shares Held": "400000",
    "Asset Category": "Fixed Income"
   },
@@ -1746,7 +1737,16 @@
    "Ticker": "-",
    "Identifier": "ACI2S8MW9",
    "Weight": "0.1",
-   "Market Value": "423617.84",
+   "Market Value": "424626.4",
+   "Shares Held": "400000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "BARCLAYS PLC SUBORDINATED REGS 03/37 VAR",
+   "Ticker": "-",
+   "Identifier": "ACI2VVPH4",
+   "Weight": "0.1",
+   "Market Value": "431144.68",
    "Shares Held": "400000",
    "Asset Category": "Fixed Income"
   },
@@ -1755,16 +1755,34 @@
    "Ticker": "-",
    "Identifier": "ACI30KVS9",
    "Weight": "0.1",
-   "Market Value": "415974.49",
+   "Market Value": "417760.67",
    "Shares Held": "400000",
    "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "MORGAN STANLEY SR UNSECURED 01/32 VAR",
+   "Ticker": "-",
+   "Identifier": "ACI3861C0",
+   "Weight": "0.1",
+   "Market Value": "429821.64",
+   "Shares Held": "410000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "LONG GILT FUTURE  MAR27 IFLL 20270325",
+   "Ticker": "-",
+   "Identifier": "ADI3CMRB2",
+   "Weight": "0.1",
+   "Market Value": "412781.56",
+   "Shares Held": "14800000",
+   "Asset Category": "Future"
   },
   {
    "Name": "REPUBLIC OF COLOMBIA SR UNSECURED 01/30 3",
    "Ticker": "-",
    "Identifier": "195325DR3",
    "Weight": "0.09",
-   "Market Value": "358468",
+   "Market Value": "358588",
    "Shares Held": "400000",
    "Asset Category": "Fixed Income"
   },
@@ -1773,7 +1791,7 @@
    "Ticker": "-",
    "Identifier": "20753EAA4",
    "Weight": "0.09",
-   "Market Value": "375275.18",
+   "Market Value": "375275.22",
    "Shares Held": "374341.2",
    "Asset Category": "Fixed Income"
   },
@@ -1782,8 +1800,17 @@
    "Ticker": "-",
    "Identifier": "30303M8X3",
    "Weight": "0.09",
-   "Market Value": "353835.22",
+   "Market Value": "352862.6",
    "Shares Held": "420000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "FREDDIE MAC   STACR STACR 2026 DNA1 M2 144A",
+   "Ticker": "-",
+   "Identifier": "35564UCS4",
+   "Weight": "0.09",
+   "Market Value": "384903.29",
+   "Shares Held": "385000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1791,7 +1818,7 @@
    "Ticker": "-",
    "Identifier": "67108SAN8",
    "Weight": "0.09",
-   "Market Value": "353716.62",
+   "Market Value": "353768.8",
    "Shares Held": "354000",
    "Asset Category": "Fixed Income"
   },
@@ -1800,7 +1827,7 @@
    "Ticker": "-",
    "Identifier": "695114CV8",
    "Weight": "0.09",
-   "Market Value": "359370.58",
+   "Market Value": "358716.56",
    "Shares Held": "500000",
    "Asset Category": "Fixed Income"
   },
@@ -1809,7 +1836,7 @@
    "Ticker": "-",
    "Identifier": "74334HAA2",
    "Weight": "0.09",
-   "Market Value": "367962.94",
+   "Market Value": "368127.21",
    "Shares Held": "394896.2",
    "Asset Category": "Fixed Income"
   },
@@ -1818,7 +1845,7 @@
    "Ticker": "-",
    "Identifier": "89175VAC7",
    "Weight": "0.09",
-   "Market Value": "371126.68",
+   "Market Value": "371552.4",
    "Shares Held": "400000",
    "Asset Category": "Fixed Income"
   },
@@ -1827,25 +1854,16 @@
    "Ticker": "-",
    "Identifier": "91087BBK5",
    "Weight": "0.09",
-   "Market Value": "375660",
+   "Market Value": "375900",
    "Shares Held": "400000",
    "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "JPY270108",
-   "Ticker": "-",
-   "Identifier": "JPY270108",
-   "Weight": "0.09",
-   "Market Value": "347477.8",
-   "Shares Held": "-6712068088",
-   "Asset Category": "Forward"
   },
   {
    "Name": "APOLLO AVIATION SECURITIZATION AASET 2026 1A A1 144A",
    "Ticker": "-",
    "Identifier": "00042HAA0",
    "Weight": "0.08",
-   "Market Value": "319820.62",
+   "Market Value": "320149.43",
    "Shares Held": "326453.54",
    "Asset Category": "Fixed Income"
   },
@@ -1854,7 +1872,7 @@
    "Ticker": "-",
    "Identifier": "161175CT9",
    "Weight": "0.08",
-   "Market Value": "312683.21",
+   "Market Value": "312140.63",
    "Shares Held": "355000",
    "Asset Category": "Fixed Income"
   },
@@ -1863,7 +1881,7 @@
    "Ticker": "-",
    "Identifier": "345397J61",
    "Weight": "0.08",
-   "Market Value": "318743.07",
+   "Market Value": "318931.31",
    "Shares Held": "330000",
    "Asset Category": "Fixed Income"
   },
@@ -1872,7 +1890,7 @@
    "Ticker": "-",
    "Identifier": "45865VAA8",
    "Weight": "0.08",
-   "Market Value": "341166.35",
+   "Market Value": "342804.35",
    "Shares Held": "350000",
    "Asset Category": "Fixed Income"
   },
@@ -1881,25 +1899,16 @@
    "Ticker": "-",
    "Identifier": "806854AN5",
    "Weight": "0.08",
-   "Market Value": "340984.98",
+   "Market Value": "340904.12",
    "Shares Held": "352000",
    "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "SCGHNGYB7 IRS GBP P V 12MSONIA BCGHNGYB7_FLO CCPOIS",
-   "Ticker": "-",
-   "Identifier": "99S2EGFJ1",
-   "Weight": "0.08",
-   "Market Value": "307273.78",
-   "Shares Held": "-4600000",
-   "Asset Category": "Swap"
   },
   {
    "Name": "FRANCE (GOVT OF) BONDS 144A REGS 05/31 1.5",
    "Ticker": "-",
    "Identifier": "ACI0H6GX4",
    "Weight": "0.08",
-   "Market Value": "342017.06",
+   "Market Value": "343746.33",
    "Shares Held": "350000",
    "Asset Category": "Fixed Income"
   },
@@ -1908,7 +1917,7 @@
    "Ticker": "-",
    "Identifier": "ACI2C8LW7",
    "Weight": "0.08",
-   "Market Value": "310313.06",
+   "Market Value": "311577.53",
    "Shares Held": "290000",
    "Asset Category": "Fixed Income"
   },
@@ -1917,26 +1926,8 @@
    "Ticker": "-",
    "Identifier": "ACI2WMH17",
    "Weight": "0.08",
-   "Market Value": "322946.61",
+   "Market Value": "324868.72",
    "Shares Held": "104900000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "ORANGE SA SR UNSECURED REGS 05/35 3.5",
-   "Ticker": "-",
-   "Identifier": "ACI2X3JN8",
-   "Weight": "0.08",
-   "Market Value": "307283.33",
-   "Shares Held": "300000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "BHP BILLITON FINANCE LTD COMPANY GUAR REGS 09/35 3.643",
-   "Ticker": "-",
-   "Identifier": "ACI2ZYNC7",
-   "Weight": "0.08",
-   "Market Value": "309697.58",
-   "Shares Held": "300000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1944,17 +1935,17 @@
    "Ticker": "-",
    "Identifier": "ADI2YQYD9",
    "Weight": "0.08",
-   "Market Value": "305353.22",
+   "Market Value": "336286.3",
    "Shares Held": "174000000",
    "Asset Category": "Future"
   },
   {
-   "Name": "APOLLO DEBT SOLUTIONS BD SR UNSECURED 01/31 5.7",
+   "Name": "FNMA TBA 30 YR 6.5 SINGLE FAMILY MORTGAGE",
    "Ticker": "-",
-   "Identifier": "03770DAM5",
+   "Identifier": "01F062614",
    "Weight": "0.07",
-   "Market Value": "269216.99",
-   "Shares Held": "280000",
+   "Market Value": "298276.58",
+   "Shares Held": "294651",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1962,26 +1953,8 @@
    "Ticker": "-",
    "Identifier": "05377RJL9",
    "Weight": "0.07",
-   "Market Value": "298605.2",
+   "Market Value": "298764.32",
    "Shares Held": "300000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "BX TRUST BX 2025 VOLT A 144A",
-   "Ticker": "-",
-   "Identifier": "05619PAA4",
-   "Weight": "0.07",
-   "Market Value": "268457.48",
-   "Shares Held": "271000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "BLACKSTONE PRIVATE CRE SR UNSECURED 05/31 5.95",
-   "Ticker": "-",
-   "Identifier": "09261HCC9",
-   "Weight": "0.07",
-   "Market Value": "269153.53",
-   "Shares Held": "280000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -1989,7 +1962,7 @@
    "Ticker": "-",
    "Identifier": "26847KAE7",
    "Weight": "0.07",
-   "Market Value": "302349.97",
+   "Market Value": "302388.67",
    "Shares Held": "303057.12",
    "Asset Category": "Fixed Income"
   },
@@ -1998,7 +1971,7 @@
    "Ticker": "-",
    "Identifier": "38152BAQ4",
    "Weight": "0.07",
-   "Market Value": "271460",
+   "Market Value": "271869.05",
    "Shares Held": "280000",
    "Asset Category": "Fixed Income"
   },
@@ -2007,7 +1980,7 @@
    "Ticker": "-",
    "Identifier": "46647PFD3",
    "Weight": "0.07",
-   "Market Value": "286748.96",
+   "Market Value": "286869.02",
    "Shares Held": "300000",
    "Asset Category": "Fixed Income"
   },
@@ -2016,17 +1989,8 @@
    "Ticker": "-",
    "Identifier": "67124AAC1",
    "Weight": "0.07",
-   "Market Value": "284515.76",
+   "Market Value": "284516.35",
    "Shares Held": "295021.29",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "ORACLE CORP SR UNSECURED 05/33 5.35",
-   "Ticker": "-",
-   "Identifier": "68389XDY8",
-   "Weight": "0.07",
-   "Market Value": "267119.99",
-   "Shares Held": "320000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -2034,17 +1998,8 @@
    "Ticker": "-",
    "Identifier": "871607AE7",
    "Weight": "0.07",
-   "Market Value": "277837.4",
+   "Market Value": "277458.87",
    "Shares Held": "290000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "US TREASURY N/B 08/56 5.125",
-   "Ticker": "-",
-   "Identifier": "912810UW6",
-   "Weight": "0.07",
-   "Market Value": "268948.09",
-   "Shares Held": "275800",
    "Asset Category": "Fixed Income"
   },
   {
@@ -2052,8 +2007,17 @@
    "Ticker": "-",
    "Identifier": "99S2EBAG3",
    "Weight": "0.07",
-   "Market Value": "284482.03",
+   "Market Value": "281084.9",
    "Shares Held": "-4530000",
+   "Asset Category": "Swap"
+  },
+  {
+   "Name": "SCGHNGYB7 IRS GBP P V 12MSONIA BCGHNGYB7_FLO CCPOIS",
+   "Ticker": "-",
+   "Identifier": "99S2EGFJ1",
+   "Weight": "0.07",
+   "Market Value": "303824.15",
+   "Shares Held": "-4600000",
    "Asset Category": "Swap"
   },
   {
@@ -2061,7 +2025,7 @@
    "Ticker": "-",
    "Identifier": "99S2ENPJ5",
    "Weight": "0.07",
-   "Market Value": "286265.51",
+   "Market Value": "279660.35",
    "Shares Held": "-10760000",
    "Asset Category": "Swap"
   },
@@ -2070,7 +2034,7 @@
    "Ticker": "-",
    "Identifier": "ACI1MJPC4",
    "Weight": "0.07",
-   "Market Value": "281971.1",
+   "Market Value": "282708.74",
    "Shares Held": "270000",
    "Asset Category": "Fixed Income"
   },
@@ -2079,35 +2043,35 @@
    "Ticker": "-",
    "Identifier": "ACI26RR14",
    "Weight": "0.07",
-   "Market Value": "271484.68",
+   "Market Value": "272887.39",
    "Shares Held": "6500000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "LONG GILT FUTURE  MAR27 IFLL 20270325",
+   "Name": "ORANGE SA SR UNSECURED REGS 05/35 3.5",
    "Ticker": "-",
-   "Identifier": "ADI3CMRB2",
+   "Identifier": "ACI2X3JN8",
    "Weight": "0.07",
-   "Market Value": "278840.79",
-   "Shares Held": "14800000",
-   "Asset Category": "Future"
+   "Market Value": "307985.06",
+   "Shares Held": "300000",
+   "Asset Category": "Fixed Income"
   },
   {
    "Name": "PHILIPPINE GOVERNMENT BONDS 02/29 6.25",
    "Ticker": "-",
    "Identifier": "BSHRBXII8",
    "Weight": "0.07",
-   "Market Value": "273110.6",
+   "Market Value": "273369.37",
    "Shares Held": "17900000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "GBP270107",
+   "Name": "JPY270108",
    "Ticker": "-",
-   "Identifier": "GBP270107",
+   "Identifier": "JPY270108",
    "Weight": "0.07",
-   "Market Value": "274152.57",
-   "Shares Held": "-13554000",
+   "Market Value": "273521.77",
+   "Shares Held": "-6872658088",
    "Asset Category": "Forward"
   },
   {
@@ -2115,7 +2079,7 @@
    "Ticker": "-",
    "Identifier": "00039NAC8",
    "Weight": "0.06",
-   "Market Value": "262594.5",
+   "Market Value": "262825.99",
    "Shares Held": "270431.05",
    "Asset Category": "Fixed Income"
   },
@@ -2124,7 +2088,7 @@
    "Ticker": "-",
    "Identifier": "00130HCG8",
    "Weight": "0.06",
-   "Market Value": "241239.24",
+   "Market Value": "241379.73",
    "Shares Held": "275000",
    "Asset Category": "Fixed Income"
   },
@@ -2133,17 +2097,35 @@
    "Ticker": "-",
    "Identifier": "00833BAU2",
    "Weight": "0.06",
-   "Market Value": "262378.17",
+   "Market Value": "262400.98",
    "Shares Held": "264000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "BPCE SA 144A 06/32 VAR",
+   "Name": "APOLLO DEBT SOLUTIONS BD SR UNSECURED 01/31 5.7",
    "Ticker": "-",
-   "Identifier": "05571ABH7",
+   "Identifier": "03770DAM5",
    "Weight": "0.06",
-   "Market Value": "239275.24",
-   "Shares Held": "250000",
+   "Market Value": "269303.22",
+   "Shares Held": "280000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "BX TRUST BX 2025 VOLT A 144A",
+   "Ticker": "-",
+   "Identifier": "05619PAA4",
+   "Weight": "0.06",
+   "Market Value": "268462.25",
+   "Shares Held": "271000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "BLACKSTONE PRIVATE CRE SR UNSECURED 05/31 5.95",
+   "Ticker": "-",
+   "Identifier": "09261HCC9",
+   "Weight": "0.06",
+   "Market Value": "269039.53",
+   "Shares Held": "280000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -2151,7 +2133,7 @@
    "Ticker": "-",
    "Identifier": "161175BU7",
    "Weight": "0.06",
-   "Market Value": "259367.39",
+   "Market Value": "259201.2",
    "Shares Held": "300000",
    "Asset Category": "Fixed Income"
   },
@@ -2160,7 +2142,7 @@
    "Ticker": "-",
    "Identifier": "26846GAF4",
    "Weight": "0.06",
-   "Market Value": "256358.08",
+   "Market Value": "256354.14",
    "Shares Held": "264949.33",
    "Asset Category": "Fixed Income"
   },
@@ -2169,7 +2151,7 @@
    "Ticker": "-",
    "Identifier": "33829WAL3",
    "Weight": "0.06",
-   "Market Value": "247326.13",
+   "Market Value": "247325.89",
    "Shares Held": "247215.38",
    "Asset Category": "Fixed Income"
   },
@@ -2178,7 +2160,7 @@
    "Ticker": "-",
    "Identifier": "44891ADZ7",
    "Weight": "0.06",
-   "Market Value": "261377.43",
+   "Market Value": "261355.3",
    "Shares Held": "267000",
    "Asset Category": "Fixed Income"
   },
@@ -2187,8 +2169,17 @@
    "Ticker": "-",
    "Identifier": "62548HAB7",
    "Weight": "0.06",
-   "Market Value": "241425.53",
+   "Market Value": "241425.49",
    "Shares Held": "241000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "ORACLE CORP SR UNSECURED 05/33 5.35",
+   "Ticker": "-",
+   "Identifier": "68389XDY8",
+   "Weight": "0.06",
+   "Market Value": "268126.11",
+   "Shares Held": "320000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -2196,7 +2187,7 @@
    "Ticker": "-",
    "Identifier": "69292GAA4",
    "Weight": "0.06",
-   "Market Value": "241186.26",
+   "Market Value": "241369.02",
    "Shares Held": "245108.69",
    "Asset Category": "Fixed Income"
   },
@@ -2205,7 +2196,7 @@
    "Ticker": "-",
    "Identifier": "694971AA0",
    "Weight": "0.06",
-   "Market Value": "250044.39",
+   "Market Value": "250059.72",
    "Shares Held": "250937.98",
    "Asset Category": "Fixed Income"
   },
@@ -2214,7 +2205,7 @@
    "Ticker": "-",
    "Identifier": "72585CAA3",
    "Weight": "0.06",
-   "Market Value": "235103.32",
+   "Market Value": "235255.76",
    "Shares Held": "242627.16",
    "Asset Category": "Fixed Income"
   },
@@ -2223,17 +2214,8 @@
    "Ticker": "-",
    "Identifier": "76711AAB3",
    "Weight": "0.06",
-   "Market Value": "230552.67",
+   "Market Value": "230642.86",
    "Shares Held": "236000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "SAUDI ARABIAN OIL CO SR UNSECURED 144A 02/31 4.375",
-   "Ticker": "-",
-   "Identifier": "80415RAA9",
-   "Weight": "0.06",
-   "Market Value": "224837.85",
-   "Shares Held": "238000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -2241,8 +2223,17 @@
    "Ticker": "-",
    "Identifier": "829932AG7",
    "Weight": "0.06",
-   "Market Value": "239051.22",
+   "Market Value": "238836.08",
    "Shares Held": "242000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "US TREASURY N/B 08/56 5.125",
+   "Ticker": "-",
+   "Identifier": "912810UW6",
+   "Weight": "0.06",
+   "Market Value": "269488.14",
+   "Shares Held": "275800",
    "Asset Category": "Fixed Income"
   },
   {
@@ -2250,7 +2241,7 @@
    "Ticker": "-",
    "Identifier": "99S2EEQD7",
    "Weight": "0.06",
-   "Market Value": "260028.39",
+   "Market Value": "256616.25",
    "Shares Held": "-4550000",
    "Asset Category": "Swap"
   },
@@ -2259,8 +2250,17 @@
    "Ticker": "-",
    "Identifier": "ACI1HYVM8",
    "Weight": "0.06",
-   "Market Value": "240732.32",
+   "Market Value": "241387.29",
    "Shares Held": "225000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "EQUINOR ASA COMPANY GUAR REGS 05/32 1.375",
+   "Ticker": "-",
+   "Identifier": "ACI1MHPX2",
+   "Weight": "0.06",
+   "Market Value": "238416.39",
+   "Shares Held": "250000",
    "Asset Category": "Fixed Income"
   }
  ]

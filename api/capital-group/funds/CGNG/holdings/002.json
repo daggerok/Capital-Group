@@ -2,7 +2,7 @@
  "ticker": "CGNG",
  "page": 2,
  "pageSize": 250,
- "totalRows": 257,
+ "totalRows": 261,
  "headers": [
   "Name",
   "Ticker",
@@ -14,21 +14,30 @@
  ],
  "rows": [
   {
+   "Name": "NEW TAIWAN DOLLAR",
+   "Ticker": "-",
+   "Identifier": "999TWDZ90",
+   "Weight": "0",
+   "Market Value": "0.48",
+   "Shares Held": "16",
+   "Asset Category": "Cash & Equivalent"
+  },
+  {
    "Name": "SOUTH AFRICAN RAND",
    "Ticker": "-",
    "Identifier": "999ZARZ99",
    "Weight": "0",
-   "Market Value": "0",
-   "Shares Held": "0.01",
+   "Market Value": "27480.14",
+   "Shares Held": "479768.84",
    "Asset Category": "Cash & Equivalent"
   },
   {
-   "Name": "DKK Spot FX",
+   "Name": "AUD Spot FX",
    "Ticker": "-",
-   "Identifier": "DKK999999",
+   "Identifier": "AUD999999",
    "Weight": "0",
-   "Market Value": "289.28",
-   "Shares Held": "-632834.09",
+   "Market Value": "134.03",
+   "Shares Held": "136740.67",
    "Asset Category": "Spot FX"
   },
   {
@@ -36,8 +45,17 @@
    "Ticker": "-",
    "Identifier": "EUR999999",
    "Weight": "0",
-   "Market Value": "-895.19",
-   "Shares Held": "259433.87",
+   "Market Value": "16.05",
+   "Shares Held": "-3738.51",
+   "Asset Category": "Spot FX"
+  },
+  {
+   "Name": "GBP Spot FX",
+   "Ticker": "-",
+   "Identifier": "GBP999999",
+   "Weight": "0",
+   "Market Value": "0.02",
+   "Shares Held": "-41.38",
    "Asset Category": "Spot FX"
   },
   {
@@ -45,8 +63,35 @@
    "Ticker": "-",
    "Identifier": "HKD999999",
    "Weight": "0",
-   "Market Value": "-59.96",
-   "Shares Held": "8002979.69",
+   "Market Value": "-180.94",
+   "Shares Held": "-12899909.27",
+   "Asset Category": "Spot FX"
+  },
+  {
+   "Name": "JPY Spot FX",
+   "Ticker": "-",
+   "Identifier": "JPY999999",
+   "Weight": "0",
+   "Market Value": "-400.12",
+   "Shares Held": "34910158",
+   "Asset Category": "Spot FX"
+  },
+  {
+   "Name": "KRW Spot FX",
+   "Ticker": "-",
+   "Identifier": "KRW999999",
+   "Weight": "0",
+   "Market Value": "-1095.25",
+   "Shares Held": "-283973798",
+   "Asset Category": "Spot FX"
+  },
+  {
+   "Name": "SGD Spot FX",
+   "Ticker": "-",
+   "Identifier": "SGD999999",
+   "Weight": "0",
+   "Market Value": "1.91",
+   "Shares Held": "-107163",
    "Asset Category": "Spot FX"
   },
   {
@@ -54,26 +99,17 @@
    "Ticker": "-",
    "Identifier": "ZAR999999",
    "Weight": "0",
-   "Market Value": "-1060.61",
+   "Market Value": "3008.85",
    "Shares Held": "7010352.16",
    "Asset Category": "Spot FX"
   },
   {
-   "Name": "YUAN RENMINBI",
+   "Name": "US DOLLAR",
    "Ticker": "-",
-   "Identifier": "999CNYZ91",
-   "Weight": "-0.01",
-   "Market Value": "-164503.57",
-   "Shares Held": "-1097526.66",
-   "Asset Category": "Cash & Equivalent"
-  },
-  {
-   "Name": "NET OTHER ASSETS",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "-0.17",
-   "Market Value": "-5080365.79",
-   "Shares Held": "0",
+   "Identifier": "999USDZ92",
+   "Weight": "-0.12",
+   "Market Value": "-3554005.08",
+   "Shares Held": "-3554005.08",
    "Asset Category": "Cash & Equivalent"
   }
  ]
