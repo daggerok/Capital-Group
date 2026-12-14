@@ -1045,9 +1045,9 @@ describe('pipeline 3', () => {
       const report = await run({ MAX_FETCHES: '3' }, undefined, { deadlineMs: 5_000, now: () => { clock += 4_000; return clock; } }).finally(() => { console.log = silent; });
       expect(report.deadlineReached).toBe(true); expect(report.updated.length).toBeLessThan(3);
       // The deadline note comes after every fund line, right before the two [ done ] lines.
-      const deadline = lines.findIndex((line) => line.startsWith('[ deadline ]'));
+      const deadline = lines.findIndex((line) => line.startsWith('[ deadline  ]'));
       expect(deadline).toBeGreaterThan(-1);
-      expect(lines.slice(deadline + 1, deadline + 3).every((line) => line.startsWith('[ done     ]'))).toBe(true);
+      expect(lines.slice(deadline + 1, deadline + 3).every((line) => line.startsWith('[ done      ]'))).toBe(true);
       expect(JSON.parse(await readFile(join(dir, 'index.json'), 'utf8')).funds).toHaveLength(3);
       expect((await readCursorScopes()).all).toBe(report.selected[report.updated.length + report.failed.length + report.skipped.length - 1]);
     });
@@ -1222,7 +1222,7 @@ describe('pipeline 5', () => {
       expect(await readFile(historyPath, 'utf8')).toBe(published);
       const from = Date.parse('2026-09-15T00:00:00Z') / 1000; // last published day Sep 25 minus 10 days
       expect(mockUrls.some((url) => url.includes('/chart/CGUS?') && url.includes(`period1=${from}&`))).toBe(true);
-      const lines = warned.filter((line) => line.startsWith('[ chart    ] CGUS:'));
+      const lines = warned.filter((line) => line.startsWith('[ chart     ] CGUS:'));
       expect(lines).toHaveLength(1);
       expect(lines[0]).toContain('kept the published history');
     });
