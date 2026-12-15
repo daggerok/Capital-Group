@@ -15,6 +15,7 @@ import {
   loadFundTickerTable, resetSecState, RUN_SOFT_DEADLINE_MS, HOLDINGS_GUARD_RELAX, holdingsWeightCount, issuerHoldingTicker, tooNewForHistory,
   nportHoldingsSheet, nportIsFresh, nportTickers, parseNportFiling, parseSecCompanyNames, parseSecFundTickers,
   formatIssuerDate, holdingsGuard, normalizeNumberText, numberOrNull, formatEdgarDate, toIsoDate, isoToEpoch, parseRange, parseAumRange, HISTORY_HEADERS, YAHOO_HISTORY_HEADERS, navTotalReturnDays, normalizeHoldingName, pickEftsCik, parseChart, annualizedToTotal, totalToAnnualized, indicatedYield, inferDistributionFrequency, priceReturns, lastCompletedQuarterEnd, deriveCatalogMetrics, returnsBasisLabel, performanceAsOf, dividendYieldBasisFromKind, normalizeYieldBasis, DIVIDEND_YIELD_BASES,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 // ---------------------------------------------------------------------------
@@ -332,7 +333,9 @@ describe('controls', () => {
     for (const mode of ['auto', 'true', 'false', 'AUTO', 'True', 'FALSE']) expect(readConfig(resolveControls(file, {}, {}, { USE_SYSTEM_CA: mode })).useSystemCa).toBe(mode.toLowerCase());
     expect(() => resolveControls(file, {}, {}, { USE_SYSTEM_CA: 'maybe' })).toThrow('USE_SYSTEM_CA');
   });
+});
 
+describe('controls 2', () => {
   test('--help lists every control and keeps the SEC contact out of the output', async () => {
     const child = Bun.spawn([process.execPath, 'scripts/update-data.ts', '--help'], { cwd: new URL('..', import.meta.url).pathname, env: { NODE_ENV: 'test', PATH: process.env.PATH!, TZ: 'UTC' }, stdout: 'pipe', stderr: 'pipe' });
     const [help, code] = await Promise.all([new Response(child.stdout).text(), child.exited]);
@@ -370,6 +373,7 @@ describe('controls', () => {
     installSystemCa('auto', reexec, false);
     expect(await (await globalThis.fetch('https://example.invalid/')).text()).toBe('fine'); expect(calls).toBe(2);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 // ---------------------------------------------------------------------------
