@@ -31,23 +31,23 @@
   "net": 0.33
  },
  "nav": {
-  "display": "$30.88",
-  "value": 30.88,
-  "asOfDate": "Dec 11 2026"
+  "display": "$30.62",
+  "value": 30.62,
+  "asOfDate": "Dec 14 2026"
  },
  "marketPrice": {
-  "display": "$30.89",
-  "value": 30.89,
-  "asOfDate": "Dec 11 2026"
+  "display": "$30.63",
+  "value": 30.63,
+  "asOfDate": "Dec 14 2026"
  },
  "premiumDiscount": {
   "display": "0.03%",
   "value": 0.03
  },
  "aum": {
-  "display": "$226.70 M",
-  "value": 226700000,
-  "asOfDate": "Dec 11 2026",
+  "display": "$226.60 M",
+  "value": 226600000,
+  "asOfDate": "Dec 14 2026",
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 11 2026",
+   "asOfDate": "Dec 14 2026",
    "mo1": -3.53,
    "mo1Text": "-3.53%",
-   "qtd": -0.16,
-   "qtdText": "-0.16%",
-   "ytd": 15.15,
-   "ytdText": "15.15%",
-   "yr1": 14.82,
-   "yr1Text": "14.82%",
+   "qtd": -1,
+   "qtdText": "-1.00%",
+   "ytd": 14.18,
+   "ytdText": "14.18%",
+   "yr1": 13.86,
+   "yr1Text": "13.86%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 15.26,
-   "sinceInceptionText": "15.26%"
+   "sinceInception": 14.51,
+   "sinceInceptionText": "14.51%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -116,8 +116,8 @@
   ],
   "pageSize": 250,
   "totalRows": 68,
-  "asOfDate": "2026-12-11",
-  "asOf": "Dec 11 2026",
+  "asOfDate": "2026-12-14",
+  "asOf": "Dec 14 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -125,8 +125,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 371,
-  "asOf": "Dec 11 2026",
+  "totalRows": 372,
+  "asOf": "Dec 14 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

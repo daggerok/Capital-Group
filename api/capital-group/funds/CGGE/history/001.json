@@ -2,7 +2,7 @@
  "ticker": "CGGE",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 620,
+ "totalRows": 621,
  "headers": [
   "Date",
   "NAV",
@@ -3729,6 +3729,12 @@
    "NAV": "32.52",
    "Market Price": "32.59",
    "Premium/Discount": "0.22"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "32.24",
+   "Market Price": "32.2",
+   "Premium/Discount": "-0.13"
   }
  ]
 }

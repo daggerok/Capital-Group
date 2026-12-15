@@ -2,7 +2,7 @@
  "ticker": "CGMM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 481,
+ "totalRows": 482,
  "headers": [
   "Date",
   "NAV",
@@ -2895,6 +2895,12 @@
    "NAV": "30.57",
    "Market Price": "30.59",
    "Premium/Discount": "0.05"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "30.42",
+   "Market Price": "30.4",
+   "Premium/Discount": "-0.07"
   }
  ]
 }
