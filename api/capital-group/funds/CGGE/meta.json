@@ -55,10 +55,10 @@
   "dividendYieldText": "0.40%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "distributionRate": 0.39,
-  "secYield": 0.93,
-  "secYieldText": "0.93%",
-  "secYieldKind": "official 30-day SEC yield, as of Oct 31 2026",
-  "unsubsidizedSecYield": 0.93
+  "secYield": 1,
+  "secYieldText": "1.00%",
+  "secYieldKind": "official 30-day SEC yield, as of Nov 30 2026",
+  "unsubsidizedSecYield": 1
  },
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
@@ -70,8 +70,8 @@
    "qtdText": "-7.12%",
    "ytd": 1.9,
    "ytdText": "1.90%",
-   "yr1": 2.92,
-   "yr1Text": "2.92%",
+   "yr1": 3.48,
+   "yr1Text": "3.48%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
