@@ -31,18 +31,18 @@
   "net": 0.39
  },
  "nav": {
-  "display": "$26.74",
-  "value": 26.74,
-  "asOfDate": "Dec 17 2026"
+  "display": "$27.17",
+  "value": 27.17,
+  "asOfDate": "Dec 18 2026"
  },
  "marketPrice": {
-  "display": "$26.79",
-  "value": 26.79,
-  "asOfDate": "Dec 17 2026"
+  "display": "$27.22",
+  "value": 27.22,
+  "asOfDate": "Dec 18 2026"
  },
  "premiumDiscount": {
-  "display": "0.18%",
-  "value": 0.18
+  "display": "0.17%",
+  "value": 0.17
  },
  "aum": {
   "display": "$106.40 M",
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 17 2026",
+   "asOfDate": "Dec 18 2026",
    "mo1": 0.81,
    "mo1Text": "0.81%",
-   "qtd": -7.38,
-   "qtdText": "-7.38%",
-   "ytd": -6.36,
-   "ytdText": "-6.36%",
-   "yr1": -5.7,
-   "yr1Text": "-5.70%",
+   "qtd": -5.89,
+   "qtdText": "-5.89%",
+   "ytd": -4.85,
+   "ytdText": "-4.85%",
+   "yr1": -4.18,
+   "yr1Text": "-4.18%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 3.02,
-   "sinceInceptionText": "3.02%"
+   "sinceInception": 4.13,
+   "sinceInceptionText": "4.13%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -125,8 +125,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 375,
-  "asOf": "Dec 17 2026",
+  "totalRows": 376,
+  "asOf": "Dec 18 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

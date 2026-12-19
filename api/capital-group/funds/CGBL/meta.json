@@ -31,18 +31,18 @@
   "net": 0.33
  },
  "nav": {
-  "display": "$36.26",
-  "value": 36.26,
-  "asOfDate": "Dec 17 2026"
+  "display": "$36.55",
+  "value": 36.55,
+  "asOfDate": "Dec 18 2026"
  },
  "marketPrice": {
-  "display": "$36.30",
-  "value": 36.3,
-  "asOfDate": "Dec 17 2026"
+  "display": "$36.58",
+  "value": 36.58,
+  "asOfDate": "Dec 18 2026"
  },
  "premiumDiscount": {
-  "display": "0.12%",
-  "value": 0.12
+  "display": "0.07%",
+  "value": 0.07
  },
  "aum": {
   "display": "$8,384.50 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 2.27,
-  "dividendYieldText": "2.27%",
+  "dividendYield": 2.25,
+  "dividendYieldText": "2.25%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "distributionRate": 1.98,
   "secYield": 2.46,
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 17 2026",
+   "asOfDate": "Dec 18 2026",
    "mo1": -2.64,
    "mo1Text": "-2.64%",
-   "qtd": -1.33,
-   "qtdText": "-1.33%",
-   "ytd": 4.12,
-   "ytdText": "4.12%",
-   "yr1": 4.6,
-   "yr1Text": "4.60%",
-   "yr3": 12.03,
-   "yr3Text": "12.03%",
+   "qtd": -0.54,
+   "qtdText": "-0.54%",
+   "ytd": 4.95,
+   "ytdText": "4.95%",
+   "yr1": 5.44,
+   "yr1Text": "5.44%",
+   "yr3": 12.33,
+   "yr3Text": "12.33%",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 14.5,
-   "sinceInceptionText": "14.50%"
+   "sinceInception": 14.77,
+   "sinceInceptionText": "14.77%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -165,8 +165,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 811,
-  "asOf": "Dec 17 2026",
+  "totalRows": 812,
+  "asOf": "Dec 18 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }
