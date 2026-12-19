@@ -2,7 +2,7 @@
  "ticker": "CGMI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 17,
+ "totalRows": 21,
  "headers": [
   "Date",
   "Close",
@@ -111,6 +111,30 @@
    "Close": "24.370001",
    "Adj Close": "24.37",
    "Volume": "90200"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "24.120001",
+   "Adj Close": "24.12",
+   "Volume": "60900"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "24.049999",
+   "Adj Close": "24.05",
+   "Volume": "98800"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "24.27",
+   "Adj Close": "24.27",
+   "Volume": "114500"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "24.440001",
+   "Adj Close": "24.44",
+   "Volume": "52000"
   }
  ]
 }

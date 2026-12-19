@@ -2,7 +2,7 @@
  "ticker": "CGIB",
  "page": 2,
  "pageSize": 250,
- "totalRows": 408,
+ "totalRows": 409,
  "headers": [
   "Name",
   "Ticker",
@@ -14,29 +14,11 @@
  ],
  "rows": [
   {
-   "Name": "PHILIPPINE GOVERNMENT BONDS 04/35 6.375",
-   "Ticker": "-",
-   "Identifier": "ACI2WKMV9",
-   "Weight": "0.06",
-   "Market Value": "252339.38",
-   "Shares Held": "17500000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "BULGARIA SR UNSECURED REGS 07/35 3.375",
-   "Ticker": "-",
-   "Identifier": "ACI2YSM32",
-   "Weight": "0.06",
-   "Market Value": "245160.85",
-   "Shares Held": "245000",
-   "Asset Category": "Fixed Income"
-  },
-  {
    "Name": "EUROPEAN UNION SR UNSECURED REGS 12/36 3.25",
    "Ticker": "-",
    "Identifier": "ACI38XCP0",
    "Weight": "0.06",
-   "Market Value": "249579.06",
+   "Market Value": "247710.16",
    "Shares Held": "240000",
    "Asset Category": "Fixed Income"
   },
@@ -45,25 +27,25 @@
    "Ticker": "-",
    "Identifier": "ACI3CPBV0",
    "Weight": "0.06",
-   "Market Value": "253218.39",
+   "Market Value": "252117.97",
    "Shares Held": "235000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "NZD261216",
+   "Name": "PHILIPPINE GOVERNMENT BONDS 02/29 6.25",
    "Ticker": "-",
-   "Identifier": "NZD261216",
+   "Identifier": "BSHRBXII8",
    "Weight": "0.06",
-   "Market Value": "245316.37",
-   "Shares Held": "0",
-   "Asset Category": "Forward"
+   "Market Value": "272966.84",
+   "Shares Held": "17900000",
+   "Asset Category": "Fixed Income"
   },
   {
    "Name": "ABBVIE INC SR UNSECURED 03/33 4.4",
    "Ticker": "-",
    "Identifier": "00287YEF2",
    "Weight": "0.05",
-   "Market Value": "206351.69",
+   "Market Value": "205190.75",
    "Shares Held": "217000",
    "Asset Category": "Fixed Income"
   },
@@ -72,7 +54,7 @@
    "Ticker": "-",
    "Identifier": "01F062622",
    "Weight": "0.05",
-   "Market Value": "220074.35",
+   "Market Value": "219293.26",
    "Shares Held": "217349",
    "Asset Category": "Fixed Income"
   },
@@ -81,7 +63,7 @@
    "Ticker": "-",
    "Identifier": "12803RAN4",
    "Weight": "0.05",
-   "Market Value": "192882.46",
+   "Market Value": "191739.99",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -90,25 +72,16 @@
    "Ticker": "-",
    "Identifier": "13877BAL2",
    "Weight": "0.05",
-   "Market Value": "207154.5",
+   "Market Value": "207154.71",
    "Shares Held": "207125.71",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "DEUTSCHE BANK NY 11/30 VAR",
-   "Ticker": "-",
-   "Identifier": "251526DG1",
-   "Weight": "0.05",
-   "Market Value": "187761.4",
-   "Shares Held": "188000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "ENEL FINANCE INTL NV COMPANY GUAR 09/28 4.125",
+   "Name": "ENEL FINANCE INTL NV COMPANY GUAR 144A 09/28 4.125",
    "Ticker": "-",
    "Identifier": "29278GBF4",
    "Weight": "0.05",
-   "Market Value": "195773.52",
+   "Market Value": "195575.17",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -117,7 +90,7 @@
    "Ticker": "-",
    "Identifier": "500631BD7",
    "Weight": "0.05",
-   "Market Value": "199277.14",
+   "Market Value": "199020.22",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -126,7 +99,7 @@
    "Ticker": "-",
    "Identifier": "50066AAV5",
    "Weight": "0.05",
-   "Market Value": "199633.19",
+   "Market Value": "198959.33",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -135,7 +108,7 @@
    "Ticker": "-",
    "Identifier": "50205MAF6",
    "Weight": "0.05",
-   "Market Value": "199416.89",
+   "Market Value": "199158.56",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -144,7 +117,7 @@
    "Ticker": "-",
    "Identifier": "67449LAA9",
    "Weight": "0.05",
-   "Market Value": "220709.24",
+   "Market Value": "221604.54",
    "Shares Held": "226430.06",
    "Asset Category": "Fixed Income"
   },
@@ -153,8 +126,26 @@
    "Ticker": "-",
    "Identifier": "68389XDH5",
    "Weight": "0.05",
-   "Market Value": "219825.8",
+   "Market Value": "220939.95",
    "Shares Held": "250000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "PAGAYA AI DEBT SELECTION TRUST PAID 2026 R1 A 144A",
+   "Ticker": "-",
+   "Identifier": "694971AA0",
+   "Weight": "0.05",
+   "Market Value": "228343.82",
+   "Shares Held": "229371.36",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "RIO GRANDE LNG LLC SR SECURED 144A 06/31 5.25",
+   "Ticker": "-",
+   "Identifier": "76711AAB3",
+   "Weight": "0.05",
+   "Market Value": "229265.75",
+   "Shares Held": "236000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -162,7 +153,7 @@
    "Ticker": "-",
    "Identifier": "784572AA7",
    "Weight": "0.05",
-   "Market Value": "198316.54",
+   "Market Value": "197857.25",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -171,7 +162,7 @@
    "Ticker": "-",
    "Identifier": "80007RAE5",
    "Weight": "0.05",
-   "Market Value": "197780.1",
+   "Market Value": "197752.89",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -180,7 +171,7 @@
    "Ticker": "-",
    "Identifier": "80415RAA9",
    "Weight": "0.05",
-   "Market Value": "225042.33",
+   "Market Value": "224204.51",
    "Shares Held": "238000",
    "Asset Category": "Fixed Income"
   },
@@ -189,16 +180,7 @@
    "Ticker": "-",
    "Identifier": "80415RAB7",
    "Weight": "0.05",
-   "Market Value": "193779.77",
-   "Shares Held": "200000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "STELLANTIS FINANCIAL SER SR UNSECURED 144A 06/29 5.4",
-   "Ticker": "-",
-   "Identifier": "85855FAD5",
-   "Weight": "0.05",
-   "Market Value": "188986.18",
+   "Market Value": "193532.8",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -207,7 +189,7 @@
    "Ticker": "-",
    "Identifier": "90355PAM8",
    "Weight": "0.05",
-   "Market Value": "199381.05",
+   "Market Value": "198895.65",
    "Shares Held": "202280.85",
    "Asset Category": "Fixed Income"
   },
@@ -216,7 +198,7 @@
    "Ticker": "-",
    "Identifier": "96043AAC8",
    "Weight": "0.05",
-   "Market Value": "208524.86",
+   "Market Value": "208346.77",
    "Shares Held": "211000",
    "Asset Category": "Fixed Income"
   },
@@ -225,7 +207,7 @@
    "Ticker": "-",
    "Identifier": "ACI2D3HL6",
    "Weight": "0.05",
-   "Market Value": "224024.29",
+   "Market Value": "220882.44",
    "Shares Held": "215000",
    "Asset Category": "Fixed Income"
   },
@@ -234,7 +216,7 @@
    "Ticker": "-",
    "Identifier": "ACI2NV957",
    "Weight": "0.05",
-   "Market Value": "212233.5",
+   "Market Value": "210753.84",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -243,7 +225,7 @@
    "Ticker": "-",
    "Identifier": "ACI2R22H8",
    "Weight": "0.05",
-   "Market Value": "198152.86",
+   "Market Value": "197310.02",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -252,7 +234,7 @@
    "Ticker": "-",
    "Identifier": "ACI2TTZ65",
    "Weight": "0.05",
-   "Market Value": "209208.06",
+   "Market Value": "208756.87",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -261,7 +243,7 @@
    "Ticker": "-",
    "Identifier": "ACI2TVNT3",
    "Weight": "0.05",
-   "Market Value": "214266.61",
+   "Market Value": "209735.38",
    "Shares Held": "250000",
    "Asset Category": "Fixed Income"
   },
@@ -270,7 +252,7 @@
    "Ticker": "-",
    "Identifier": "ACI396L78",
    "Weight": "0.05",
-   "Market Value": "226193.52",
+   "Market Value": "225407.49",
    "Shares Held": "220000",
    "Asset Category": "Fixed Income"
   },
@@ -279,17 +261,17 @@
    "Ticker": "-",
    "Identifier": "AUD270108",
    "Weight": "0.05",
-   "Market Value": "210392.05",
+   "Market Value": "213955.79",
    "Shares Held": "-11708294",
    "Asset Category": "Forward"
   },
   {
-   "Name": "CNH261217",
+   "Name": "GBP270108",
    "Ticker": "-",
-   "Identifier": "CNH261217",
+   "Identifier": "GBP270108",
    "Weight": "0.05",
-   "Market Value": "206694.21",
-   "Shares Held": "-259021000",
+   "Market Value": "228263.53",
+   "Shares Held": "-13448312",
    "Asset Category": "Forward"
   },
   {
@@ -297,7 +279,7 @@
    "Ticker": "-",
    "Identifier": "00912XBT0",
    "Weight": "0.04",
-   "Market Value": "149812.86",
+   "Market Value": "149223.91",
    "Shares Held": "155000",
    "Asset Category": "Fixed Income"
   },
@@ -306,7 +288,7 @@
    "Ticker": "-",
    "Identifier": "031162DT4",
    "Weight": "0.04",
-   "Market Value": "184870.57",
+   "Market Value": "181735.33",
    "Shares Held": "199000",
    "Asset Category": "Fixed Income"
   },
@@ -315,7 +297,7 @@
    "Ticker": "-",
    "Identifier": "11135FCT6",
    "Weight": "0.04",
-   "Market Value": "168838.42",
+   "Market Value": "167588.88",
    "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
@@ -324,8 +306,17 @@
    "Ticker": "-",
    "Identifier": "13887PAX3",
    "Weight": "0.04",
-   "Market Value": "152737.01",
+   "Market Value": "152737.31",
    "Shares Held": "152689.37",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "DEUTSCHE BANK NY 11/30 VAR",
+   "Ticker": "-",
+   "Identifier": "251526DG1",
+   "Weight": "0.04",
+   "Market Value": "187190.58",
+   "Shares Held": "188000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -333,8 +324,26 @@
    "Ticker": "-",
    "Identifier": "67123JAA7",
    "Weight": "0.04",
-   "Market Value": "150464.43",
+   "Market Value": "150259.14",
    "Shares Held": "153000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "STELLANTIS FIN US INC COMPANY GUAR 09/36 7.4",
+   "Ticker": "-",
+   "Identifier": "85855CAS9",
+   "Weight": "0.04",
+   "Market Value": "176269.21",
+   "Shares Held": "205000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "STELLANTIS FINANCIAL SER SR UNSECURED 144A 06/29 5.4",
+   "Ticker": "-",
+   "Identifier": "85855FAD5",
+   "Weight": "0.04",
+   "Market Value": "185630.19",
+   "Shares Held": "200000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -342,7 +351,7 @@
    "Ticker": "-",
    "Identifier": "95000U4D2",
    "Weight": "0.04",
-   "Market Value": "170441.89",
+   "Market Value": "170060.86",
    "Shares Held": "175000",
    "Asset Category": "Fixed Income"
   },
@@ -351,34 +360,25 @@
    "Ticker": "-",
    "Identifier": "B4VFQNII7",
    "Weight": "0.04",
-   "Market Value": "166822.01",
-   "Shares Held": "1111123.5",
+   "Market Value": "171557.77",
+   "Shares Held": "1112145.79",
    "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "GBP270108",
-   "Ticker": "-",
-   "Identifier": "GBP270108",
-   "Weight": "0.04",
-   "Market Value": "161668.58",
-   "Shares Held": "-13448312",
-   "Asset Category": "Forward"
   },
   {
    "Name": "ABBVIE INC SR UNSECURED 03/31 4.125",
    "Ticker": "-",
    "Identifier": "00287YEE5",
    "Weight": "0.03",
-   "Market Value": "119912.08",
+   "Market Value": "119376.73",
    "Shares Held": "125000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "SUMISHO AIR LEASE CORP 03/29 4.5",
+   "Name": "SUMISHO AIR LEASE CORP SR UNSECURED 03/29 4.5",
    "Ticker": "-",
    "Identifier": "00912XBS2",
    "Weight": "0.03",
-   "Market Value": "132001.54",
+   "Market Value": "131488.25",
    "Shares Held": "135000",
    "Asset Category": "Fixed Income"
   },
@@ -387,7 +387,7 @@
    "Ticker": "-",
    "Identifier": "05619PAG1",
    "Weight": "0.03",
-   "Market Value": "134932.64",
+   "Market Value": "134930.25",
    "Shares Held": "140000",
    "Asset Category": "Fixed Income"
   },
@@ -396,7 +396,7 @@
    "Ticker": "-",
    "Identifier": "06604CAF7",
    "Weight": "0.03",
-   "Market Value": "138191.61",
+   "Market Value": "137891.36",
    "Shares Held": "140000",
    "Asset Category": "Fixed Income"
   },
@@ -405,17 +405,8 @@
    "Ticker": "-",
    "Identifier": "13876VAU9",
    "Weight": "0.03",
-   "Market Value": "140735.4",
+   "Market Value": "140734.41",
    "Shares Held": "140666.75",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "CITIGROUP COMMERCIAL MORTGAGE CGCMT 2026 MFAM1 B",
-   "Ticker": "-",
-   "Identifier": "17292PAD7",
-   "Weight": "0.03",
-   "Market Value": "104546.63",
-   "Shares Held": "105000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -423,7 +414,7 @@
    "Ticker": "-",
    "Identifier": "45865VAC4",
    "Weight": "0.03",
-   "Market Value": "110107.9",
+   "Market Value": "109603.57",
    "Shares Held": "115000",
    "Asset Category": "Fixed Income"
   },
@@ -432,7 +423,7 @@
    "Ticker": "-",
    "Identifier": "46647PFG6",
    "Weight": "0.03",
-   "Market Value": "143341.32",
+   "Market Value": "142888.05",
    "Shares Held": "150000",
    "Asset Category": "Fixed Income"
   },
@@ -441,7 +432,7 @@
    "Ticker": "-",
    "Identifier": "69120VAZ4",
    "Weight": "0.03",
-   "Market Value": "124011.38",
+   "Market Value": "123550.91",
    "Shares Held": "126000",
    "Asset Category": "Fixed Income"
   },
@@ -450,7 +441,7 @@
    "Ticker": "-",
    "Identifier": "78457AAE1",
    "Weight": "0.03",
-   "Market Value": "141822.67",
+   "Market Value": "141823.79",
    "Shares Held": "142000",
    "Asset Category": "Fixed Income"
   },
@@ -459,7 +450,7 @@
    "Ticker": "-",
    "Identifier": "78457AAG6",
    "Weight": "0.03",
-   "Market Value": "106866.57",
+   "Market Value": "106867.36",
    "Shares Held": "107000",
    "Asset Category": "Fixed Income"
   },
@@ -468,7 +459,7 @@
    "Ticker": "-",
    "Identifier": "91683AAB6",
    "Weight": "0.03",
-   "Market Value": "133773.54",
+   "Market Value": "133778.56",
    "Shares Held": "133700",
    "Asset Category": "Fixed Income"
   },
@@ -477,35 +468,17 @@
    "Ticker": "-",
    "Identifier": "924932AC0",
    "Weight": "0.03",
-   "Market Value": "144287.36",
+   "Market Value": "144030.36",
    "Shares Held": "149487.83",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "EURO-BUXL 30Y BND MAR27 XEUR 20270308",
+   "Name": "KRW270112",
    "Ticker": "-",
-   "Identifier": "ADI3BZHX7",
+   "Identifier": "KRW270112",
    "Weight": "0.03",
-   "Market Value": "112101.4",
-   "Shares Held": "3400000",
-   "Asset Category": "Future"
-  },
-  {
-   "Name": "EURO-BOBL FUTURE  MAR27 XEUR 20270308",
-   "Ticker": "-",
-   "Identifier": "ADI3C6PP8",
-   "Weight": "0.03",
-   "Market Value": "110886.07",
-   "Shares Held": "13000000",
-   "Asset Category": "Future"
-  },
-  {
-   "Name": "BRL270114",
-   "Ticker": "-",
-   "Identifier": "BRL270114",
-   "Weight": "0.03",
-   "Market Value": "116369.34",
-   "Shares Held": "-50843006",
+   "Market Value": "118182.84",
+   "Shares Held": "-14949679000",
    "Asset Category": "Forward"
   },
   {
@@ -513,7 +486,7 @@
    "Ticker": "-",
    "Identifier": "03637AAD4",
    "Weight": "0.02",
-   "Market Value": "97277.95",
+   "Market Value": "96948.22",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -522,7 +495,7 @@
    "Ticker": "-",
    "Identifier": "09581CAD3",
    "Weight": "0.02",
-   "Market Value": "72481.95",
+   "Market Value": "72184.52",
    "Shares Held": "75000",
    "Asset Category": "Fixed Income"
   },
@@ -531,7 +504,7 @@
    "Ticker": "-",
    "Identifier": "11135FCM1",
    "Weight": "0.02",
-   "Market Value": "94974.9",
+   "Market Value": "94441.48",
    "Shares Held": "102000",
    "Asset Category": "Fixed Income"
   },
@@ -540,8 +513,17 @@
    "Ticker": "-",
    "Identifier": "123911AA7",
    "Weight": "0.02",
-   "Market Value": "97751.82",
+   "Market Value": "97390.77",
    "Shares Held": "100000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "CITIGROUP COMMERCIAL MORTGAGE CGCMT 2026 MFAM1 B",
+   "Ticker": "-",
+   "Identifier": "17292PAD7",
+   "Weight": "0.02",
+   "Market Value": "103960.9",
+   "Shares Held": "105000",
    "Asset Category": "Fixed Income"
   },
   {
@@ -549,7 +531,7 @@
    "Ticker": "-",
    "Identifier": "17292PAE5",
    "Weight": "0.02",
-   "Market Value": "91162.63",
+   "Market Value": "90655.87",
    "Shares Held": "93000",
    "Asset Category": "Fixed Income"
   },
@@ -558,7 +540,7 @@
    "Ticker": "-",
    "Identifier": "266895AA9",
    "Weight": "0.02",
-   "Market Value": "98399.01",
+   "Market Value": "98105.17",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -567,7 +549,7 @@
    "Ticker": "-",
    "Identifier": "35564KH44",
    "Weight": "0.02",
-   "Market Value": "99739.3",
+   "Market Value": "99717.81",
    "Shares Held": "97686.37",
    "Asset Category": "Fixed Income"
   },
@@ -576,7 +558,7 @@
    "Ticker": "-",
    "Identifier": "419909AJ5",
    "Weight": "0.02",
-   "Market Value": "99630.18",
+   "Market Value": "99631.65",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -585,7 +567,7 @@
    "Ticker": "-",
    "Identifier": "45333GAD9",
    "Weight": "0.02",
-   "Market Value": "99587.74",
+   "Market Value": "99581.93",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -594,8 +576,8 @@
    "Ticker": "-",
    "Identifier": "505708AB3",
    "Weight": "0.02",
-   "Market Value": "92194.62",
-   "Shares Held": "92572.55",
+   "Market Value": "83132.02",
+   "Shares Held": "83468.93",
    "Asset Category": "Fixed Income"
   },
   {
@@ -603,7 +585,7 @@
    "Ticker": "-",
    "Identifier": "55317QAB0",
    "Weight": "0.02",
-   "Market Value": "99414.8",
+   "Market Value": "99348.73",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -612,7 +594,7 @@
    "Ticker": "-",
    "Identifier": "58004LAA5",
    "Weight": "0.02",
-   "Market Value": "77307.3",
+   "Market Value": "77235.02",
    "Shares Held": "78681.27",
    "Asset Category": "Fixed Income"
   },
@@ -621,7 +603,7 @@
    "Ticker": "-",
    "Identifier": "60510MCA4",
    "Weight": "0.02",
-   "Market Value": "99480.72",
+   "Market Value": "99466.8",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -630,7 +612,7 @@
    "Ticker": "-",
    "Identifier": "60510MCK2",
    "Weight": "0.02",
-   "Market Value": "98639.07",
+   "Market Value": "98458.2",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -639,17 +621,8 @@
    "Ticker": "-",
    "Identifier": "60510MCL0",
    "Weight": "0.02",
-   "Market Value": "99161.16",
+   "Market Value": "98979",
    "Shares Held": "100000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "ONSLOW BAY FINANCIAL LLC OBX 2025 NQM3 A1 144A",
-   "Ticker": "-",
-   "Identifier": "67448YAC8",
-   "Weight": "0.02",
-   "Market Value": "62490.8",
-   "Shares Held": "63178.99",
    "Asset Category": "Fixed Income"
   },
   {
@@ -657,7 +630,7 @@
    "Ticker": "-",
    "Identifier": "694308KW6",
    "Weight": "0.02",
-   "Market Value": "99316.75",
+   "Market Value": "99212.36",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -666,7 +639,7 @@
    "Ticker": "-",
    "Identifier": "78437DAC4",
    "Weight": "0.02",
-   "Market Value": "96401.7",
+   "Market Value": "96353.37",
    "Shares Held": "96487.87",
    "Asset Category": "Fixed Income"
   },
@@ -675,7 +648,7 @@
    "Ticker": "-",
    "Identifier": "78457AAC5",
    "Weight": "0.02",
-   "Market Value": "99875.33",
+   "Market Value": "99876.15",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -684,7 +657,7 @@
    "Ticker": "-",
    "Identifier": "78489CAD1",
    "Weight": "0.02",
-   "Market Value": "94889.76",
+   "Market Value": "94908.6",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -693,7 +666,7 @@
    "Ticker": "-",
    "Identifier": "90357PBC7",
    "Weight": "0.02",
-   "Market Value": "84958.7",
+   "Market Value": "84897.28",
    "Shares Held": "85268.92",
    "Asset Category": "Fixed Income"
   },
@@ -702,17 +675,8 @@
    "Ticker": "-",
    "Identifier": "91324PFJ6",
    "Weight": "0.02",
-   "Market Value": "99351.16",
+   "Market Value": "98774.02",
    "Shares Held": "102000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "VERUS SECURITIZATION TRUST VERUS 2024 9 A1 144A",
-   "Ticker": "-",
-   "Identifier": "92540RAC8",
-   "Weight": "0.02",
-   "Market Value": "62317.69",
-   "Shares Held": "62752.24",
    "Asset Category": "Fixed Income"
   },
   {
@@ -720,7 +684,7 @@
    "Ticker": "-",
    "Identifier": "99S2DK315",
    "Weight": "0.02",
-   "Market Value": "95185.37",
+   "Market Value": "74051.74",
    "Shares Held": "-6300000",
    "Asset Category": "Swap"
   },
@@ -729,7 +693,7 @@
    "Ticker": "-",
    "Identifier": "99S2FNTA9",
    "Weight": "0.02",
-   "Market Value": "95828.97",
+   "Market Value": "97859.05",
    "Shares Held": "-1400000",
    "Asset Category": "Swap"
   },
@@ -738,7 +702,7 @@
    "Ticker": "-",
    "Identifier": "ACI20RPZ7",
    "Weight": "0.02",
-   "Market Value": "101404.2",
+   "Market Value": "101260.84",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -747,7 +711,7 @@
    "Ticker": "-",
    "Identifier": "ACI231W34",
    "Weight": "0.02",
-   "Market Value": "98553.39",
+   "Market Value": "98105.27",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
@@ -756,17 +720,17 @@
    "Ticker": "-",
    "Identifier": "ACI34VDQ5",
    "Weight": "0.02",
-   "Market Value": "101758.83",
+   "Market Value": "100284.31",
    "Shares Held": "100000",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
+   "Name": "EURO-BOBL FUTURE  MAR27 XEUR 20270308",
    "Ticker": "-",
-   "Identifier": "ADI3C4RS5",
+   "Identifier": "ADI3C6PP8",
    "Weight": "0.02",
-   "Market Value": "73208.57",
-   "Shares Held": "8000000",
+   "Market Value": "70288.06",
+   "Shares Held": "13000000",
    "Asset Category": "Future"
   },
   {
@@ -774,8 +738,17 @@
    "Ticker": "-",
    "Identifier": "CZK270108",
    "Weight": "0.02",
-   "Market Value": "74455.53",
+   "Market Value": "81395.62",
    "Shares Held": "-129484000",
+   "Asset Category": "Forward"
+  },
+  {
+   "Name": "EUR270114",
+   "Ticker": "-",
+   "Identifier": "EUR270114",
+   "Weight": "0.02",
+   "Market Value": "83562.04",
+   "Shares Held": "-46642000",
    "Asset Category": "Forward"
   },
   {
@@ -783,7 +756,7 @@
    "Ticker": "-",
    "Identifier": "NZD270317",
    "Weight": "0.02",
-   "Market Value": "77287.18",
+   "Market Value": "76123.96",
    "Shares Held": "-8650000",
    "Asset Category": "Forward"
   },
@@ -792,7 +765,7 @@
    "Ticker": "-",
    "Identifier": "09661XAF5",
    "Weight": "0.01",
-   "Market Value": "45002.52",
+   "Market Value": "44841.75",
    "Shares Held": "45000",
    "Asset Category": "Fixed Income"
   },
@@ -801,7 +774,7 @@
    "Ticker": "-",
    "Identifier": "17292PAC9",
    "Weight": "0.01",
-   "Market Value": "32186.87",
+   "Market Value": "32096.02",
    "Shares Held": "32000",
    "Asset Category": "Fixed Income"
   },
@@ -810,7 +783,7 @@
    "Ticker": "-",
    "Identifier": "42806MAG4",
    "Weight": "0.01",
-   "Market Value": "24965.47",
+   "Market Value": "24975.82",
    "Shares Held": "25000.04",
    "Asset Category": "Fixed Income"
   },
@@ -819,7 +792,7 @@
    "Ticker": "-",
    "Identifier": "46647PFM3",
    "Weight": "0.01",
-   "Market Value": "45307.92",
+   "Market Value": "45116.34",
    "Shares Held": "47000",
    "Asset Category": "Fixed Income"
   },
@@ -828,7 +801,7 @@
    "Ticker": "-",
    "Identifier": "50249AAQ6",
    "Weight": "0.01",
-   "Market Value": "36094.78",
+   "Market Value": "35930.67",
    "Shares Held": "37000",
    "Asset Category": "Fixed Income"
   },
@@ -837,8 +810,17 @@
    "Ticker": "-",
    "Identifier": "65339KCL2",
    "Weight": "0.01",
-   "Market Value": "49855.84",
+   "Market Value": "49858.4",
    "Shares Held": "50000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "ONSLOW BAY FINANCIAL LLC OBX 2025 NQM3 A1 144A",
+   "Ticker": "-",
+   "Identifier": "67448YAC8",
+   "Weight": "0.01",
+   "Market Value": "62712.43",
+   "Shares Held": "63178.99",
    "Asset Category": "Fixed Income"
   },
   {
@@ -846,7 +828,7 @@
    "Ticker": "-",
    "Identifier": "694308KX4",
    "Weight": "0.01",
-   "Market Value": "24698.66",
+   "Market Value": "24509.52",
    "Shares Held": "25000",
    "Asset Category": "Fixed Income"
   },
@@ -855,26 +837,35 @@
    "Ticker": "-",
    "Identifier": "81378WAH6",
    "Weight": "0.01",
-   "Market Value": "28746.55",
+   "Market Value": "28729.12",
    "Shares Held": "29240.72",
    "Asset Category": "Fixed Income"
   },
   {
-   "Name": "JAPANESE YEN",
+   "Name": "VERUS SECURITIZATION TRUST VERUS 2024 9 A1 144A",
    "Ticker": "-",
-   "Identifier": "999JPYZ94",
+   "Identifier": "92540RAC8",
    "Weight": "0.01",
-   "Market Value": "29484.86",
-   "Shares Held": "4769619",
+   "Market Value": "62302.7",
+   "Shares Held": "62752.24",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "CANADIAN DOLLAR",
+   "Ticker": "-",
+   "Identifier": "999CADZ91",
+   "Weight": "0.01",
+   "Market Value": "34852.82",
+   "Shares Held": "50325.73",
    "Asset Category": "Cash & Equivalent"
   },
   {
-   "Name": "BCGBB7HK2 IRS BRL P V 00MBRCDI BCGBB7HK2_FLO NDFPREDISWAP",
+   "Name": "BCGCQTSV0 IRS BRL R F 14.89000 BCGCQTSV0_FIX NDFPREDISWAP",
    "Ticker": "-",
-   "Identifier": "99S24QZD1",
+   "Identifier": "99S26QK60",
    "Weight": "0.01",
-   "Market Value": "26084.2",
-   "Shares Held": "-6400000",
+   "Market Value": "30077.69",
+   "Shares Held": "4880000",
    "Asset Category": "Swap"
   },
   {
@@ -882,7 +873,7 @@
    "Ticker": "-",
    "Identifier": "99S26R6R8",
    "Weight": "0.01",
-   "Market Value": "44375.68",
+   "Market Value": "42563.1",
    "Shares Held": "1250000",
    "Asset Category": "Swap"
   },
@@ -891,7 +882,7 @@
    "Ticker": "-",
    "Identifier": "99S26R6U1",
    "Weight": "0.01",
-   "Market Value": "44375.68",
+   "Market Value": "42563.1",
    "Shares Held": "1250000",
    "Asset Category": "Swap"
   },
@@ -900,53 +891,44 @@
    "Ticker": "-",
    "Identifier": "99S29ZV73",
    "Weight": "0.01",
-   "Market Value": "52924.17",
+   "Market Value": "59751.32",
    "Shares Held": "-970000",
    "Asset Category": "Swap"
+  },
+  {
+   "Name": "EURO-BUXL 30Y BND MAR27 XEUR 20270308",
+   "Ticker": "-",
+   "Identifier": "ADI3BZHX7",
+   "Weight": "0.01",
+   "Market Value": "53584.31",
+   "Shares Held": "3400000",
+   "Asset Category": "Future"
   },
   {
    "Name": "EURO-SCHATZ FUT   MAR27 XEUR 20270308",
    "Ticker": "-",
    "Identifier": "ADI3C6LP2",
    "Weight": "0.01",
-   "Market Value": "54901.34",
+   "Market Value": "27918.9",
    "Shares Held": "26400000",
    "Asset Category": "Future"
   },
   {
-   "Name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
+   "Name": "CNH270115",
    "Ticker": "-",
-   "Identifier": "ADI3CFVL0",
+   "Identifier": "CNH270115",
    "Weight": "0.01",
-   "Market Value": "46091.32",
-   "Shares Held": "14500000",
-   "Asset Category": "Future"
-  },
-  {
-   "Name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
-   "Ticker": "-",
-   "Identifier": "ADI3CFVN6",
-   "Weight": "0.01",
-   "Market Value": "33828.18",
-   "Shares Held": "48200000",
-   "Asset Category": "Future"
-  },
-  {
-   "Name": "CAD261216",
-   "Ticker": "-",
-   "Identifier": "CAD261216",
-   "Weight": "0.01",
-   "Market Value": "21927.3",
-   "Shares Held": "0",
+   "Market Value": "42277.78",
+   "Shares Held": "-259021000",
    "Asset Category": "Forward"
   },
   {
-   "Name": "MYR261217",
+   "Name": "CNH270317",
    "Ticker": "-",
-   "Identifier": "MYR261217",
+   "Identifier": "CNH270317",
    "Weight": "0.01",
-   "Market Value": "56339.39",
-   "Shares Held": "-17324000",
+   "Market Value": "27924.83",
+   "Shares Held": "-28400000",
    "Asset Category": "Forward"
   },
   {
@@ -954,7 +936,7 @@
    "Ticker": "-",
    "Identifier": "29379VCL5",
    "Weight": "0",
-   "Market Value": "18333.89",
+   "Market Value": "18220.42",
    "Shares Held": "19000",
    "Asset Category": "Fixed Income"
   },
@@ -963,7 +945,7 @@
    "Ticker": "-",
    "Identifier": "35564NFY4",
    "Weight": "0",
-   "Market Value": "7714.25",
+   "Market Value": "7714.3",
    "Shares Held": "7700",
    "Asset Category": "Fixed Income"
   },
@@ -972,7 +954,7 @@
    "Ticker": "-",
    "Identifier": "97415AAB8",
    "Weight": "0",
-   "Market Value": "8906.12",
+   "Market Value": "8905.88",
    "Shares Held": "8903.97",
    "Asset Category": "Fixed Income"
   },
@@ -981,17 +963,8 @@
    "Ticker": "-",
    "Identifier": "999AUDZ93",
    "Weight": "0",
-   "Market Value": "-1894.33",
-   "Shares Held": "-2934.9",
-   "Asset Category": "Cash & Equivalent"
-  },
-  {
-   "Name": "CANADIAN DOLLAR",
-   "Ticker": "-",
-   "Identifier": "999CADZ91",
-   "Weight": "0",
-   "Market Value": "4821.5",
-   "Shares Held": "6955.73",
+   "Market Value": "-2544.38",
+   "Shares Held": "-3944.16",
    "Asset Category": "Cash & Equivalent"
   },
   {
@@ -999,8 +972,17 @@
    "Ticker": "-",
    "Identifier": "999COPZ99",
    "Weight": "0",
-   "Market Value": "95.45",
+   "Market Value": "96.92",
    "Shares Held": "335043.64",
+   "Asset Category": "Cash & Equivalent"
+  },
+  {
+   "Name": "JAPANESE YEN",
+   "Ticker": "-",
+   "Identifier": "999JPYZ94",
+   "Weight": "0",
+   "Market Value": "20863.22",
+   "Shares Held": "3369619",
    "Asset Category": "Cash & Equivalent"
   },
   {
@@ -1009,7 +991,7 @@
    "Identifier": "999KRWZ93",
    "Weight": "0",
    "Market Value": "0.01",
-   "Shares Held": "10",
+   "Shares Held": "9",
    "Asset Category": "Cash & Equivalent"
   },
   {
@@ -1017,17 +999,17 @@
    "Ticker": "-",
    "Identifier": "999NOKZ96",
    "Weight": "0",
-   "Market Value": "15",
+   "Market Value": "15.06",
    "Shares Held": "150.84",
    "Asset Category": "Cash & Equivalent"
   },
   {
-   "Name": "BCGCQTSV0 IRS BRL R F 14.89000 BCGCQTSV0_FIX NDFPREDISWAP",
+   "Name": "BCGBB7HK2 IRS BRL P V 00MBRCDI BCGBB7HK2_FLO NDFPREDISWAP",
    "Ticker": "-",
-   "Identifier": "99S26QK60",
+   "Identifier": "99S24QZD1",
    "Weight": "0",
-   "Market Value": "13510.8",
-   "Shares Held": "4880000",
+   "Market Value": "4615.12",
+   "Shares Held": "-6400000",
    "Asset Category": "Swap"
   },
   {
@@ -1035,7 +1017,7 @@
    "Ticker": "-",
    "Identifier": "99S26QK78",
    "Weight": "0",
-   "Market Value": "-4222.19",
+   "Market Value": "-20592.36",
    "Shares Held": "-4880000",
    "Asset Category": "Swap"
   },
@@ -1053,7 +1035,7 @@
    "Ticker": "-",
    "Identifier": "99S2H1AC1",
    "Weight": "0",
-   "Market Value": "-7807.42",
+   "Market Value": "-5054.32",
    "Shares Held": "2622000",
    "Asset Category": "Swap"
   },
@@ -1071,7 +1053,7 @@
    "Ticker": "-",
    "Identifier": "99S2H7195",
    "Weight": "0",
-   "Market Value": "-15155.64",
+   "Market Value": "11560.32",
    "Shares Held": "5400000",
    "Asset Category": "Swap"
   },
@@ -1085,21 +1067,21 @@
    "Asset Category": "Swap"
   },
   {
+   "Name": "US 10YR NOTE (CBT)MAR27 XCBT 20270319",
+   "Ticker": "-",
+   "Identifier": "ADI3C4RS5",
+   "Weight": "0",
+   "Market Value": "20708.57",
+   "Shares Held": "8000000",
+   "Asset Category": "Future"
+  },
+  {
    "Name": "CAN 5YR BOND FUT  MAR27 XMOD 20270319",
    "Ticker": "-",
    "Identifier": "ADI3C51V3",
    "Weight": "0",
-   "Market Value": "12041.68",
+   "Market Value": "4225.86",
    "Shares Held": "2300000",
-   "Asset Category": "Future"
-  },
-  {
-   "Name": "CAN 10YR BOND FUT MAR27 XMOD 20270319",
-   "Ticker": "-",
-   "Identifier": "ADI3C5234",
-   "Weight": "0",
-   "Market Value": "-17195.08",
-   "Shares Held": "17400000",
    "Asset Category": "Future"
   },
   {
@@ -1107,7 +1089,7 @@
    "Ticker": "-",
    "Identifier": "ADI3C6PM5",
    "Weight": "0",
-   "Market Value": "8504.86",
+   "Market Value": "4824.06",
    "Shares Held": "600000",
    "Asset Category": "Future"
   },
@@ -1116,8 +1098,35 @@
    "Ticker": "-",
    "Identifier": "ADI3C6PN3",
    "Weight": "0",
-   "Market Value": "7345.98",
+   "Market Value": "4632.35",
    "Shares Held": "300000",
+   "Asset Category": "Future"
+  },
+  {
+   "Name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
+   "Ticker": "-",
+   "Identifier": "ADI3C7WQ6",
+   "Weight": "0",
+   "Market Value": "14891.14",
+   "Shares Held": "-14300000",
+   "Asset Category": "Future"
+  },
+  {
+   "Name": "JPN 10Y BOND(OSE) MAR27 XOSE 20270315",
+   "Ticker": "-",
+   "Identifier": "ADI3C8SC0",
+   "Weight": "0",
+   "Market Value": "3554.83",
+   "Shares Held": "-500000000",
+   "Asset Category": "Future"
+  },
+  {
+   "Name": "US 5YR NOTE (CBT) MAR27 XCBT 20270331",
+   "Ticker": "-",
+   "Identifier": "ADI3CFVL0",
+   "Weight": "0",
+   "Market Value": "-13947.67",
+   "Shares Held": "14500000",
    "Asset Category": "Future"
   },
   {
@@ -1125,7 +1134,7 @@
    "Ticker": "-",
    "Identifier": "ADI3D1W70",
    "Weight": "0",
-   "Market Value": "2349.26",
+   "Market Value": "399.33",
    "Shares Held": "600000",
    "Asset Category": "Future"
   },
@@ -1134,43 +1143,43 @@
    "Ticker": "-",
    "Identifier": "CAD270115",
    "Weight": "0",
-   "Market Value": "0",
+   "Market Value": "-330.46",
    "Shares Held": "-4753914",
    "Asset Category": "Forward"
+  },
+  {
+   "Name": "CAD Spot FX",
+   "Ticker": "-",
+   "Identifier": "CAD999999",
+   "Weight": "0",
+   "Market Value": "21.63",
+   "Shares Held": "145380",
+   "Asset Category": "Spot FX"
   },
   {
    "Name": "CLP270113",
    "Ticker": "-",
    "Identifier": "CLP270113",
    "Weight": "0",
-   "Market Value": "6891.23",
+   "Market Value": "-13163.9",
    "Shares Held": "-1095200000",
    "Asset Category": "Forward"
   },
   {
-   "Name": "CNH270317",
+   "Name": "EUR Spot FX",
    "Ticker": "-",
-   "Identifier": "CNH270317",
+   "Identifier": "EUR999999",
    "Weight": "0",
-   "Market Value": "17413.89",
-   "Shares Held": "-28400000",
-   "Asset Category": "Forward"
-  },
-  {
-   "Name": "EUR270114",
-   "Ticker": "-",
-   "Identifier": "EUR270114",
-   "Weight": "0",
-   "Market Value": "0",
-   "Shares Held": "-46642000",
-   "Asset Category": "Forward"
+   "Market Value": "-84.86",
+   "Shares Held": "-50625",
+   "Asset Category": "Spot FX"
   },
   {
    "Name": "HUF270108",
    "Ticker": "-",
    "Identifier": "HUF270108",
    "Weight": "0",
-   "Market Value": "20415.84",
+   "Market Value": "-17888.61",
    "Shares Held": "-2736128000",
    "Asset Category": "Forward"
   },
@@ -1179,17 +1188,8 @@
    "Ticker": "-",
    "Identifier": "IDR270112",
    "Weight": "0",
-   "Market Value": "-1483.14",
+   "Market Value": "7874.47",
    "Shares Held": "-102508250000",
-   "Asset Category": "Forward"
-  },
-  {
-   "Name": "KRW270112",
-   "Ticker": "-",
-   "Identifier": "KRW270112",
-   "Weight": "0",
-   "Market Value": "-13216.3",
-   "Shares Held": "-14949679000",
    "Asset Category": "Forward"
   },
   {
@@ -1197,8 +1197,17 @@
    "Ticker": "-",
    "Identifier": "MXN270107",
    "Weight": "0",
-   "Market Value": "2051.96",
+   "Market Value": "5155.72",
    "Shares Held": "-16310900",
+   "Asset Category": "Forward"
+  },
+  {
+   "Name": "MYR270120",
+   "Ticker": "-",
+   "Identifier": "MYR270120",
+   "Weight": "0",
+   "Market Value": "4455.12",
+   "Shares Held": "-17324000",
    "Asset Category": "Forward"
   },
   {
@@ -1206,7 +1215,7 @@
    "Ticker": "-",
    "Identifier": "NZD270115",
    "Weight": "0",
-   "Market Value": "0",
+   "Market Value": "2768.36",
    "Shares Held": "-15393000",
    "Asset Category": "Forward"
   },
@@ -1215,7 +1224,7 @@
    "Ticker": "-",
    "Identifier": "PHP270112",
    "Weight": "0",
-   "Market Value": "3218.69",
+   "Market Value": "2703.28",
    "Shares Held": "-113155000",
    "Asset Category": "Forward"
   },
@@ -1224,16 +1233,25 @@
    "Ticker": "-",
    "Identifier": "PLN270108",
    "Weight": "0",
-   "Market Value": "6095.39",
+   "Market Value": "4665.23",
    "Shares Held": "-1990000",
    "Asset Category": "Forward"
+  },
+  {
+   "Name": "BCGBB7HK2 IRS BRL R F 11.91000 BCGBB7HK2_FIX NDFPREDISWAP",
+   "Ticker": "-",
+   "Identifier": "99S24QZC3",
+   "Weight": "-0.01",
+   "Market Value": "-62352.81",
+   "Shares Held": "6400000",
+   "Asset Category": "Swap"
   },
   {
    "Name": "BCGCR3X57 IRS EUR P F  2.20320 BCGCR3X57_FIX CCPVANILLA",
    "Ticker": "-",
    "Identifier": "99S26R6S6",
    "Weight": "-0.01",
-   "Market Value": "-43117.07",
+   "Market Value": "-41362.4",
    "Shares Held": "-1250000",
    "Asset Category": "Swap"
   },
@@ -1242,88 +1260,97 @@
    "Ticker": "-",
    "Identifier": "99S26R6V9",
    "Weight": "-0.01",
-   "Market Value": "-43111.97",
+   "Market Value": "-41357.57",
    "Shares Held": "-1250000",
    "Asset Category": "Swap"
   },
   {
-   "Name": "JPN 10Y BOND(OSE) MAR27 XOSE 20270315",
+   "Name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
    "Ticker": "-",
-   "Identifier": "ADI3C8SC0",
+   "Identifier": "ADI3C50P7",
    "Weight": "-0.01",
-   "Market Value": "-27668.9",
-   "Shares Held": "-500000000",
+   "Market Value": "-41101.67",
+   "Shares Held": "-5900000",
    "Asset Category": "Future"
   },
   {
-   "Name": "COP270113",
+   "Name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
    "Ticker": "-",
-   "Identifier": "COP270113",
+   "Identifier": "ADI3CFVN6",
    "Weight": "-0.01",
-   "Market Value": "-39562.46",
-   "Shares Held": "-23398000000",
-   "Asset Category": "Forward"
+   "Market Value": "-24539.13",
+   "Shares Held": "48200000",
+   "Asset Category": "Future"
   },
   {
-   "Name": "BCGBB7HK2 IRS BRL R F 11.91000 BCGBB7HK2_FIX NDFPREDISWAP",
+   "Name": "BRL270114",
    "Ticker": "-",
-   "Identifier": "99S24QZC3",
-   "Weight": "-0.02",
-   "Market Value": "-82624.42",
-   "Shares Held": "6400000",
-   "Asset Category": "Swap"
+   "Identifier": "BRL270114",
+   "Weight": "-0.01",
+   "Market Value": "-58524.75",
+   "Shares Held": "-50843006",
+   "Asset Category": "Forward"
   },
   {
    "Name": "BCGH70QH6 IRS BRL R F 13.89000 BCGH70QH6_FIX NDFPREDISWAP",
    "Ticker": "-",
    "Identifier": "99S2DK307",
    "Weight": "-0.02",
-   "Market Value": "-90358.49",
+   "Market Value": "-64287.22",
    "Shares Held": "6300000",
-   "Asset Category": "Swap"
-  },
-  {
-   "Name": "SCGJGM4T2 IRS EUR R F  3.13730 BCGJGM4T2_FIX CCPVANILLA",
-   "Ticker": "-",
-   "Identifier": "99S2FNT92",
-   "Weight": "-0.02",
-   "Market Value": "-100266.19",
-   "Shares Held": "1400000",
    "Asset Category": "Swap"
   },
   {
    "Name": "EURO-BUND FUTURE  MAR27 XEUR 20270308",
    "Ticker": "-",
    "Identifier": "ADI3C33Q7",
-   "Weight": "-0.03",
-   "Market Value": "-124924.4",
+   "Weight": "-0.02",
+   "Market Value": "-82440.6",
    "Shares Held": "-5800000",
    "Asset Category": "Future"
   },
   {
-   "Name": "US 10YR ULTRA FUT MAR27 XCBT 20270319",
+   "Name": "SCGJGM4T2 IRS EUR R F  3.13730 BCGJGM4T2_FIX CCPVANILLA",
    "Ticker": "-",
-   "Identifier": "ADI3C7WQ6",
+   "Identifier": "99S2FNT92",
    "Weight": "-0.03",
-   "Market Value": "-119171.36",
-   "Shares Held": "-14300000",
+   "Market Value": "-112787.28",
+   "Shares Held": "1400000",
+   "Asset Category": "Swap"
+  },
+  {
+   "Name": "CAN 10YR BOND FUT MAR27 XMOD 20270319",
+   "Ticker": "-",
+   "Identifier": "ADI3C5234",
+   "Weight": "-0.03",
+   "Market Value": "-140092.44",
+   "Shares Held": "17400000",
    "Asset Category": "Future"
   },
   {
-   "Name": "US ULTRA BOND CBT MAR27 XCBT 20270319",
+   "Name": "COP270113",
    "Ticker": "-",
-   "Identifier": "ADI3C50P7",
+   "Identifier": "COP270113",
    "Weight": "-0.04",
-   "Market Value": "-160945.42",
-   "Shares Held": "-5900000",
-   "Asset Category": "Future"
+   "Market Value": "-148397.73",
+   "Shares Held": "-23398000000",
+   "Asset Category": "Forward"
+  },
+  {
+   "Name": "BCGHTRYR2 IRS BRL R F 13.76500 BCGHTRYR2_FIX NDFPREDISWAP",
+   "Ticker": "-",
+   "Identifier": "99S2ENPI7",
+   "Weight": "-0.06",
+   "Market Value": "-240506.8",
+   "Shares Held": "10760000",
+   "Asset Category": "Swap"
   },
   {
    "Name": "SCGK2KRQ9 IRS GBP R F  4.68630 BCGK2KRQ9_FIX CCPOIS",
    "Ticker": "-",
    "Identifier": "99S2H9LO6",
    "Weight": "-0.06",
-   "Market Value": "-229086.74",
+   "Market Value": "-249470.53",
    "Shares Held": "5770000",
    "Asset Category": "Swap"
   },
@@ -1337,30 +1364,21 @@
    "Asset Category": "Equity"
   },
   {
-   "Name": "SCGHMKZX0 IRS GBP R F  4.38330 BCGHMKZX0_FIX CCPOIS",
-   "Ticker": "-",
-   "Identifier": "99S2EEQC9",
-   "Weight": "-0.07",
-   "Market Value": "-305972.68",
-   "Shares Held": "4550000",
-   "Asset Category": "Swap"
-  },
-  {
-   "Name": "BCGHTRYR2 IRS BRL R F 13.76500 BCGHTRYR2_FIX NDFPREDISWAP",
-   "Ticker": "-",
-   "Identifier": "99S2ENPI7",
-   "Weight": "-0.07",
-   "Market Value": "-284730.65",
-   "Shares Held": "10760000",
-   "Asset Category": "Swap"
-  },
-  {
    "Name": "SCGHKQ9H3 IRS GBP R F  4.28570 BCGHKQ9H3_FIX CCPOIS",
    "Ticker": "-",
    "Identifier": "99S2EBAF5",
    "Weight": "-0.08",
-   "Market Value": "-337403.31",
+   "Market Value": "-352819.84",
    "Shares Held": "4530000",
+   "Asset Category": "Swap"
+  },
+  {
+   "Name": "SCGHMKZX0 IRS GBP R F  4.38330 BCGHMKZX0_FIX CCPOIS",
+   "Ticker": "-",
+   "Identifier": "99S2EEQC9",
+   "Weight": "-0.08",
+   "Market Value": "-321518.74",
+   "Shares Held": "4550000",
    "Asset Category": "Swap"
   },
   {
@@ -1377,8 +1395,8 @@
    "Ticker": "-",
    "Identifier": "999EURZ94",
    "Weight": "-0.09",
-   "Market Value": "-377591.24",
-   "Shares Held": "-351460.04",
+   "Market Value": "-393486.08",
+   "Shares Held": "-366749.88",
    "Asset Category": "Cash & Equivalent"
   },
   {
@@ -1386,7 +1404,7 @@
    "Ticker": "-",
    "Identifier": "99S2EGFI3",
    "Weight": "-0.09",
-   "Market Value": "-354583.56",
+   "Market Value": "-370253.92",
    "Shares Held": "4600000",
    "Asset Category": "Swap"
   },
@@ -1394,44 +1412,35 @@
    "Name": "POUND STERLING",
    "Ticker": "-",
    "Identifier": "999GBPZ94",
-   "Weight": "-0.1",
-   "Market Value": "-412884.38",
-   "Shares Held": "-321435.86",
+   "Weight": "-0.13",
+   "Market Value": "-534510.23",
+   "Shares Held": "-417765.71",
    "Asset Category": "Cash & Equivalent"
-  },
-  {
-   "Name": "FORWARDS CITIBANK BOC OPTIONS CASH COLLATERALD",
-   "Ticker": "-",
-   "Identifier": "912MQL906",
-   "Weight": "-0.14",
-   "Market Value": "-600251.74",
-   "Shares Held": "-600251.74",
-   "Asset Category": "Equity"
   },
   {
    "Name": "S97SYLTL5 CDS EUR R F  1.00000 Z97SYLTL5_FEE CCPITRAXX",
    "Ticker": "-",
    "Identifier": "99S2H1BR7",
    "Weight": "-0.23",
-   "Market Value": "-947102.66",
+   "Market Value": "-959907.36",
    "Shares Held": "12620000",
    "Asset Category": "Swap"
   },
   {
-   "Name": "US DOLLAR",
+   "Name": "FORWARDS CITIBANK BOC OPTIONS CASH COLLATERALD",
    "Ticker": "-",
-   "Identifier": "999USDZ92",
-   "Weight": "-0.81",
-   "Market Value": "-3350808.87",
-   "Shares Held": "-3350808.87",
-   "Asset Category": "Cash & Equivalent"
+   "Identifier": "912MQL906",
+   "Weight": "-0.24",
+   "Market Value": "-1000070.13",
+   "Shares Held": "-1000070.13",
+   "Asset Category": "Equity"
   },
   {
    "Name": "YUAN RENMINBI",
    "Ticker": "-",
    "Identifier": "999CNYZ91",
-   "Weight": "-3.49",
-   "Market Value": "-14489954.9",
+   "Weight": "-3.42",
+   "Market Value": "-14437390.53",
    "Shares Held": "-96908818.34",
    "Asset Category": "Cash & Equivalent"
   }

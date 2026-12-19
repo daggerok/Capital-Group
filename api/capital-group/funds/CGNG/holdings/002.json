@@ -2,7 +2,7 @@
  "ticker": "CGNG",
  "page": 2,
  "pageSize": 250,
- "totalRows": 252,
+ "totalRows": 256,
  "headers": [
   "Name",
   "Ticker",
@@ -14,22 +14,58 @@
  ],
  "rows": [
   {
-   "Name": "SOUTH AFRICAN RAND",
+   "Name": "GBP Spot FX",
    "Ticker": "-",
-   "Identifier": "999ZARZ99",
+   "Identifier": "GBP999999",
    "Weight": "0",
-   "Market Value": "0",
-   "Shares Held": "0.01",
+   "Market Value": "-32.68",
+   "Shares Held": "-30267.38",
+   "Asset Category": "Spot FX"
+  },
+  {
+   "Name": "KRW Spot FX",
+   "Ticker": "-",
+   "Identifier": "KRW999999",
+   "Weight": "0",
+   "Market Value": "978.65",
+   "Shares Held": "301923720",
+   "Asset Category": "Spot FX"
+  },
+  {
+   "Name": "ZAR Spot FX",
+   "Ticker": "-",
+   "Identifier": "ZAR999999",
+   "Weight": "0",
+   "Market Value": "-5194.45",
+   "Shares Held": "64548084.63",
+   "Asset Category": "Spot FX"
+  },
+  {
+   "Name": "SOUTH KOREAN WON",
+   "Ticker": "-",
+   "Identifier": "999KRWZ93",
+   "Weight": "-0.01",
+   "Market Value": "-223480.67",
+   "Shares Held": "-300626201",
    "Asset Category": "Cash & Equivalent"
   },
   {
-   "Name": "BRL Spot FX",
+   "Name": "US DOLLAR",
    "Ticker": "-",
-   "Identifier": "BRL999999",
-   "Weight": "0",
-   "Market Value": "-63.65",
-   "Shares Held": "541113.25",
-   "Asset Category": "Spot FX"
+   "Identifier": "999USDZ92",
+   "Weight": "-0.11",
+   "Market Value": "-3265297.48",
+   "Shares Held": "-3265297.48",
+   "Asset Category": "Cash & Equivalent"
+  },
+  {
+   "Name": "NET OTHER ASSETS",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "-0.17",
+   "Market Value": "-5172823.21",
+   "Shares Held": "0",
+   "Asset Category": "Cash & Equivalent"
   }
  ]
 }
