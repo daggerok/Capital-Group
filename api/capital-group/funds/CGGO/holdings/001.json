@@ -2,7 +2,7 @@
  "ticker": "CGGO",
  "page": 1,
  "pageSize": 250,
- "totalRows": 113,
+ "totalRows": 114,
  "headers": [
   "Name",
   "Ticker",
@@ -17,8 +17,8 @@
    "Name": "TAIWAN SEMICONDUCTOR SP ADR ADR",
    "Ticker": "TSM",
    "Identifier": "874039100",
-   "Weight": "4.45",
-   "Market Value": "536812253.67",
+   "Weight": "4.39",
+   "Market Value": "533790457.86",
    "Shares Held": "1503381",
    "Asset Category": "Equity"
   },
@@ -26,8 +26,8 @@
    "Name": "BROADCOM INC COMMON STOCK",
    "Ticker": "AVGO",
    "Identifier": "11135F101",
-   "Weight": "4.15",
-   "Market Value": "501047379.7",
+   "Weight": "4.14",
+   "Market Value": "502695858.42",
    "Shares Held": "1287874",
    "Asset Category": "Equity"
   },
@@ -35,8 +35,8 @@
    "Name": "AMAZON.COM INC COMMON STOCK USD.01",
    "Ticker": "AMZN",
    "Identifier": "023135106",
-   "Weight": "3.46",
-   "Market Value": "416739790.81",
+   "Weight": "3.49",
+   "Market Value": "424691307.46",
    "Shares Held": "1606367",
    "Asset Category": "Equity"
   },
@@ -44,8 +44,8 @@
    "Name": "MICROSOFT CORP COMMON STOCK USD.00000625",
    "Ticker": "MSFT",
    "Identifier": "594918104",
-   "Weight": "3.01",
-   "Market Value": "363313267.2",
+   "Weight": "3.08",
+   "Market Value": "374025714.4",
    "Shares Held": "827216",
    "Asset Category": "Equity"
   },
@@ -53,35 +53,35 @@
    "Name": "ALPHABET INC CL A COMMON STOCK USD.001",
    "Ticker": "GOOGL",
    "Identifier": "02079K305",
-   "Weight": "2.91",
-   "Market Value": "351392813.36",
+   "Weight": "2.92",
+   "Market Value": "354619019.17",
    "Shares Held": "1255333",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "WESTERN DIGITAL CORP COMMON STOCK USD.01",
-   "Ticker": "WDC",
-   "Identifier": "958102105",
-   "Weight": "2.49",
-   "Market Value": "300378372.21",
-   "Shares Held": "790407",
    "Asset Category": "Equity"
   },
   {
    "Name": "ASML HOLDING NV COMMON STOCK EUR.09",
    "Ticker": "-",
    "Identifier": "ACI02GTQ9",
-   "Weight": "2.48",
-   "Market Value": "299159970.52",
+   "Weight": "2.49",
+   "Market Value": "302777841.98",
    "Shares Held": "214652",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "WESTERN DIGITAL CORP COMMON STOCK USD.01",
+   "Ticker": "WDC",
+   "Identifier": "958102105",
+   "Weight": "2.37",
+   "Market Value": "288577595.7",
+   "Shares Held": "790407",
    "Asset Category": "Equity"
   },
   {
    "Name": "META PLATFORMS INC CLASS A COMMON STOCK USD.000006",
    "Ticker": "META",
    "Identifier": "30303M102",
-   "Weight": "2.27",
-   "Market Value": "274211740.8",
+   "Weight": "2.28",
+   "Market Value": "277585815.36",
    "Shares Held": "389616",
    "Asset Category": "Equity"
   },
@@ -89,8 +89,8 @@
    "Name": "APPLE INC COMMON STOCK USD.00001",
    "Ticker": "AAPL",
    "Identifier": "037833100",
-   "Weight": "1.97",
-   "Market Value": "238055746.64",
+   "Weight": "2.01",
+   "Market Value": "244594983.68",
    "Shares Held": "724168",
    "Asset Category": "Equity"
   },
@@ -98,8 +98,8 @@
    "Name": "SAMSUNG ELECTRONICS CO LTD COMMON STOCK KRW100.0",
    "Ticker": "-",
    "Identifier": "677172009",
-   "Weight": "1.78",
-   "Market Value": "214604526.46",
+   "Weight": "1.77",
+   "Market Value": "214538234.38",
    "Shares Held": "1612771",
    "Asset Category": "Equity"
   },
@@ -107,8 +107,8 @@
    "Name": "ELI LILLY + CO COMMON STOCK",
    "Ticker": "LLY",
    "Identifier": "532457108",
-   "Weight": "1.7",
-   "Market Value": "205528700",
+   "Weight": "1.68",
+   "Market Value": "203977540",
    "Shares Held": "155116",
    "Asset Category": "Equity"
   },
@@ -116,53 +116,80 @@
    "Name": "CAPITAL GROUP CENTRAL CASH FUN CAPITAL GROUP CNTRL CSH M",
    "Ticker": "-",
    "Identifier": "14020B102",
-   "Weight": "1.65",
-   "Market Value": "198572076.14",
-   "Shares Held": "1986117.99",
+   "Weight": "1.64",
+   "Market Value": "199686798.5",
+   "Shares Held": "1996867.99",
    "Asset Category": "Cash & Equivalent"
   },
   {
    "Name": "STARBUCKS CORP COMMON STOCK USD.001",
    "Ticker": "SBUX",
    "Identifier": "855244109",
-   "Weight": "1.59",
-   "Market Value": "192159851.94",
+   "Weight": "1.61",
+   "Market Value": "196086060.24",
    "Shares Held": "1869623",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "MICRON TECHNOLOGY INC COMMON STOCK USD.1",
-   "Ticker": "MU",
-   "Identifier": "595112103",
-   "Weight": "1.5",
-   "Market Value": "181155088.52",
-   "Shares Held": "210692",
    "Asset Category": "Equity"
   },
   {
    "Name": "CANADIAN NATURAL RESOURCES COMMON STOCK",
    "Ticker": "-",
    "Identifier": "136385952",
-   "Weight": "1.41",
-   "Market Value": "170041225.18",
+   "Weight": "1.43",
+   "Market Value": "174022402.52",
    "Shares Held": "3916590",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "MICRON TECHNOLOGY INC COMMON STOCK USD.1",
+   "Ticker": "MU",
+   "Identifier": "595112103",
+   "Weight": "1.4",
+   "Market Value": "169895708.04",
+   "Shares Held": "210692",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "ANTHROPIC PBC CL A COMMON STOCK USD.00001",
+   "Ticker": "ANT",
+   "Identifier": "03703U107",
+   "Weight": "1.39",
+   "Market Value": "168666072.39",
+   "Shares Held": "1087677",
    "Asset Category": "Equity"
   },
   {
    "Name": "SKYWORKS SOLUTIONS INC COMMON STOCK USD.25",
    "Ticker": "SWKS",
    "Identifier": "83088M102",
-   "Weight": "1.35",
-   "Market Value": "163280727.03",
+   "Weight": "1.38",
+   "Market Value": "168115446.74",
    "Shares Held": "2074987",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "CLOUDFLARE INC   CLASS A COMMON STOCK USD.001",
+   "Ticker": "NET",
+   "Identifier": "18915M107",
+   "Weight": "1.32",
+   "Market Value": "161013474.12",
+   "Shares Held": "429564",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "SIEMENS AG REG COMMON STOCK",
+   "Ticker": "-",
+   "Identifier": "572797900",
+   "Weight": "1.32",
+   "Market Value": "160246782.9",
+   "Shares Held": "587507",
    "Asset Category": "Equity"
   },
   {
    "Name": "VERTEX PHARMACEUTICALS INC COMMON STOCK USD.01",
    "Ticker": "VRTX",
    "Identifier": "92532F100",
-   "Weight": "1.34",
-   "Market Value": "161024172.8",
+   "Weight": "1.32",
+   "Market Value": "159991009.28",
    "Shares Held": "304768",
    "Asset Category": "Equity"
   },
@@ -170,27 +197,9 @@
    "Name": "ARGENX SE   ADR ADR",
    "Ticker": "ARGX",
    "Identifier": "04016X101",
-   "Weight": "1.33",
-   "Market Value": "160640101.32",
-   "Shares Held": "140779",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "SIEMENS AG REG COMMON STOCK",
-   "Ticker": "-",
-   "Identifier": "572797900",
-   "Weight": "1.33",
-   "Market Value": "160515182.67",
-   "Shares Held": "587507",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "CLOUDFLARE INC   CLASS A COMMON STOCK USD.001",
-   "Ticker": "NET",
-   "Identifier": "18915M107",
    "Weight": "1.3",
-   "Market Value": "157241902.2",
-   "Shares Held": "429564",
+   "Market Value": "158308801.08",
+   "Shares Held": "140779",
    "Asset Category": "Equity"
   },
   {
@@ -198,52 +207,34 @@
    "Ticker": "-",
    "Identifier": "645026907",
    "Weight": "1.3",
-   "Market Value": "157214665.48",
+   "Market Value": "158089367.74",
    "Shares Held": "172782",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "ANTHROPIC PBC CL A COMMON STOCK USD.00001",
-   "Ticker": "ANT",
-   "Identifier": "03703U107",
-   "Weight": "1.24",
-   "Market Value": "149555587.5",
-   "Shares Held": "1087677",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "SHOPIFY INC   CLASS A COMMON STOCK",
-   "Ticker": "-",
-   "Identifier": "82509L107",
-   "Weight": "1.24",
-   "Market Value": "149059699.65",
-   "Shares Held": "894555",
    "Asset Category": "Equity"
   },
   {
    "Name": "CITIGROUP INC COMMON STOCK USD.01",
    "Ticker": "C",
    "Identifier": "172967424",
-   "Weight": "1.23",
-   "Market Value": "148697476.65",
+   "Weight": "1.25",
+   "Market Value": "151677743.8",
    "Shares Held": "1373395",
    "Asset Category": "Equity"
   },
   {
-   "Name": "MODERNA INC COMMON STOCK USD.0001",
-   "Ticker": "MRNA",
-   "Identifier": "60770K107",
-   "Weight": "1.19",
-   "Market Value": "142949162.85",
-   "Shares Held": "590577",
+   "Name": "SHOPIFY INC   CLASS A COMMON STOCK",
+   "Ticker": "-",
+   "Identifier": "82509L107",
+   "Weight": "1.22",
+   "Market Value": "148236709.05",
+   "Shares Held": "894555",
    "Asset Category": "Equity"
   },
   {
    "Name": "ATI INC COMMON STOCK USD.1",
    "Ticker": "ATI",
    "Identifier": "01741R102",
-   "Weight": "1.17",
-   "Market Value": "141251326.4",
+   "Weight": "1.18",
+   "Market Value": "142882186.18",
    "Shares Held": "673909",
    "Asset Category": "Equity"
   },
@@ -251,9 +242,18 @@
    "Name": "3I GROUP PLC COMMON STOCK GBP.738636",
    "Ticker": "-",
    "Identifier": "B1YW44908",
-   "Weight": "1.16",
-   "Market Value": "140395702.58",
+   "Weight": "1.18",
+   "Market Value": "143463474.03",
    "Shares Held": "4278024",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "MODERNA INC COMMON STOCK USD.0001",
+   "Ticker": "MRNA",
+   "Identifier": "60770K107",
+   "Weight": "1.17",
+   "Market Value": "142187318.52",
+   "Shares Held": "590577",
    "Asset Category": "Equity"
   },
   {
@@ -261,7 +261,7 @@
    "Ticker": "REGN",
    "Identifier": "75886F107",
    "Weight": "1.14",
-   "Market Value": "138071163.84",
+   "Market Value": "138904672.8",
    "Shares Held": "134872",
    "Asset Category": "Equity"
   },
@@ -270,7 +270,7 @@
    "Ticker": "V",
    "Identifier": "92826C839",
    "Weight": "1.11",
-   "Market Value": "133476678.44",
+   "Market Value": "134916552.91",
    "Shares Held": "315071",
    "Asset Category": "Equity"
   },
@@ -278,8 +278,8 @@
    "Name": "BOSTON SCIENTIFIC CORP COMMON STOCK USD.01",
    "Ticker": "BSX",
    "Identifier": "101137107",
-   "Weight": "1.07",
-   "Market Value": "129583306.9",
+   "Weight": "1.06",
+   "Market Value": "128640155.35",
    "Shares Held": "2858035",
    "Asset Category": "Equity"
   },
@@ -287,8 +287,8 @@
    "Name": "ARISTA NETWORKS INC COMMON STOCK USD.0001",
    "Ticker": "ANET",
    "Identifier": "040413205",
-   "Weight": "1",
-   "Market Value": "121113956.15",
+   "Weight": "1.03",
+   "Market Value": "124714239",
    "Shares Held": "551345",
    "Asset Category": "Equity"
   },
@@ -297,7 +297,7 @@
    "Ticker": "-",
    "Identifier": "550190904",
    "Weight": "1",
-   "Market Value": "121127218.17",
+   "Market Value": "121391496.18",
    "Shares Held": "5443442",
    "Asset Category": "Equity"
   },
@@ -305,8 +305,8 @@
    "Name": "GENERAL ELECTRIC COMMON STOCK USD.01",
    "Ticker": "GE",
    "Identifier": "369604301",
-   "Weight": "0.97",
-   "Market Value": "116909095.75",
+   "Weight": "0.98",
+   "Market Value": "119583014.8",
    "Shares Held": "352295",
    "Asset Category": "Equity"
   },
@@ -314,8 +314,8 @@
    "Name": "SANOFI COMMON STOCK EUR2.0",
    "Ticker": "-",
    "Identifier": "567173901",
-   "Weight": "0.96",
-   "Market Value": "115598185.9",
+   "Weight": "0.95",
+   "Market Value": "115480448.7",
    "Shares Held": "1117209",
    "Asset Category": "Equity"
   },
@@ -323,8 +323,8 @@
    "Name": "GE VERNOVA INC COMMON STOCK USD.01",
    "Ticker": "GEV",
    "Identifier": "36828A101",
-   "Weight": "0.93",
-   "Market Value": "112758597.6",
+   "Weight": "0.94",
+   "Market Value": "114503471.08",
    "Shares Held": "140038",
    "Asset Category": "Equity"
   },
@@ -333,7 +333,7 @@
    "Ticker": "ONC",
    "Identifier": "07725L102",
    "Weight": "0.92",
-   "Market Value": "110639067.96",
+   "Market Value": "111470267.04",
    "Shares Held": "248862",
    "Asset Category": "Equity"
   },
@@ -342,7 +342,7 @@
    "Ticker": "-",
    "Identifier": "070995006",
    "Weight": "0.9",
-   "Market Value": "108749245.25",
+   "Market Value": "109304984.64",
    "Shares Held": "9240801",
    "Asset Category": "Equity"
   },
@@ -350,8 +350,8 @@
    "Name": "SOCIETE GENERALE SA COMMON STOCK EUR1.25",
    "Ticker": "-",
    "Identifier": "596651901",
-   "Weight": "0.84",
-   "Market Value": "101320099.15",
+   "Weight": "0.85",
+   "Market Value": "103071723.61",
    "Shares Held": "1434539",
    "Asset Category": "Equity"
   },
@@ -359,8 +359,8 @@
    "Name": "RESTAURANT BRANDS INTERN COMMON STOCK",
    "Ticker": "-",
    "Identifier": "76131D954",
-   "Weight": "0.84",
-   "Market Value": "101797776.94",
+   "Weight": "0.85",
+   "Market Value": "103392035.39",
    "Shares Held": "1313709",
    "Asset Category": "Equity"
   },
@@ -368,9 +368,9 @@
    "Name": "PERNOD RICARD SA COMMON STOCK EUR1.55",
    "Ticker": "-",
    "Identifier": "468232004",
-   "Weight": "0.83",
-   "Market Value": "99531580.65",
-   "Shares Held": "1355079",
+   "Weight": "0.84",
+   "Market Value": "102531975.47",
+   "Shares Held": "1405538",
    "Asset Category": "Equity"
   },
   {
@@ -378,17 +378,8 @@
    "Ticker": "-",
    "Identifier": "B15C55900",
    "Weight": "0.83",
-   "Market Value": "99998720.95",
+   "Market Value": "101065210.49",
    "Shares Held": "1237606",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "INTEL CORP COMMON STOCK USD.001",
-   "Ticker": "INTC",
-   "Identifier": "458140100",
-   "Weight": "0.82",
-   "Market Value": "98641772.46",
-   "Shares Held": "1683594",
    "Asset Category": "Equity"
   },
   {
@@ -396,8 +387,17 @@
    "Ticker": "-",
    "Identifier": "BJDS7L900",
    "Weight": "0.82",
-   "Market Value": "98795419.07",
+   "Market Value": "99270651.99",
    "Shares Held": "2852178",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "INTEL CORP COMMON STOCK USD.001",
+   "Ticker": "INTC",
+   "Identifier": "458140100",
+   "Weight": "0.81",
+   "Market Value": "98995327.2",
+   "Shares Held": "1683594",
    "Asset Category": "Equity"
   },
   {
@@ -405,8 +405,17 @@
    "Ticker": "-",
    "Identifier": "BPXZH2909",
    "Weight": "0.81",
-   "Market Value": "97106590.65",
+   "Market Value": "97962276.77",
    "Shares Held": "1453594",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "TECHTRONIC INDUSTRIES CO LTD COMMON STOCK",
+   "Ticker": "-",
+   "Identifier": "B0190C903",
+   "Weight": "0.8",
+   "Market Value": "97222557.73",
+   "Shares Held": "5697700",
    "Asset Category": "Equity"
   },
   {
@@ -414,25 +423,16 @@
    "Ticker": "ICE",
    "Identifier": "45866F104",
    "Weight": "0.79",
-   "Market Value": "94836614.04",
+   "Market Value": "96112222.92",
    "Shares Held": "545132",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "TECHTRONIC INDUSTRIES CO LTD COMMON STOCK",
-   "Ticker": "-",
-   "Identifier": "B0190C903",
-   "Weight": "0.79",
-   "Market Value": "94828949.77",
-   "Shares Held": "5697700",
    "Asset Category": "Equity"
   },
   {
    "Name": "AGNICO EAGLE MINES LTD COMMON STOCK",
    "Ticker": "-",
    "Identifier": "008474959",
-   "Weight": "0.77",
-   "Market Value": "93079173.52",
+   "Weight": "0.76",
+   "Market Value": "92605876.69",
    "Shares Held": "554348",
    "Asset Category": "Equity"
   },
@@ -441,7 +441,7 @@
    "Ticker": "TDG",
    "Identifier": "893641100",
    "Weight": "0.76",
-   "Market Value": "91241498.87",
+   "Market Value": "92452085.5",
    "Shares Held": "72883",
    "Asset Category": "Equity"
   },
@@ -450,8 +450,17 @@
    "Ticker": "-",
    "Identifier": "401225909",
    "Weight": "0.75",
-   "Market Value": "90511568.4",
+   "Market Value": "91187532.24",
    "Shares Held": "428623",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "AVIVA PLC COMMON STOCK GBP.3289474",
+   "Ticker": "-",
+   "Identifier": "BPQY8M906",
+   "Weight": "0.75",
+   "Market Value": "90692465.85",
+   "Shares Held": "9611058",
    "Asset Category": "Equity"
   },
   {
@@ -459,7 +468,7 @@
    "Ticker": "-",
    "Identifier": "040828907",
    "Weight": "0.74",
-   "Market Value": "88703902.28",
+   "Market Value": "89627440.2",
    "Shares Held": "3748566",
    "Asset Category": "Equity"
   },
@@ -468,26 +477,8 @@
    "Ticker": "FIX",
    "Identifier": "199908104",
    "Weight": "0.74",
-   "Market Value": "89084726.04",
+   "Market Value": "89633254.64",
    "Shares Held": "73628",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "AVIVA PLC COMMON STOCK GBP.3289474",
-   "Ticker": "-",
-   "Identifier": "BPQY8M906",
-   "Weight": "0.74",
-   "Market Value": "89619556.52",
-   "Shares Held": "9611058",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "BHARTI AIRTEL LTD COMMON STOCK INR5.0",
-   "Ticker": "-",
-   "Identifier": "644232902",
-   "Weight": "0.73",
-   "Market Value": "87629175.87",
-   "Shares Held": "3969004",
    "Asset Category": "Equity"
   },
   {
@@ -495,26 +486,17 @@
    "Ticker": "PM",
    "Identifier": "718172109",
    "Weight": "0.73",
-   "Market Value": "87712309.44",
+   "Market Value": "88702578.08",
    "Shares Held": "490232",
    "Asset Category": "Equity"
   },
   {
-   "Name": "BAYER AG REG COMMON STOCK",
+   "Name": "LYNAS RARE EARTHS LTD COMMON STOCK",
    "Ticker": "-",
-   "Identifier": "506921907",
+   "Identifier": "612117903",
    "Weight": "0.72",
-   "Market Value": "86926970.55",
-   "Shares Held": "1495948",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "CORE + MAIN INC CLASS A COMMON STOCK USD.01",
-   "Ticker": "CNM",
-   "Identifier": "21874C102",
-   "Weight": "0.71",
-   "Market Value": "85692586.77",
-   "Shares Held": "2283309",
+   "Market Value": "87395622.88",
+   "Shares Held": "8921894",
    "Asset Category": "Equity"
   },
   {
@@ -522,17 +504,26 @@
    "Ticker": "FISV",
    "Identifier": "337738108",
    "Weight": "0.71",
-   "Market Value": "86054712.48",
+   "Market Value": "86283768.84",
    "Shares Held": "1761972",
    "Asset Category": "Equity"
   },
   {
-   "Name": "LYNAS RARE EARTHS LTD COMMON STOCK",
+   "Name": "BAYER AG REG COMMON STOCK",
    "Ticker": "-",
-   "Identifier": "612117903",
+   "Identifier": "506921907",
    "Weight": "0.71",
-   "Market Value": "85929835.96",
-   "Shares Held": "8921894",
+   "Market Value": "86791267.08",
+   "Shares Held": "1495948",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "BHARTI AIRTEL LTD COMMON STOCK INR5.0",
+   "Ticker": "-",
+   "Identifier": "644232902",
+   "Weight": "0.71",
+   "Market Value": "86076872.74",
+   "Shares Held": "3969004",
    "Asset Category": "Equity"
   },
   {
@@ -540,17 +531,17 @@
    "Ticker": "LIN",
    "Identifier": "G54950103",
    "Weight": "0.71",
-   "Market Value": "85498150.08",
+   "Market Value": "85829901.8",
    "Shares Held": "173692",
    "Asset Category": "Equity"
   },
   {
-   "Name": "THE CIGNA GROUP COMMON STOCK USD.01",
-   "Ticker": "CI",
-   "Identifier": "125523100",
-   "Weight": "0.69",
-   "Market Value": "82798842.88",
-   "Shares Held": "326288",
+   "Name": "CORE + MAIN INC CLASS A COMMON STOCK USD.01",
+   "Ticker": "CNM",
+   "Identifier": "21874C102",
+   "Weight": "0.7",
+   "Market Value": "85076093.34",
+   "Shares Held": "2283309",
    "Asset Category": "Equity"
   },
   {
@@ -558,8 +549,17 @@
    "Ticker": "TCOM",
    "Identifier": "89677Q107",
    "Weight": "0.69",
-   "Market Value": "83080205.55",
+   "Market Value": "83394679.95",
    "Shares Held": "1965465",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "THE CIGNA GROUP COMMON STOCK USD.01",
+   "Ticker": "CI",
+   "Identifier": "125523100",
+   "Weight": "0.68",
+   "Market Value": "83112079.36",
+   "Shares Held": "326288",
    "Asset Category": "Equity"
   },
   {
@@ -567,8 +567,17 @@
    "Ticker": "-",
    "Identifier": "BM8H5Y907",
    "Weight": "0.67",
-   "Market Value": "80740920.47",
+   "Market Value": "81937844.53",
    "Shares Held": "3279077",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "APPLOVIN CORP CLASS A COMMON STOCK USD.00003",
+   "Ticker": "APP",
+   "Identifier": "03831W108",
+   "Weight": "0.66",
+   "Market Value": "80093166.77",
+   "Shares Held": "162887",
    "Asset Category": "Equity"
   },
   {
@@ -576,7 +585,7 @@
    "Ticker": "-",
    "Identifier": "564156909",
    "Weight": "0.66",
-   "Market Value": "79716275.19",
+   "Market Value": "79850935.95",
    "Shares Held": "5721971",
    "Asset Category": "Equity"
   },
@@ -584,8 +593,8 @@
    "Name": "RESONAC HOLDINGS CORP COMMON STOCK",
    "Ticker": "-",
    "Identifier": "680546009",
-   "Weight": "0.66",
-   "Market Value": "79242003.59",
+   "Weight": "0.65",
+   "Market Value": "78644252.93",
    "Shares Held": "857800",
    "Asset Category": "Equity"
   },
@@ -593,9 +602,18 @@
    "Name": "PFIZER INC COMMON STOCK USD.05",
    "Ticker": "PFE",
    "Identifier": "717081103",
-   "Weight": "0.66",
-   "Market Value": "79559388",
+   "Weight": "0.65",
+   "Market Value": "78886452",
    "Shares Held": "3058800",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "CAPGEMINI SE COMMON STOCK EUR8.0",
+   "Ticker": "-",
+   "Identifier": "416343002",
+   "Weight": "0.64",
+   "Market Value": "77737640.92",
+   "Shares Held": "569902",
    "Asset Category": "Equity"
   },
   {
@@ -603,7 +621,7 @@
    "Ticker": "-",
    "Identifier": "B058TZ909",
    "Weight": "0.64",
-   "Market Value": "77585444.71",
+   "Market Value": "78044552.37",
    "Shares Held": "233647",
    "Asset Category": "Equity"
   },
@@ -612,34 +630,16 @@
    "Ticker": "BN",
    "Identifier": "G16237102",
    "Weight": "0.63",
-   "Market Value": "76271752.22",
+   "Market Value": "77035587.55",
    "Shares Held": "1863013",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "CAPGEMINI SE COMMON STOCK EUR8.0",
-   "Ticker": "-",
-   "Identifier": "416343002",
-   "Weight": "0.62",
-   "Market Value": "75330401.17",
-   "Shares Held": "569902",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "APPLOVIN CORP CLASS A COMMON STOCK USD.00003",
-   "Ticker": "APP",
-   "Identifier": "03831W108",
-   "Weight": "0.61",
-   "Market Value": "73312180.96",
-   "Shares Held": "162887",
    "Asset Category": "Equity"
   },
   {
    "Name": "BOMBARDIER INC B COMMON STOCK",
    "Ticker": "-",
    "Identifier": "09799D917",
-   "Weight": "0.61",
-   "Market Value": "74062254.7",
+   "Weight": "0.62",
+   "Market Value": "74814751.85",
    "Shares Held": "302541",
    "Asset Category": "Equity"
   },
@@ -648,25 +648,16 @@
    "Ticker": "GLW",
    "Identifier": "219350105",
    "Weight": "0.61",
-   "Market Value": "73999408.32",
+   "Market Value": "73754924.16",
    "Shares Held": "660768",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "CIENA CORP COMMON STOCK USD.01",
-   "Ticker": "CIEN",
-   "Identifier": "171779309",
-   "Weight": "0.6",
-   "Market Value": "72413674.08",
-   "Shares Held": "243056",
    "Asset Category": "Equity"
   },
   {
    "Name": "EPAM SYSTEMS INC COMMON STOCK USD.001",
    "Ticker": "EPAM",
    "Identifier": "29414B104",
-   "Weight": "0.6",
-   "Market Value": "72194340.17",
+   "Weight": "0.61",
+   "Market Value": "74318129.98",
    "Shares Held": "483779",
    "Asset Category": "Equity"
   },
@@ -675,26 +666,26 @@
    "Ticker": "AON",
    "Identifier": "G0403H108",
    "Weight": "0.6",
-   "Market Value": "72509124.96",
+   "Market Value": "73315571.04",
    "Shares Held": "229104",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "CIENA CORP COMMON STOCK USD.01",
+   "Ticker": "CIEN",
+   "Identifier": "171779309",
+   "Weight": "0.59",
+   "Market Value": "71290755.36",
+   "Shares Held": "243056",
    "Asset Category": "Equity"
   },
   {
    "Name": "COSTCO WHOLESALE CORP COMMON STOCK USD.005",
    "Ticker": "COST",
    "Identifier": "22160K105",
-   "Weight": "0.58",
-   "Market Value": "70137005.4",
+   "Weight": "0.59",
+   "Market Value": "71603437.64",
    "Shares Held": "68782",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "NOVO NORDISK A/S B COMMON STOCK DKK.1",
-   "Ticker": "-",
-   "Identifier": "BP6KMJ909",
-   "Weight": "0.58",
-   "Market Value": "69836303.45",
-   "Shares Held": "1742856",
    "Asset Category": "Equity"
   },
   {
@@ -702,8 +693,17 @@
    "Ticker": "-",
    "Identifier": "ACI08XL68",
    "Weight": "0.57",
-   "Market Value": "69050091.53",
+   "Market Value": "69722395.14",
    "Shares Held": "1105054",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "CASEY S GENERAL STORES INC COMMON STOCK",
+   "Ticker": "CASY",
+   "Identifier": "147528103",
+   "Weight": "0.56",
+   "Market Value": "67491329.9",
+   "Shares Held": "87007",
    "Asset Category": "Equity"
   },
   {
@@ -711,17 +711,17 @@
    "Ticker": "CNC",
    "Identifier": "15135B101",
    "Weight": "0.56",
-   "Market Value": "67557883.68",
+   "Market Value": "67688157.6",
    "Shares Held": "1085616",
    "Asset Category": "Equity"
   },
   {
-   "Name": "CASEY S GENERAL STORES INC COMMON STOCK",
-   "Ticker": "CASY",
-   "Identifier": "147528103",
-   "Weight": "0.54",
-   "Market Value": "65513660.79",
-   "Shares Held": "87007",
+   "Name": "NOVO NORDISK A/S B COMMON STOCK DKK.1",
+   "Ticker": "-",
+   "Identifier": "BP6KMJ909",
+   "Weight": "0.56",
+   "Market Value": "67866345.94",
+   "Shares Held": "1742856",
    "Asset Category": "Equity"
   },
   {
@@ -729,7 +729,7 @@
    "Ticker": "-",
    "Identifier": "B1WT5G909",
    "Weight": "0.52",
-   "Market Value": "62475053.24",
+   "Market Value": "62594580.82",
    "Shares Held": "313288",
    "Asset Category": "Equity"
   },
@@ -738,17 +738,8 @@
    "Ticker": "DE",
    "Identifier": "244199105",
    "Weight": "0.51",
-   "Market Value": "61579002.4",
+   "Market Value": "62503410.1",
    "Shares Held": "100370",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "UNITEDHEALTH GROUP INC COMMON STOCK USD.01",
-   "Ticker": "UNH",
-   "Identifier": "91324P102",
-   "Weight": "0.51",
-   "Market Value": "61162357.2",
-   "Shares Held": "175170",
    "Asset Category": "Equity"
   },
   {
@@ -756,26 +747,26 @@
    "Ticker": "-",
    "Identifier": "ACI06R7K8",
    "Weight": "0.51",
-   "Market Value": "61318926.35",
+   "Market Value": "62293003.57",
    "Shares Held": "323637",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "UNITEDHEALTH GROUP INC COMMON STOCK USD.01",
+   "Ticker": "UNH",
+   "Identifier": "91324P102",
+   "Weight": "0.5",
+   "Market Value": "60833037.6",
+   "Shares Held": "175170",
    "Asset Category": "Equity"
   },
   {
    "Name": "MGM CHINA HOLDINGS LTD COMMON STOCK HKD1.0",
    "Ticker": "-",
    "Identifier": "B4P8HQ902",
-   "Weight": "0.51",
-   "Market Value": "61018122.21",
+   "Weight": "0.5",
+   "Market Value": "61178598.72",
    "Shares Held": "51516588",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "SEAGATE TECHNOLOGY HOLDINGS COMMON STOCK USD.00001",
-   "Ticker": "STX",
-   "Identifier": "G7997R103",
-   "Weight": "0.48",
-   "Market Value": "58029236.88",
-   "Shares Held": "91996",
    "Asset Category": "Equity"
   },
   {
@@ -783,17 +774,17 @@
    "Ticker": "RYAAY",
    "Identifier": "783513203",
    "Weight": "0.47",
-   "Market Value": "56737788.8",
+   "Market Value": "56797241.6",
    "Shares Held": "990880",
    "Asset Category": "Equity"
   },
   {
-   "Name": "ESSILORLUXOTTICA COMMON STOCK EUR.18",
-   "Ticker": "-",
-   "Identifier": "721247906",
-   "Weight": "0.45",
-   "Market Value": "54870556.77",
-   "Shares Held": "320943",
+   "Name": "SEAGATE TECHNOLOGY HOLDINGS COMMON STOCK USD.00001",
+   "Ticker": "STX",
+   "Identifier": "G7997R103",
+   "Weight": "0.46",
+   "Market Value": "56445985.72",
+   "Shares Held": "91996",
    "Asset Category": "Equity"
   },
   {
@@ -801,26 +792,17 @@
    "Ticker": "MNST",
    "Identifier": "61174X109",
    "Weight": "0.44",
-   "Market Value": "53472295.5",
+   "Market Value": "54070365",
    "Shares Held": "1220550",
    "Asset Category": "Equity"
   },
   {
-   "Name": "GT CAPITAL HOLDINGS INC COMMON STOCK PHP10.0",
+   "Name": "ESSILORLUXOTTICA COMMON STOCK EUR.18",
    "Ticker": "-",
-   "Identifier": "B77H11907",
-   "Weight": "0.41",
-   "Market Value": "49728549.02",
-   "Shares Held": "7457830",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "CARPENTER TECHNOLOGY COMMON STOCK USD5.0",
-   "Ticker": "CRS",
-   "Identifier": "144285103",
-   "Weight": "0.4",
-   "Market Value": "47772683.4",
-   "Shares Held": "149383",
+   "Identifier": "721247906",
+   "Weight": "0.44",
+   "Market Value": "53875742.36",
+   "Shares Held": "320943",
    "Asset Category": "Equity"
   },
   {
@@ -828,8 +810,17 @@
    "Ticker": "SPCX",
    "Identifier": "84615Q103",
    "Weight": "0.4",
-   "Market Value": "48296138.03",
+   "Market Value": "48799982",
    "Shares Held": "316883",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "GT CAPITAL HOLDINGS INC COMMON STOCK PHP10.0",
+   "Ticker": "-",
+   "Identifier": "B77H11907",
+   "Weight": "0.4",
+   "Market Value": "48940375.41",
+   "Shares Held": "7457830",
    "Asset Category": "Equity"
   },
   {
@@ -837,16 +828,25 @@
    "Ticker": "BE",
    "Identifier": "093712107",
    "Weight": "0.38",
-   "Market Value": "46217215.9",
+   "Market Value": "46360957.3",
    "Shares Held": "217790",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "CARPENTER TECHNOLOGY COMMON STOCK USD5.0",
+   "Ticker": "CRS",
+   "Identifier": "144285103",
+   "Weight": "0.38",
+   "Market Value": "46728496.23",
+   "Shares Held": "149383",
    "Asset Category": "Equity"
   },
   {
    "Name": "ROCKET LAB CORP COMMON STOCK",
    "Ticker": "RKLB",
    "Identifier": "773121108",
-   "Weight": "0.36",
-   "Market Value": "43619639",
+   "Weight": "0.38",
+   "Market Value": "46063876.04",
    "Shares Held": "768628",
    "Asset Category": "Equity"
   },
@@ -855,7 +855,7 @@
    "Ticker": "HPE",
    "Identifier": "42824C109",
    "Weight": "0.35",
-   "Market Value": "41673103.15",
+   "Market Value": "42707197.12",
    "Shares Held": "883841",
    "Asset Category": "Equity"
   },
@@ -864,7 +864,7 @@
    "Ticker": "-",
    "Identifier": "471279901",
    "Weight": "0.35",
-   "Market Value": "41881353.74",
+   "Market Value": "42224441.93",
    "Shares Held": "1463105",
    "Asset Category": "Equity"
   },
@@ -873,8 +873,17 @@
    "Ticker": "-",
    "Identifier": "BZ1HM4902",
    "Weight": "0.33",
-   "Market Value": "39306049.12",
+   "Market Value": "39683484.08",
    "Shares Held": "45538",
+   "Asset Category": "Equity"
+  },
+  {
+   "Name": "CVC CAPITAL PARTNERS PLC COMMON STOCK",
+   "Ticker": "-",
+   "Identifier": "BRX980907",
+   "Weight": "0.32",
+   "Market Value": "38564802.32",
+   "Shares Held": "2511123",
    "Asset Category": "Equity"
   },
   {
@@ -882,25 +891,16 @@
    "Ticker": "KNSL",
    "Identifier": "49714P108",
    "Weight": "0.31",
-   "Market Value": "37602510.12",
+   "Market Value": "37845702.09",
    "Shares Held": "93177",
-   "Asset Category": "Equity"
-  },
-  {
-   "Name": "CVC CAPITAL PARTNERS PLC COMMON STOCK",
-   "Ticker": "-",
-   "Identifier": "BRX980907",
-   "Weight": "0.31",
-   "Market Value": "37718586.82",
-   "Shares Held": "2511123",
    "Asset Category": "Equity"
   },
   {
    "Name": "NVIDIA CORP COMMON STOCK USD.001",
    "Ticker": "NVDA",
    "Identifier": "67066G104",
-   "Weight": "0.26",
-   "Market Value": "31615046.29",
+   "Weight": "0.27",
+   "Market Value": "32406741.94",
    "Shares Held": "229477",
    "Asset Category": "Equity"
   },
@@ -909,35 +909,44 @@
    "Ticker": "-",
    "Identifier": "677267908",
    "Weight": "0.2",
-   "Market Value": "24302862.03",
+   "Market Value": "24148526.72",
    "Shares Held": "51565",
    "Asset Category": "Equity"
-  },
-  {
-   "Name": "NET OTHER ASSETS",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.18",
-   "Market Value": "21402950.09",
-   "Shares Held": "0",
-   "Asset Category": "Cash & Equivalent"
   },
   {
    "Name": "ALLIANCE GLOBAL GROUP INC COMMON STOCK PHP1.0",
    "Ticker": "-",
    "Identifier": "614710903",
    "Weight": "0.09",
-   "Market Value": "10459238.33",
+   "Market Value": "10459645.71",
    "Shares Held": "79922900",
    "Asset Category": "Equity"
   },
   {
-   "Name": "HONG KONG DOLLAR",
+   "Name": "US DOLLAR",
    "Ticker": "-",
-   "Identifier": "999HKDZ99",
-   "Weight": "0.04",
-   "Market Value": "4687748.61",
-   "Shares Held": "36728275.95",
+   "Identifier": "999USDZ92",
+   "Weight": "0.05",
+   "Market Value": "6305602.41",
+   "Shares Held": "6305602.41",
+   "Asset Category": "Cash & Equivalent"
+  },
+  {
+   "Name": "NET OTHER ASSETS",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "0.03",
+   "Market Value": "3176652.5",
+   "Shares Held": "0",
+   "Asset Category": "Cash & Equivalent"
+  },
+  {
+   "Name": "EURO CURRENCY",
+   "Ticker": "-",
+   "Identifier": "999EURZ94",
+   "Weight": "0.03",
+   "Market Value": "3273544.31",
+   "Shares Held": "3069429",
    "Asset Category": "Cash & Equivalent"
   },
   {
@@ -954,7 +963,7 @@
    "Ticker": "-",
    "Identifier": "999CADZ91",
    "Weight": "0",
-   "Market Value": "108.24",
+   "Market Value": "108.34",
    "Shares Held": "156.29",
    "Asset Category": "Cash & Equivalent"
   },
@@ -963,7 +972,7 @@
    "Ticker": "-",
    "Identifier": "999DKKZ92",
    "Weight": "0",
-   "Market Value": "650.98",
+   "Market Value": "647.11",
    "Shares Held": "4535.93",
    "Asset Category": "Cash & Equivalent"
   },
@@ -972,8 +981,17 @@
    "Ticker": "-",
    "Identifier": "999GBPZ94",
    "Weight": "0",
-   "Market Value": "756.97",
+   "Market Value": "755.26",
    "Shares Held": "591.64",
+   "Asset Category": "Cash & Equivalent"
+  },
+  {
+   "Name": "HONG KONG DOLLAR",
+   "Ticker": "-",
+   "Identifier": "999HKDZ99",
+   "Weight": "0",
+   "Market Value": "0.03",
+   "Shares Held": "0.21",
    "Asset Category": "Cash & Equivalent"
   },
   {
@@ -990,7 +1008,7 @@
    "Ticker": "-",
    "Identifier": "999JPYZ94",
    "Weight": "0",
-   "Market Value": "44.18",
+   "Market Value": "44.09",
    "Shares Held": "7136",
    "Asset Category": "Cash & Equivalent"
   },
@@ -1008,27 +1026,18 @@
    "Ticker": "-",
    "Identifier": "999NOKZ96",
    "Weight": "0",
-   "Market Value": "15.04",
+   "Market Value": "15.09",
    "Shares Held": "150.69",
    "Asset Category": "Cash & Equivalent"
   },
   {
-   "Name": "HKD Spot FX",
+   "Name": "EUR Spot FX",
    "Ticker": "-",
-   "Identifier": "HKD999999",
+   "Identifier": "EUR999999",
    "Weight": "0",
-   "Market Value": "-44.5",
-   "Shares Held": "1508957.77",
+   "Market Value": "5956.41",
+   "Shares Held": "-3069429",
    "Asset Category": "Spot FX"
-  },
-  {
-   "Name": "US DOLLAR",
-   "Ticker": "-",
-   "Identifier": "999USDZ92",
-   "Weight": "-0.08",
-   "Market Value": "-9215942.65",
-   "Shares Held": "-9215942.65",
-   "Asset Category": "Cash & Equivalent"
   }
  ]
 }

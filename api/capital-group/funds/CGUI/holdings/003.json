@@ -2,7 +2,7 @@
  "ticker": "CGUI",
  "page": 3,
  "pageSize": 250,
- "totalRows": 502,
+ "totalRows": 505,
  "headers": [
   "Name",
   "Ticker",
@@ -14,11 +14,38 @@
  ],
  "rows": [
   {
+   "Name": "BCGK7HKN5 IRS USD P F  4.63100 BCGK7HKN5_FIX CCPOIS",
+   "Ticker": "-",
+   "Identifier": "99S2HPRS5",
+   "Weight": "0",
+   "Market Value": "6707.06",
+   "Shares Held": "-5870000",
+   "Asset Category": "Swap"
+  },
+  {
+   "Name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
+   "Ticker": "-",
+   "Identifier": "ADI3CFVN6",
+   "Weight": "0",
+   "Market Value": "10971.28",
+   "Shares Held": "-4000000",
+   "Asset Category": "Future"
+  },
+  {
+   "Name": "SCGHMP5L8 IRS USD R F  3.75700 BCGHMP5L8_FIX CCPOIS",
+   "Ticker": "-",
+   "Identifier": "99S2EEQF2",
+   "Weight": "-0.01",
+   "Market Value": "-34896.57",
+   "Shares Held": "12250000",
+   "Asset Category": "Swap"
+  },
+  {
    "Name": "SCGHVR2T0 IRS USD R F  3.88550 BCGHVR2T0_FIX CCPOIS",
    "Ticker": "-",
    "Identifier": "99S2EQ5L5",
    "Weight": "-0.01",
-   "Market Value": "-29054.02",
+   "Market Value": "-29232.06",
    "Shares Held": "4290000",
    "Asset Category": "Swap"
   },
@@ -27,7 +54,7 @@
    "Ticker": "-",
    "Identifier": "99S2GRE64",
    "Weight": "-0.01",
-   "Market Value": "-40464.36",
+   "Market Value": "-41567.58",
    "Shares Held": "9720000",
    "Asset Category": "Swap"
   }
