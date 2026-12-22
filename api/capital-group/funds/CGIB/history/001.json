@@ -2,7 +2,7 @@
  "ticker": "CGIB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 625,
+ "totalRows": 626,
  "headers": [
   "Date",
   "NAV",
@@ -3759,6 +3759,12 @@
    "NAV": "25.47",
    "Market Price": "25.5",
    "Premium/Discount": "0.1"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "25.45",
+   "Market Price": "25.5",
+   "Premium/Discount": "0.2"
   }
  ]
 }

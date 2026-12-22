@@ -2,7 +2,7 @@
  "ticker": "CGIC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 625,
+ "totalRows": 626,
  "headers": [
   "Date",
   "NAV",
@@ -3759,6 +3759,12 @@
    "NAV": "32.99",
    "Market Price": "33.15",
    "Premium/Discount": "0.47"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "33.37",
+   "Market Price": "33.49",
+   "Premium/Discount": "0.37"
   }
  ]
 }
