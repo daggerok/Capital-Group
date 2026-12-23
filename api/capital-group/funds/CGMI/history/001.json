@@ -2,7 +2,7 @@
  "ticker": "CGMI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 22,
+ "totalRows": 23,
  "headers": [
   "Date",
   "Close",
@@ -141,6 +141,12 @@
    "Close": "24.549999",
    "Adj Close": "24.55",
    "Volume": "79800"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "Close": "24.75",
+   "Adj Close": "24.75",
+   "Volume": "79007"
   }
  ]
 }
