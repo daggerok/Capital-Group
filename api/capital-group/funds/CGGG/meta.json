@@ -51,9 +51,9 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 0.04,
-  "dividendYieldText": "0.04%",
-  "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
+  "dividendYield": 0.09,
+  "dividendYieldText": "0.09%",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": 0.1,
   "secYield": 0.09,
   "secYieldText": "0.09%",
@@ -70,8 +70,8 @@
    "qtdText": "-6.51%",
    "ytd": -5.48,
    "ytdText": "-5.48%",
-   "yr1": -6.04,
-   "yr1Text": "-6.04%",
+   "yr1": -6.3,
+   "yr1Text": "-6.30%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
