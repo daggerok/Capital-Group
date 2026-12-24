@@ -31,23 +31,23 @@
   "net": 0.51
  },
  "nav": {
-  "display": "$31.28",
-  "value": 31.28,
-  "asOfDate": "Dec 22 2026"
+  "display": "$31.52",
+  "value": 31.52,
+  "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$31.28",
-  "value": 31.28,
-  "asOfDate": "Dec 22 2026"
+  "display": "$31.53",
+  "value": 31.53,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
-  "display": "-0.01%",
-  "value": -0.01
+  "display": "0.02%",
+  "value": 0.02
  },
  "aum": {
-  "display": "$3,846.20 M",
-  "value": 3846200000,
-  "asOfDate": "Dec 22 2026",
+  "display": "$3,889.40 M",
+  "value": 3889400000,
+  "asOfDate": "Dec 23 2026",
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 22 2026",
+   "asOfDate": "Dec 23 2026",
    "mo1": -5.12,
    "mo1Text": "-5.12%",
-   "qtd": 0.51,
-   "qtdText": "0.51%",
-   "ytd": 8.67,
-   "ytdText": "8.67%",
-   "yr1": 6.35,
-   "yr1Text": "6.35%",
+   "qtd": 1.29,
+   "qtdText": "1.29%",
+   "ytd": 9.5,
+   "ytdText": "9.50%",
+   "yr1": 7.17,
+   "yr1Text": "7.17%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 11.48,
-   "sinceInceptionText": "11.48%"
+   "sinceInception": 11.9,
+   "sinceInceptionText": "11.90%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -120,8 +120,8 @@
   ],
   "pageSize": 250,
   "totalRows": 119,
-  "asOfDate": "2026-12-22",
-  "asOf": "Dec 22 2026",
+  "asOfDate": "2026-12-23",
+  "asOf": "Dec 23 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -129,8 +129,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 488,
-  "asOf": "Dec 22 2026",
+  "totalRows": 489,
+  "asOf": "Dec 23 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

@@ -2,7 +2,7 @@
  "ticker": "CGXU",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1214,
+ "totalRows": 1215,
  "headers": [
   "Date",
   "NAV",
@@ -1293,6 +1293,12 @@
    "NAV": "30.02",
    "Market Price": "30.06",
    "Premium/Discount": "0.15"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "NAV": "30.06",
+   "Market Price": "30.31",
+   "Premium/Discount": "0.85"
   }
  ]
 }

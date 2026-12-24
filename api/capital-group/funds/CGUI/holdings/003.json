@@ -2,7 +2,7 @@
  "ticker": "CGUI",
  "page": 3,
  "pageSize": 250,
- "totalRows": 503,
+ "totalRows": 508,
  "headers": [
   "Name",
   "Ticker",
@@ -14,11 +14,56 @@
  ],
  "rows": [
   {
+   "Name": "BCGK69UK9 IRS USD R V 12MSOFR BCGK69UK9_FLO CCPOIS",
+   "Ticker": "-",
+   "Identifier": "99S2HLLC5",
+   "Weight": "0",
+   "Market Value": "0",
+   "Shares Held": "11530000",
+   "Asset Category": "Swap"
+  },
+  {
+   "Name": "BCGK69UK9 IRS USD P F  4.70100 BCGK69UK9_FIX CCPOIS",
+   "Ticker": "-",
+   "Identifier": "99S2HLLD3",
+   "Weight": "0",
+   "Market Value": "-8630.21",
+   "Shares Held": "-11530000",
+   "Asset Category": "Swap"
+  },
+  {
+   "Name": "BCGK7HKN5 IRS USD R V 12MSOFR BCGK7HKN5_FLO CCPOIS",
+   "Ticker": "-",
+   "Identifier": "99S2HPRR7",
+   "Weight": "0",
+   "Market Value": "0",
+   "Shares Held": "5870000",
+   "Asset Category": "Swap"
+  },
+  {
+   "Name": "BCGK7HKN5 IRS USD P F  4.63100 BCGK7HKN5_FIX CCPOIS",
+   "Ticker": "-",
+   "Identifier": "99S2HPRS5",
+   "Weight": "0",
+   "Market Value": "11034.43",
+   "Shares Held": "-5870000",
+   "Asset Category": "Swap"
+  },
+  {
+   "Name": "US 2YR NOTE (CBT) MAR27 XCBT 20270331",
+   "Ticker": "-",
+   "Identifier": "ADI3CFVN6",
+   "Weight": "0",
+   "Market Value": "14721.28",
+   "Shares Held": "-4000000",
+   "Asset Category": "Future"
+  },
+  {
    "Name": "SCGHMP5L8 IRS USD R F  3.75700 BCGHMP5L8_FIX CCPOIS",
    "Ticker": "-",
    "Identifier": "99S2EEQF2",
    "Weight": "-0.01",
-   "Market Value": "-34568.27",
+   "Market Value": "-34486.2",
    "Shares Held": "12250000",
    "Asset Category": "Swap"
   },
@@ -27,7 +72,7 @@
    "Ticker": "-",
    "Identifier": "99S2EQ5L5",
    "Weight": "-0.01",
-   "Market Value": "-29775.17",
+   "Market Value": "-29890.15",
    "Shares Held": "4290000",
    "Asset Category": "Swap"
   },
@@ -36,7 +81,7 @@
    "Ticker": "-",
    "Identifier": "99S2GRE64",
    "Weight": "-0.01",
-   "Market Value": "-44888.9",
+   "Market Value": "-45831.74",
    "Shares Held": "9720000",
    "Asset Category": "Swap"
   }

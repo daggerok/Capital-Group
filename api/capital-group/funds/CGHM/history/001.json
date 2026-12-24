@@ -2,7 +2,7 @@
  "ticker": "CGHM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 627,
+ "totalRows": 628,
  "headers": [
   "Date",
   "NAV",
@@ -3771,6 +3771,12 @@
    "NAV": "24.02",
    "Market Price": "24.01",
    "Premium/Discount": "-0.03"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "NAV": "24.01",
+   "Market Price": "24.08",
+   "Premium/Discount": "0.27"
   }
  ]
 }
