@@ -76,12 +76,12 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `cagr3y` / `cagr5y` / `cagr10y` - published annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized -> *SI Ann.*; only for funds at least one year old (derived values need one year of full history). Figures for a horizon longer than the fund's age at the returns date (for example 3Y for a fund under three years old, which Capital Group still publishes) are `null`, official or derived
-- `dividendYield` - indicated yield (latest distribution × payments per year ÷ price; semi-annual is 2)
+- `dividendYield` - indicated yield (regular distributions of a year / last close)
 - `dividendYieldBasis` - code of the definition behind `dividendYield`, `null` exactly when the yield is `null` (the free text stays in `meta.yields.dividendYieldKind`); a retained yield keeps its own code:
 
   | Code | Meaning for Capital Group |
   | --- | --- |
-  | `indicated` | updater estimate: latest distribution x payments per year / market price (what every fund uses today; Capital Group publishes no yield in the fund facts) |
+  | `indicated` | updater estimate: regular distributions of a year / last close (what every fund uses today; Capital Group publishes no yield in the fund facts) |
   | `official-trailing-12m` | issuer-published trailing 12-month yield (used only if the facts ever carry one) |
   | `official-distribution-rate` | issuer-published distribution rate (same) |
   | `official-other` | issuer-published yield of an unrecognized kind |
