@@ -31,18 +31,18 @@
   "net": 0.54
  },
  "nav": {
-  "display": "$34.87",
-  "value": 34.87,
-  "asOfDate": "Dec 23 2026"
+  "display": "$35.06",
+  "value": 35.06,
+  "asOfDate": "Dec 24 2026"
  },
  "marketPrice": {
-  "display": "$35.09",
-  "value": 35.09,
-  "asOfDate": "Dec 23 2026"
+  "display": "$35.33",
+  "value": 35.33,
+  "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
-  "display": "0.65%",
-  "value": 0.65
+  "display": "0.77%",
+  "value": 0.77
  },
  "aum": {
   "display": "$2,475.60 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 1.43,
-  "dividendYieldText": "1.43%",
+  "dividendYield": 1.42,
+  "dividendYieldText": "1.42%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": 1.43,
   "secYield": 2.08,
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 23 2026",
+   "asOfDate": "Dec 24 2026",
    "mo1": -3.03,
    "mo1Text": "-3.03%",
-   "qtd": -3.91,
-   "qtdText": "-3.91%",
-   "ytd": 1.09,
-   "ytdText": "1.09%",
-   "yr1": 1.22,
-   "yr1Text": "1.22%",
-   "yr3": 9.74,
-   "yr3Text": "9.74%",
+   "qtd": -3.39,
+   "qtdText": "-3.39%",
+   "ytd": 1.64,
+   "ytdText": "1.64%",
+   "yr1": 1.77,
+   "yr1Text": "1.77%",
+   "yr3": 9.94,
+   "yr3Text": "9.94%",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 12.31,
-   "sinceInceptionText": "12.31%"
+   "sinceInception": 12.49,
+   "sinceInceptionText": "12.49%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -141,8 +141,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 815,
-  "asOf": "Dec 23 2026",
+  "totalRows": 816,
+  "asOf": "Dec 24 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

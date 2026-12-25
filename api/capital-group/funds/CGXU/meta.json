@@ -31,18 +31,18 @@
   "net": 0.54
  },
  "nav": {
-  "display": "$30.06",
-  "value": 30.06,
-  "asOfDate": "Dec 23 2026"
+  "display": "$30.26",
+  "value": 30.26,
+  "asOfDate": "Dec 24 2026"
  },
  "marketPrice": {
-  "display": "$30.31",
-  "value": 30.31,
-  "asOfDate": "Dec 23 2026"
+  "display": "$30.43",
+  "value": 30.43,
+  "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
-  "display": "0.85%",
-  "value": 0.85
+  "display": "0.57%",
+  "value": 0.57
  },
  "aum": {
   "display": "$6,930.80 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 5.56,
-  "dividendYieldText": "5.56%",
+  "dividendYield": 5.54,
+  "dividendYieldText": "5.54%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": 5.64,
   "secYield": 1.52,
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 23 2026",
+   "asOfDate": "Dec 24 2026",
    "mo1": -1.86,
    "mo1Text": "-1.86%",
-   "qtd": -12.23,
-   "qtdText": "-12.23%",
-   "ytd": 2.81,
-   "ytdText": "2.81%",
-   "yr1": 3.43,
-   "yr1Text": "3.43%",
-   "yr3": 11.19,
-   "yr3Text": "11.19%",
+   "qtd": -11.65,
+   "qtdText": "-11.65%",
+   "ytd": 3.49,
+   "ytdText": "3.49%",
+   "yr1": 4.12,
+   "yr1Text": "4.12%",
+   "yr3": 11.44,
+   "yr3Text": "11.44%",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 6.37,
-   "sinceInceptionText": "6.37%"
+   "sinceInception": 6.51,
+   "sinceInceptionText": "6.51%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -154,8 +154,8 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1215,
-  "asOf": "Dec 23 2026",
+  "totalRows": 1216,
+  "asOf": "Dec 24 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

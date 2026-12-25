@@ -31,18 +31,18 @@
   "net": 0.54
  },
  "nav": {
-  "display": "$33.53",
-  "value": 33.53,
-  "asOfDate": "Dec 23 2026"
+  "display": "$33.70",
+  "value": 33.7,
+  "asOfDate": "Dec 24 2026"
  },
  "marketPrice": {
-  "display": "$33.72",
-  "value": 33.72,
-  "asOfDate": "Dec 23 2026"
+  "display": "$33.96",
+  "value": 33.96,
+  "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
-  "display": "0.57%",
-  "value": 0.57
+  "display": "0.77%",
+  "value": 0.77
  },
  "aum": {
   "display": "$2,751.00 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 1.95,
-  "dividendYieldText": "1.95%",
+  "dividendYield": 1.93,
+  "dividendYieldText": "1.93%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": 1.94,
   "secYield": 2.08,
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 23 2026",
+   "asOfDate": "Dec 24 2026",
    "mo1": -1.98,
    "mo1Text": "-1.98%",
-   "qtd": -6.05,
-   "qtdText": "-6.05%",
-   "ytd": 4.6,
-   "ytdText": "4.60%",
-   "yr1": 4.82,
-   "yr1Text": "4.82%",
+   "qtd": -5.58,
+   "qtdText": "-5.58%",
+   "ytd": 5.13,
+   "ytdText": "5.13%",
+   "yr1": 5.35,
+   "yr1Text": "5.35%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 14.09,
-   "sinceInceptionText": "14.09%"
+   "sinceInception": 14.31,
+   "sinceInceptionText": "14.31%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -153,8 +153,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 628,
-  "asOf": "Dec 23 2026",
+  "totalRows": 629,
+  "asOf": "Dec 24 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

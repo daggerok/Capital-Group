@@ -31,18 +31,18 @@
   "net": 0.64
  },
  "nav": {
-  "display": "$31.89",
-  "value": 31.89,
-  "asOfDate": "Dec 23 2026"
+  "display": "$31.98",
+  "value": 31.98,
+  "asOfDate": "Dec 24 2026"
  },
  "marketPrice": {
-  "display": "$32.06",
-  "value": 32.06,
-  "asOfDate": "Dec 23 2026"
+  "display": "$32.16",
+  "value": 32.16,
+  "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
-  "display": "0.53%",
-  "value": 0.53
+  "display": "0.56%",
+  "value": 0.56
  },
  "aum": {
   "display": "$3,036.20 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 0.68,
-  "dividendYieldText": "0.68%",
+  "dividendYield": 0.67,
+  "dividendYieldText": "0.67%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": 0.67,
   "secYield": 1.08,
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 23 2026",
+   "asOfDate": "Dec 24 2026",
    "mo1": -0.52,
    "mo1Text": "-0.52%",
-   "qtd": -12.41,
-   "qtdText": "-12.41%",
-   "ytd": -0.19,
-   "ytdText": "-0.19%",
-   "yr1": -0.07,
-   "yr1Text": "-0.07%",
+   "qtd": -12.17,
+   "qtdText": "-12.17%",
+   "ytd": 0.09,
+   "ytdText": "0.09%",
+   "yr1": 0.21,
+   "yr1Text": "0.21%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 10.6,
-   "sinceInceptionText": "10.60%"
+   "sinceInception": 10.71,
+   "sinceInceptionText": "10.71%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -126,8 +126,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 628,
-  "asOf": "Dec 23 2026",
+  "totalRows": 629,
+  "asOf": "Dec 24 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }
