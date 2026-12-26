@@ -4,7 +4,7 @@ import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/pr
 import { createHash as outputCreateHash } from 'node:crypto';
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -283,7 +283,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -311,7 +311,7 @@ const SEC_FUND_TICKERS_URL = 'https://www.sec.gov/files/company_tickers_mf.json'
 const SEC_COMPANY_TICKERS_URL = 'https://www.sec.gov/files/company_tickers.json';
 const SEC_UA_DEFAULT = '';
 
-let API_ROOT = new URL('../api/capital-group/', import.meta.url);
+let API_ROOT = new URL('../api/capital-group/', pathToFileURL(__filename).href);
 /** Test seam: point every read and write at another feed directory (must end with a slash). */
 export function setApiRoot(root: URL): void { API_ROOT = root; }
 const indexFile = (): URL => new URL('index.json', API_ROOT);
@@ -746,7 +746,7 @@ async function issuerResponse(url: string, config: UpdaterConfig): Promise<Respo
   let current = url;
   for (let hop = 0; hop < 6; hop++) {
     const headers = issuerHeaders();
-    if (issuerCookies.size) headers.Cookie = [...issuerCookies].map(([k,v]) => `${k}=${v}`).join('; ');
+    if (issuerCookies.size) headers.Cookie = Array.from(issuerCookies).map(([k,v]) => `${k}=${v}`).join('; ');
     // Redirects handled here so Set-Cookie from the bootstrap is not lost.
     await paceRequests();
     const response = await fetch(current, { headers, redirect: 'manual', signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
@@ -1811,16 +1811,16 @@ export function issuerPricesUrl(ticker: string, from: string, to: string): strin
 }
 export function parseIssuerCatalog(html: string): string[] {
   const tickers = new Set<string>();
-  for (const match of html.matchAll(/(?:href=["'])[^"']*\/exchange-traded-funds\/details\/([a-z0-9]{1,10})(?:["'?#/])/gi)) tickers.add(match[1].toUpperCase());
+  for (const match of Array.from(html.matchAll(/(?:href=["'])[^"']*\/exchange-traded-funds\/details\/([a-z0-9]{1,10})(?:["'?#/])/gi))) tickers.add(match[1].toUpperCase());
   if (!tickers.size) throw new Error('Issuer catalog has no fund links (possibly a bootstrap/challenge page)');
-  return [...tickers].sort();
+  return Array.from(tickers).sort();
 }
 
 // Decode JSON only; never eval the issuer's JavaScript. Flight chunks can split
 // an object anywhere, so concatenate strings before parsing complete records.
 export function parseIssuerFlight(html: string, ticker: string): SourceObject {
   let stream = '';
-  for (const match of html.matchAll(/self\.__next_f\.push\((\[.*?\])\)<\/script>/gs)) {
+  for (const match of Array.from(html.matchAll(/self\.__next_f\.push\((\[[\s\S]*?\])\)<\/script>/g))) {
     const chunk: unknown = JSON.parse(match[1]);
     if (Array.isArray(chunk) && chunk[0] === 1 && typeof chunk[1] === 'string') stream += chunk[1];
   }
@@ -1924,11 +1924,11 @@ export function unzipIssuerWorkbook(input: Uint8Array): Map<string, string> {
   return files;
 }
 export function workbookRows(files: Map<string, string>): string[][][] {
-  const strings = [...(files.get('xl/sharedStrings.xml') || '').matchAll(/<si\b[^>]*>([\s\S]*?)<\/si>/g)].map(m => xmlText(m[1]));
-  return [...files].filter(([name]) => /^xl\/worksheets\/sheet\d+\.xml$/.test(name)).map(([, xml]) => {
-    return [...xml.matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/g)].map(match => {
+  const strings = Array.from((files.get('xl/sharedStrings.xml') || '').matchAll(/<si\b[^>]*>([\s\S]*?)<\/si>/g)).map(m => xmlText(m[1]));
+  return Array.from(files).filter(([name]) => /^xl\/worksheets\/sheet\d+\.xml$/.test(name)).map(([, xml]) => {
+    return Array.from(xml.matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/g)).map(match => {
       const row: string[] = [];
-      for (const cell of match[1].matchAll(/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)) {
+      for (const cell of Array.from(match[1].matchAll(/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g))) {
         const coordinate = /\br="([A-Z]+)\d+"/.exec(cell[1]);
         if (!coordinate) continue;
         let col = 0; for (const c of coordinate[1]) col = col * 26 + c.charCodeAt(0) - 64;
@@ -1979,7 +1979,7 @@ export function parseIssuerPrices(payload: unknown, ticker: string) {
     const nav = sourceNumber(values.nav), marketPrice = sourceNumber(values.marketPrice);
     if (date && (nav !== null || marketPrice !== null)) byDate.set(date, { date, nav, marketPrice, premiumDiscount: sourceNumber(values.premiumDiscount) });
   }
-  return [...byDate.values()].sort((a, b) => a.date.localeCompare(b.date));
+  return Array.from(byDate.values()).sort((a, b) => a.date.localeCompare(b.date));
 }
 export function parseIssuerDistributions(payload: unknown) {
   const data = sourceObject(payload);
@@ -2593,7 +2593,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => ['YTD', '1Y', '3Y', '5Y', '10Y'].map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 // Brand aliases kept from earlier releases; CAPITAL_GROUP_<NAME> is accepted for every control.
 const ENV_ALIASES: Partial<Record<ControlName, string[]>> = { MAX_FETCHES: ['CAPITAL_GROUP_LIMIT'], HISTORY_PAGE_SIZE: ['HISTORICAL_PAGE_SIZE'] };
 
@@ -2713,7 +2713,7 @@ export async function runUpdater(options: RunUpdaterOptions): Promise<RunUpdater
   }
   // Q27: a TICKERS entry outside the live catalog and the published funds stops the run before any fund request
   assertKnownTickers(config.tickers, knownTickers(live, previousRows), 'the Capital Group catalog or published feed');
-  const universe = [...catalog.values()].sort((a, b) => (a.ticker < b.ticker ? -1 : a.ticker > b.ticker ? 1 : 0));
+  const universe = Array.from(catalog.values()).sort((a, b) => (a.ticker < b.ticker ? -1 : a.ticker > b.ticker ? 1 : 0));
   if (!universe.length) throw new Error('No verified issuer catalog or published seed available');
   console.log(`[ catalog   ] ${universe.length} Capital Group ETFs (${catalogSource})`);
 
@@ -2942,7 +2942,7 @@ function catalogFundFromIndex(ticker: string, row: JsonRecord): CatalogFund {
 // Entry point (kept at the end: main() relies on the let bindings above)
 // ---------------------------------------------------------------------------
 
-if ((import.meta as { main?: boolean }).main) {
+async function runCli(): Promise<void> {
   if (process.argv.includes('-h') || process.argv.includes('--help')) {
     console.log(USAGE.trim());
     outputPrintConfig('Capital Group effective configuration', readConfig(await runtimeControls(process.env)));
@@ -2952,6 +2952,12 @@ if ((import.meta as { main?: boolean }).main) {
       process.exitCode = 1;
     });
   }
+}
+if (require.main === module) {
+  runCli().catch((error: unknown) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
 }
 
 // <holdings-guard> shared block of .claude/tools/etfs/etf-std/holdings-guard.block.ts, applied by apply-holdings-guard.ts: never edit it in one repo

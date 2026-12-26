@@ -1,4 +1,5 @@
 /// <reference types="bun" />
+import { pathToFileURL } from 'node:url';
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { readFileSync } from 'node:fs';
 import { cp, mkdir, mkdtemp, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
@@ -39,7 +40,7 @@ afterEach(() => {
   Object.assign(process.env, savedEnv);
 });
 
-const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const read = (path: string) => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), 'utf8');
 
 // ---------------------------------------------------------------------------
 // Inline samples (small, representative shapes of the issuer payloads)
@@ -47,7 +48,7 @@ const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.ur
 
 function crc32(bytes: Buffer): number {
   let crc = 0xffffffff;
-  for (const byte of bytes) { crc ^= byte; for (let bit = 0; bit < 8; bit++) crc = (crc >>> 1) ^ ((crc & 1) ? 0xedb88320 : 0); }
+  for (const byte of Array.from(bytes)) { crc ^= byte; for (let bit = 0; bit < 8; bit++) crc = (crc >>> 1) ^ ((crc & 1) ? 0xedb88320 : 0); }
   return (crc ^ 0xffffffff) >>> 0;
 }
 /** Minimal ZIP writer (stored or deflated entries) so workbooks can be built inline. */
@@ -235,7 +236,7 @@ function holdingsWorkbookDated(ticker: string, date: string): Buffer {
   return zip({ 'xl/worksheets/sheet1.xml': sheet }, true);
 }
 
-const defaultApiRoot = new URL('../api/capital-group/', import.meta.url);
+const defaultApiRoot = new URL('../api/capital-group/', pathToFileURL(__filename).href);
 async function withFeed(knobs: Knobs, work: (feed: { root: URL; dir: string; run: (env?: Record<string, string>, next?: Knobs, extra?: Partial<Parameters<typeof runUpdater>[0]>) => ReturnType<typeof runUpdater>; row: (ticker: string) => Promise<any>; meta: (ticker: string) => Promise<any> }) => Promise<void>): Promise<void> {
   const dir = await mkdtemp(join(tmpdir(), 'cg-fix-'));
   const root = new URL(`file://${dir}/`);
@@ -337,7 +338,7 @@ describe('controls', () => {
 
 describe('controls 2', () => {
   test('--help lists every control and keeps the SEC contact out of the output', async () => {
-    const child = Bun.spawn([process.execPath, 'scripts/update-data.ts', '--help'], { cwd: new URL('..', import.meta.url).pathname, env: { NODE_ENV: 'test', PATH: process.env.PATH!, TZ: 'UTC' }, stdout: 'pipe', stderr: 'pipe' });
+    const child = Bun.spawn([process.execPath, 'scripts/update-data.ts', '--help'], { cwd: new URL('..', pathToFileURL(__filename).href).pathname, env: { NODE_ENV: 'test', PATH: process.env.PATH!, TZ: 'UTC' }, stdout: 'pipe', stderr: 'pipe' });
     const [help, code] = await Promise.all([new Response(child.stdout).text(), child.exited]);
     expect(code).toBe(0);
     for (const name of CONTROL_NAMES) {
@@ -1061,8 +1062,8 @@ describe('pipeline 3', () => {
     const dir = await mkdtemp(join(tmpdir(), 'cg-cli-'));
     try {
       await mkdir(join(dir, 'scripts'), { recursive: true });
-      await cp(new URL('update-data.ts', import.meta.url), join(dir, 'scripts/update-data.ts'));
-      await cp(new URL('update-data.config.json', import.meta.url), join(dir, 'scripts/update-data.config.json'));
+      await cp(new URL('update-data.ts', pathToFileURL(__filename).href), join(dir, 'scripts/update-data.ts'));
+      await cp(new URL('update-data.config.json', pathToFileURL(__filename).href), join(dir, 'scripts/update-data.config.json'));
       await mkdir(join(dir, 'api/capital-group/funds/KEEP'), { recursive: true });
       const unrelated = { ticker: 'KEEP', name: 'Existing published sentinel', holdings: 0, history: 0, dataFile: './funds/KEEP/meta.json' };
       await writeFile(join(dir, 'api/capital-group/funds/KEEP/meta.json'), JSON.stringify(unrelated));
