@@ -2,7 +2,7 @@
  "ticker": "CGHY",
  "page": 2,
  "pageSize": 250,
- "totalRows": 259,
+ "totalRows": 261,
  "headers": [
   "Name",
   "Ticker",
@@ -14,21 +14,30 @@
  ],
  "rows": [
   {
+   "Name": "NEBIUS GROUP NV SR UNSECURED 144A 02/30 0.5",
+   "Ticker": "-",
+   "Identifier": "63954QAN6",
+   "Weight": "0.03",
+   "Market Value": "44573.75",
+   "Shares Held": "65000",
+   "Asset Category": "Fixed Income"
+  },
+  {
+   "Name": "NEBIUS GROUP NV SR UNSECURED 144A 02/34 4.5",
+   "Ticker": "-",
+   "Identifier": "63954QAQ9",
+   "Weight": "0.03",
+   "Market Value": "40153.75",
+   "Shares Held": "65000",
+   "Asset Category": "Fixed Income"
+  },
+  {
    "Name": "TRANSDIGM INC SR SECURED 144A 01/33 6",
    "Ticker": "-",
    "Identifier": "893647BW6",
    "Weight": "0.01",
-   "Market Value": "14670.83",
+   "Market Value": "14660.94",
    "Shares Held": "15000",
-   "Asset Category": "Fixed Income"
-  },
-  {
-   "Name": "VIASAT INC 2023 TERM LOAN",
-   "Ticker": "-",
-   "Identifier": "92555WAF2",
-   "Weight": "0.01",
-   "Market Value": "14834.61",
-   "Shares Held": "14809.15",
    "Asset Category": "Fixed Income"
   },
   {
@@ -41,20 +50,11 @@
    "Asset Category": "Equity"
   },
   {
-   "Name": "FIBRA SOMA TRUST F/6185 SR UNSECURED 144A 05/36 7.125",
-   "Ticker": "-",
-   "Identifier": "31568VAA8",
-   "Weight": "0",
-   "Market Value": "0",
-   "Shares Held": "0",
-   "Asset Category": "Fixed Income"
-  },
-  {
    "Name": "SERVICE PROPERTIES TRUST SR UNSECURED 10/29 4.95",
    "Ticker": "-",
    "Identifier": "44106MBB7",
    "Weight": "0",
-   "Market Value": "5668.64",
+   "Market Value": "5680.01",
    "Shares Held": "6000",
    "Asset Category": "Fixed Income"
   },
@@ -63,9 +63,18 @@
    "Ticker": "NFE",
    "Identifier": "644393308",
    "Weight": "0",
-   "Market Value": "2246.24",
+   "Market Value": "3753",
    "Shares Held": "556",
    "Asset Category": "Equity"
+  },
+  {
+   "Name": "VIASAT INC 2023 TERM LOAN",
+   "Ticker": "-",
+   "Identifier": "92555WAF2",
+   "Weight": "0",
+   "Market Value": "5819.14",
+   "Shares Held": "5809.15",
+   "Asset Category": "Fixed Income"
   },
   {
    "Name": "VOYAGER PARENT LLC REPRICED TERM LOAN B",
@@ -93,6 +102,15 @@
    "Market Value": "2221.05",
    "Shares Held": "102",
    "Asset Category": "Equity"
+  },
+  {
+   "Name": "US DOLLAR",
+   "Ticker": "-",
+   "Identifier": "999USDZ92",
+   "Weight": "-0.08",
+   "Market Value": "-114296.88",
+   "Shares Held": "-114296.88",
+   "Asset Category": "Cash & Equivalent"
   }
  ]
 }

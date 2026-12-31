@@ -31,23 +31,23 @@
   "net": 0.45
  },
  "nav": {
-  "display": "$24.77",
-  "value": 24.77,
-  "asOfDate": "Dec 24 2026"
+  "display": "$24.75",
+  "value": 24.75,
+  "asOfDate": "Dec 30 2026"
  },
  "marketPrice": {
-  "display": "$24.87",
-  "value": 24.87,
-  "asOfDate": "Dec 24 2026"
+  "display": "$24.79",
+  "value": 24.79,
+  "asOfDate": "Dec 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.39%",
-  "value": 0.39
+  "display": "0.15%",
+  "value": 0.15
  },
  "aum": {
-  "display": "$416.00 M",
-  "value": 416000000,
-  "asOfDate": "Dec 23 2026",
+  "display": "$421.60 M",
+  "value": 421600000,
+  "asOfDate": "Dec 29 2026",
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
@@ -63,23 +63,23 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 24 2026",
+   "asOfDate": "Dec 30 2026",
    "mo1": -1.21,
    "mo1Text": "-1.21%",
-   "qtd": 2.46,
-   "qtdText": "2.46%",
-   "ytd": 1.46,
-   "ytdText": "1.46%",
-   "yr1": 1.58,
-   "yr1Text": "1.58%",
+   "qtd": 2.37,
+   "qtdText": "2.37%",
+   "ytd": 1.37,
+   "ytdText": "1.37%",
+   "yr1": 1.37,
+   "yr1Text": "1.37%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 3.52,
-   "sinceInceptionText": "3.52%"
+   "sinceInception": 3.46,
+   "sinceInceptionText": "3.46%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -228,9 +228,9 @@
    "holdings/002.json"
   ],
   "pageSize": 250,
-  "totalRows": 402,
-  "asOfDate": "2026-12-23",
-  "asOf": "Dec 23 2026",
+  "totalRows": 400,
+  "asOfDate": "2026-12-29",
+  "asOf": "Dec 29 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -238,8 +238,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 629,
-  "asOf": "Dec 24 2026",
+  "totalRows": 632,
+  "asOf": "Dec 30 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

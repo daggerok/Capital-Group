@@ -11,7 +11,7 @@
   "pricesDownload": "https://www.capitalgroup.com/api/investments/investment-service/v1/etfs/CGMI/premium-discount-details",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/CGMI",
   "holdingsSource": "Capital Group daily holdings XLSX",
-  "historySource": "Yahoo Finance public chart API (adjusted close)",
+  "historySource": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)",
   "provider": "Capital Group public fund facts and daily downloads + SEC EDGAR Form N-PORT-P (fallback) + Yahoo Finance public chart API (fallback)"
  },
  "identifiers": {
@@ -31,29 +31,29 @@
   "net": 0.35
  },
  "nav": {
-  "display": "$24.84",
-  "value": 24.84,
-  "asOfDate": "Dec 24 2026"
+  "display": "$24.62",
+  "value": 24.62,
+  "asOfDate": "Dec 30 2026"
  },
  "marketPrice": {
-  "display": "$24.92",
-  "value": 24.92,
-  "asOfDate": "Dec 24 2026"
+  "display": "$24.65",
+  "value": 24.65,
+  "asOfDate": "Dec 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.34%",
-  "value": 0.34
+  "display": "0.12%",
+  "value": 0.12
  },
  "aum": {
-  "display": "$42.60 M",
-  "value": 42600000,
-  "asOfDate": "Dec 23 2026",
+  "display": "$49.60 M",
+  "value": 49600000,
+  "asOfDate": "Dec 29 2026",
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": null,
-  "dividendYieldText": null,
-  "dividendYieldKind": "not published: no distributions yet",
+  "dividendYield": 0.39,
+  "dividendYieldText": "0.39%",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": null,
   "secYield": null,
   "secYieldText": null,
@@ -61,9 +61,9 @@
   "unsubsidizedSecYield": null
  },
  "returns": {
-  "derivedFrom": "Official Capital Group returns where available; missing periods derived from Yahoo adjusted market-price closes, not official NAV returns",
+  "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 24 2026",
+   "asOfDate": "Dec 30 2026",
    "mo1": 1.2,
    "mo1Text": "1.20%",
    "qtd": null,
@@ -99,16 +99,21 @@
    "Ex-Date",
    "Amount"
   ],
-  "rows": []
+  "rows": [
+   [
+    "12/28/2026",
+    "0.0949"
+   ]
+  ]
  },
  "holdings": {
   "pages": [
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 88,
-  "asOfDate": "2026-12-23",
-  "asOf": "Dec 23 2026",
+  "totalRows": 92,
+  "asOfDate": "2026-12-29",
+  "asOf": "Dec 29 2026",
   "source": "Capital Group daily holdings XLSX"
  },
  "history": {
@@ -116,8 +121,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 25,
-  "asOf": "Dec 24 2026",
-  "source": "Yahoo Finance public chart API (adjusted close)"
+  "totalRows": 30,
+  "asOf": "Dec 30 2026",
+  "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

@@ -2,163 +2,193 @@
  "ticker": "CGBI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 25,
+ "totalRows": 30,
  "headers": [
   "Date",
-  "Close",
-  "Adj Close",
-  "Volume"
+  "NAV",
+  "Market Price",
+  "Premium/Discount"
  ],
  "rows": [
   {
+   "Date": "Nov 17 2026",
+   "NAV": "25",
+   "Market Price": "25",
+   "Premium/Discount": ""
+  },
+  {
+   "Date": "Nov 18 2026",
+   "NAV": "24.83",
+   "Market Price": "24.83",
+   "Premium/Discount": ""
+  },
+  {
    "Date": "Nov 19 2026",
-   "Close": "24.549999",
-   "Adj Close": "24.55",
-   "Volume": "1007200"
+   "NAV": "24.54",
+   "Market Price": "24.55",
+   "Premium/Discount": "0.06"
   },
   {
    "Date": "Nov 20 2026",
-   "Close": "24.18",
-   "Adj Close": "24.18",
-   "Volume": "4300"
+   "NAV": "24.2",
+   "Market Price": "24.18",
+   "Premium/Discount": "-0.05"
   },
   {
    "Date": "Nov 23 2026",
-   "Close": "24.57",
-   "Adj Close": "24.57",
-   "Volume": "59600"
+   "NAV": "24.47",
+   "Market Price": "24.57",
+   "Premium/Discount": "0.39"
   },
   {
    "Date": "Nov 24 2026",
-   "Close": "24.690001",
-   "Adj Close": "24.69",
-   "Volume": "46200"
+   "NAV": "24.62",
+   "Market Price": "24.69",
+   "Premium/Discount": "0.26"
   },
   {
    "Date": "Nov 25 2026",
-   "Close": "24.799999",
-   "Adj Close": "24.8",
-   "Volume": "7900"
+   "NAV": "24.68",
+   "Market Price": "24.8",
+   "Premium/Discount": "0.49"
   },
   {
    "Date": "Nov 27 2026",
-   "Close": "25.01",
-   "Adj Close": "25.01",
-   "Volume": "6200"
+   "NAV": "24.97",
+   "Market Price": "25.01",
+   "Premium/Discount": "0.16"
   },
   {
    "Date": "Nov 30 2026",
-   "Close": "25.059999",
-   "Adj Close": "25.06",
-   "Volume": "24100"
+   "NAV": "24.99",
+   "Market Price": "25.06",
+   "Premium/Discount": "0.28"
   },
   {
    "Date": "Dec 01 2026",
-   "Close": "25.1",
-   "Adj Close": "25.1",
-   "Volume": "18500"
+   "NAV": "25.01",
+   "Market Price": "25.1",
+   "Premium/Discount": "0.34"
   },
   {
    "Date": "Dec 02 2026",
-   "Close": "25.25",
-   "Adj Close": "25.25",
-   "Volume": "33500"
+   "NAV": "25.15",
+   "Market Price": "25.25",
+   "Premium/Discount": "0.39"
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "25.200001",
-   "Adj Close": "25.2",
-   "Volume": "17300"
+   "NAV": "25.16",
+   "Market Price": "25.2",
+   "Premium/Discount": "0.15"
   },
   {
    "Date": "Dec 04 2026",
-   "Close": "25.16",
-   "Adj Close": "25.16",
-   "Volume": "18200"
+   "NAV": "25.1",
+   "Market Price": "25.16",
+   "Premium/Discount": "0.21"
   },
   {
    "Date": "Dec 07 2026",
-   "Close": "25.049999",
-   "Adj Close": "25.05",
-   "Volume": "20800"
+   "NAV": "24.99",
+   "Market Price": "25.05",
+   "Premium/Discount": "0.26"
   },
   {
    "Date": "Dec 08 2026",
-   "Close": "25.110001",
-   "Adj Close": "25.11",
-   "Volume": "60800"
+   "NAV": "24.97",
+   "Market Price": "25.11",
+   "Premium/Discount": "0.57"
   },
   {
    "Date": "Dec 09 2026",
-   "Close": "25.07",
-   "Adj Close": "25.07",
-   "Volume": "12000"
+   "NAV": "24.99",
+   "Market Price": "25.07",
+   "Premium/Discount": "0.28"
   },
   {
    "Date": "Dec 10 2026",
-   "Close": "24.629999",
-   "Adj Close": "24.63",
-   "Volume": "20600"
+   "NAV": "24.62",
+   "Market Price": "24.63",
+   "Premium/Discount": "0.03"
   },
   {
    "Date": "Dec 11 2026",
-   "Close": "24.549999",
-   "Adj Close": "24.55",
-   "Volume": "73300"
+   "NAV": "24.51",
+   "Market Price": "24.55",
+   "Premium/Discount": "0.18"
   },
   {
    "Date": "Dec 14 2026",
-   "Close": "24.42",
-   "Adj Close": "24.42",
-   "Volume": "27900"
+   "NAV": "24.39",
+   "Market Price": "24.42",
+   "Premium/Discount": "0.16"
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "24.190001",
-   "Adj Close": "24.19",
-   "Volume": "7900"
+   "NAV": "24.12",
+   "Market Price": "24.19",
+   "Premium/Discount": "0.27"
   },
   {
    "Date": "Dec 16 2026",
-   "Close": "24.16",
-   "Adj Close": "24.16",
-   "Volume": "60500"
+   "NAV": "24.05",
+   "Market Price": "24.16",
+   "Premium/Discount": "0.47"
   },
   {
    "Date": "Dec 17 2026",
-   "Close": "24.440001",
-   "Adj Close": "24.44",
-   "Volume": "50900"
+   "NAV": "24.36",
+   "Market Price": "24.44",
+   "Premium/Discount": "0.3"
   },
   {
    "Date": "Dec 18 2026",
-   "Close": "24.6",
-   "Adj Close": "24.6",
-   "Volume": "77900"
+   "NAV": "24.52",
+   "Market Price": "24.6",
+   "Premium/Discount": "0.33"
   },
   {
    "Date": "Dec 21 2026",
-   "Close": "24.719999",
-   "Adj Close": "24.72",
-   "Volume": "713600"
+   "NAV": "24.65",
+   "Market Price": "24.72",
+   "Premium/Discount": "0.27"
   },
   {
    "Date": "Dec 22 2026",
-   "Close": "24.77",
-   "Adj Close": "24.77",
-   "Volume": "77300"
+   "NAV": "24.71",
+   "Market Price": "24.77",
+   "Premium/Discount": "0.2"
   },
   {
    "Date": "Dec 23 2026",
-   "Close": "24.940001",
-   "Adj Close": "24.94",
-   "Volume": "57900"
+   "NAV": "24.87",
+   "Market Price": "24.94",
+   "Premium/Discount": "0.27"
   },
   {
    "Date": "Dec 24 2026",
-   "Close": "25.190001",
-   "Adj Close": "25.19",
-   "Volume": "69200"
+   "NAV": "25.02",
+   "Market Price": "25.19",
+   "Premium/Discount": "0.69"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "24.94",
+   "Market Price": "25.02",
+   "Premium/Discount": "0.32"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "24.92",
+   "Market Price": "24.98",
+   "Premium/Discount": "0.23"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "24.82",
+   "Market Price": "24.9",
+   "Premium/Discount": "0.33"
   }
  ]
 }

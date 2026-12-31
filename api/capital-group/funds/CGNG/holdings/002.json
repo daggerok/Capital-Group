@@ -2,7 +2,7 @@
  "ticker": "CGNG",
  "page": 2,
  "pageSize": 250,
- "totalRows": 261,
+ "totalRows": 263,
  "headers": [
   "Name",
   "Ticker",
@@ -14,12 +14,12 @@
  ],
  "rows": [
   {
-   "Name": "NEW TAIWAN DOLLAR",
+   "Name": "THAILAND BAHT",
    "Ticker": "-",
-   "Identifier": "999TWDZ90",
+   "Identifier": "999THBZ91",
    "Weight": "0",
-   "Market Value": "0.51",
-   "Shares Held": "17",
+   "Market Value": "0.03",
+   "Shares Held": "1.01",
    "Asset Category": "Cash & Equivalent"
   },
   {
@@ -32,21 +32,21 @@
    "Asset Category": "Cash & Equivalent"
   },
   {
-   "Name": "HD HYUNDAI COMMON STOCK KRW1000.0",
+   "Name": "DKK Spot FX",
    "Ticker": "-",
-   "Identifier": "ACI0TCVM5",
+   "Identifier": "DKK999999",
    "Weight": "0",
-   "Market Value": "12331.83",
-   "Shares Held": "108",
-   "Asset Category": "Equity"
+   "Market Value": "806.5",
+   "Shares Held": "-1978507.09",
+   "Asset Category": "Spot FX"
   },
   {
    "Name": "EUR Spot FX",
    "Ticker": "-",
    "Identifier": "EUR999999",
    "Weight": "0",
-   "Market Value": "-16.59",
-   "Shares Held": "226649.18",
+   "Market Value": "5734.55",
+   "Shares Held": "-1157679.14",
    "Asset Category": "Spot FX"
   },
   {
@@ -54,8 +54,8 @@
    "Ticker": "-",
    "Identifier": "GBP999999",
    "Weight": "0",
-   "Market Value": "-102.66",
-   "Shares Held": "-97704.34",
+   "Market Value": "4557.95",
+   "Shares Held": "-798329.63",
    "Asset Category": "Spot FX"
   },
   {
@@ -63,8 +63,26 @@
    "Ticker": "-",
    "Identifier": "HKD999999",
    "Weight": "0",
-   "Market Value": "41.62",
-   "Shares Held": "2151498.91",
+   "Market Value": "-567.77",
+   "Shares Held": "-2743740.4",
+   "Asset Category": "Spot FX"
+  },
+  {
+   "Name": "JPY Spot FX",
+   "Ticker": "-",
+   "Identifier": "JPY999999",
+   "Weight": "0",
+   "Market Value": "840.59",
+   "Shares Held": "-231722831",
+   "Asset Category": "Spot FX"
+  },
+  {
+   "Name": "KRW Spot FX",
+   "Ticker": "-",
+   "Identifier": "KRW999999",
+   "Weight": "0",
+   "Market Value": "217.98",
+   "Shares Held": "182958934",
    "Asset Category": "Spot FX"
   },
   {
@@ -72,8 +90,8 @@
    "Ticker": "-",
    "Identifier": "PHP999999",
    "Weight": "0",
-   "Market Value": "-212.7",
-   "Shares Held": "6612922",
+   "Market Value": "116.56",
+   "Shares Held": "3387972.9",
    "Asset Category": "Spot FX"
   },
   {
@@ -81,35 +99,35 @@
    "Ticker": "-",
    "Identifier": "ZAR999999",
    "Weight": "0",
-   "Market Value": "8661.25",
-   "Shares Held": "44932218.41",
+   "Market Value": "-1034.72",
+   "Shares Held": "4432779",
    "Asset Category": "Spot FX"
+  },
+  {
+   "Name": "SOUTH KOREAN WON",
+   "Ticker": "-",
+   "Identifier": "999KRWZ93",
+   "Weight": "-0.01",
+   "Market Value": "-281603.04",
+   "Shares Held": "-374743241",
+   "Asset Category": "Cash & Equivalent"
   },
   {
    "Name": "YUAN RENMINBI",
    "Ticker": "-",
    "Identifier": "999CNYZ91",
-   "Weight": "-0.03",
-   "Market Value": "-846794.49",
-   "Shares Held": "-5678053.4",
+   "Weight": "-0.02",
+   "Market Value": "-561765.77",
+   "Shares Held": "-3748185.46",
    "Asset Category": "Cash & Equivalent"
   },
   {
-   "Name": "TURKISH LIRA",
+   "Name": "US DOLLAR",
    "Ticker": "-",
-   "Identifier": "999TRYZ90",
-   "Weight": "-0.06",
-   "Market Value": "-1958702.79",
-   "Shares Held": "-100842344.15",
-   "Asset Category": "Cash & Equivalent"
-  },
-  {
-   "Name": "NET OTHER ASSETS",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "-0.19",
-   "Market Value": "-5713857.39",
-   "Shares Held": "0",
+   "Identifier": "999USDZ92",
+   "Weight": "-0.1",
+   "Market Value": "-2918727.51",
+   "Shares Held": "-2918727.51",
    "Asset Category": "Cash & Equivalent"
   }
  ]

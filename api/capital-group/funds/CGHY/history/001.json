@@ -2,7 +2,7 @@
  "ticker": "CGHY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 380,
+ "totalRows": 383,
  "headers": [
   "Date",
   "NAV",
@@ -2289,6 +2289,24 @@
    "NAV": "24.32",
    "Market Price": "24.34",
    "Premium/Discount": "0.12"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "24.35",
+   "Market Price": "24.32",
+   "Premium/Discount": "-0.11"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "24.34",
+   "Market Price": "24.33",
+   "Premium/Discount": "-0.05"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "24.32",
+   "Market Price": "24.3",
+   "Premium/Discount": "-0.09"
   }
  ]
 }
