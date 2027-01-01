@@ -2,7 +2,7 @@
  "ticker": "CGMU",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1049,
+ "totalRows": 1050,
  "headers": [
   "Date",
   "NAV",
@@ -303,6 +303,12 @@
    "NAV": "26.39",
    "Market Price": "26.42",
    "Premium/Discount": "0.1"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "26.35",
+   "Market Price": "26.31",
+   "Premium/Discount": "-0.17"
   }
  ]
 }

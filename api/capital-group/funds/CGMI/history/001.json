@@ -2,7 +2,7 @@
  "ticker": "CGMI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 30,
+ "totalRows": 31,
  "headers": [
   "Date",
   "NAV",
@@ -189,6 +189,12 @@
    "NAV": "24.62",
    "Market Price": "24.65",
    "Premium/Discount": "0.12"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "24.49",
+   "Market Price": "24.5",
+   "Premium/Discount": "0.03"
   }
  ]
 }

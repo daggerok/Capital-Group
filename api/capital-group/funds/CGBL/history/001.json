@@ -2,7 +2,7 @@
  "ticker": "CGBL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 819,
+ "totalRows": 820,
  "headers": [
   "Date",
   "NAV",
@@ -4923,6 +4923,12 @@
    "NAV": "36.31",
    "Market Price": "36.3",
    "Premium/Discount": "-0.01"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "36",
+   "Market Price": "36.05",
+   "Premium/Discount": "0.14"
   }
  ]
 }

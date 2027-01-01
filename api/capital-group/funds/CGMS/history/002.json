@@ -2,7 +2,7 @@
  "ticker": "CGMS",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1049,
+ "totalRows": 1050,
  "headers": [
   "Date",
   "NAV",
@@ -303,6 +303,12 @@
    "NAV": "26.06",
    "Market Price": "26.04",
    "Premium/Discount": "-0.09"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "25.92",
+   "Market Price": "25.86",
+   "Premium/Discount": "-0.24"
   }
  ]
 }

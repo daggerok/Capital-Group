@@ -31,18 +31,18 @@
   "net": 0.34
  },
  "nav": {
-  "display": "$24.13",
-  "value": 24.13,
-  "asOfDate": "Dec 30 2026"
+  "display": "$24.06",
+  "value": 24.06,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$24.17",
-  "value": 24.17,
-  "asOfDate": "Dec 30 2026"
+  "display": "$24.05",
+  "value": 24.05,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
-  "display": "0.18%",
-  "value": 0.18
+  "display": "-0.06%",
+  "value": -0.06
  },
  "aum": {
   "display": "$3,932.60 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 4.37,
-  "dividendYieldText": "4.37%",
+  "dividendYield": 4.4,
+  "dividendYieldText": "4.40%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": 4.28,
   "secYield": 4.52,
@@ -63,26 +63,26 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 30 2026",
+   "asOfDate": "Dec 31 2026",
    "mo1": -4.33,
    "mo1Text": "-4.33%",
-   "qtd": 1.22,
-   "qtdText": "1.22%",
-   "ytd": -0.86,
-   "ytdText": "-0.86%",
-   "yr1": -0.86,
-   "yr1Text": "-0.86%",
+   "qtd": null,
+   "qtdText": "—",
+   "ytd": null,
+   "ytdText": "—",
+   "yr1": -1.14,
+   "yr1Text": "-1.14%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 2.48,
-   "sinceInceptionText": "2.48%"
+   "sinceInception": 2.36,
+   "sinceInceptionText": "2.36%"
   },
   "quarterEnd": {
-   "asOfDate": "Sep 30 2026",
+   "asOfDate": "Dec 31 2026",
    "ytd": null,
    "yr1": null,
    "yr3": null,
@@ -252,8 +252,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 632,
-  "asOf": "Dec 30 2026",
+  "totalRows": 633,
+  "asOf": "Dec 31 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }

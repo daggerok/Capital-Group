@@ -31,18 +31,18 @@
   "net": 0.39
  },
  "nav": {
-  "display": "$24.32",
-  "value": 24.32,
-  "asOfDate": "Dec 30 2026"
+  "display": "$24.22",
+  "value": 24.22,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$24.30",
-  "value": 24.3,
-  "asOfDate": "Dec 30 2026"
+  "display": "$24.13",
+  "value": 24.13,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
-  "display": "-0.09%",
-  "value": -0.09
+  "display": "-0.37%",
+  "value": -0.37
  },
  "aum": {
   "display": "$140.10 M",
@@ -51,8 +51,8 @@
   "source": "capitalgroup.com daily fund facts net assets"
  },
  "yields": {
-  "dividendYield": 5.16,
-  "dividendYieldText": "5.16%",
+  "dividendYield": 5.19,
+  "dividendYieldText": "5.19%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": 5.53,
   "secYield": 6.6,
@@ -63,26 +63,26 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 30 2026",
+   "asOfDate": "Dec 31 2026",
    "mo1": -2.45,
    "mo1Text": "-2.45%",
-   "qtd": 1.65,
-   "qtdText": "1.65%",
-   "ytd": 1.43,
-   "ytdText": "1.43%",
-   "yr1": 1.43,
-   "yr1Text": "1.43%",
+   "qtd": null,
+   "qtdText": "—",
+   "ytd": null,
+   "ytdText": "—",
+   "yr1": 1.02,
+   "yr1Text": "1.02%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 3.89,
-   "sinceInceptionText": "3.89%"
+   "sinceInception": 3.6,
+   "sinceInceptionText": "3.60%"
   },
   "quarterEnd": {
-   "asOfDate": "Sep 30 2026",
+   "asOfDate": "Dec 31 2026",
    "ytd": null,
    "yr1": null,
    "yr3": null,
@@ -190,8 +190,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 383,
-  "asOf": "Dec 30 2026",
+  "totalRows": 384,
+  "asOf": "Dec 31 2026",
   "source": "capitalgroup.com daily price API (NAV, market price and premium/discount since inception)"
  }
 }
